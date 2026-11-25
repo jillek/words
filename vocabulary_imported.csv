@@ -1,0 +1,4 @@
+﻿id,word,example,category,audio_file,status
+001,需要,我们需要更多数据。,Business,audio/001_需要.mp3,
+002,想,我想了解这个方案。,Business,audio/002_想.mp3,
+003,压力,系统可以记录压力。,Pressure Sensing,audio/003_压力.mp3,
