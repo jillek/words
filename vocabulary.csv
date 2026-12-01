@@ -1,9 +1,9 @@
 ﻿id,word,example,category,audio_file,status
 001,需要,我们需要更多数据。,Business and project vocabulary,audio/001_需要.mp3,failed
-002,想,我想了解这个方案。,Business and project vocabulary,audio/002_想.mp3,
-003,可以,我们可以明天讨论。,Business and project vocabulary,audio/003_可以.mp3,
-004,能够,这个传感器能够测量力。,Business and project vocabulary,audio/004_能够.mp3,
-005,应该,我们应该先验证。,Business and project vocabulary,audio/005_应该.mp3,
+002,想,我想了解这个方案。,Business and project vocabulary,audio/002_想.mp3,failed
+003,可以,我们可以明天讨论。,Business and project vocabulary,audio/003_可以.mp3,failed
+004,能够,这个传感器能够测量力。,Business and project vocabulary,audio/004_能够.mp3,failed
+005,应该,我们应该先验证。,Business and project vocabulary,audio/005_应该.mp3,failed
 006,必须,我们必须降低风险。,Business and project vocabulary,audio/006_必须.mp3,
 007,觉得,我觉得这个方案可行。,Business and project vocabulary,audio/007_觉得.mp3,
 008,认为,团队认为需要测试。,Business and project vocabulary,audio/008_认为.mp3,
