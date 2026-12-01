@@ -2,6 +2,31 @@
 
 Generate one reusable Mandarin MP3 file per vocabulary entry for language learning.
 
+## Practice web app
+
+The app reads `vocabulary.csv` and plays generated MP3s from `audio/`. Install
+Node.js 20.19+ or 22.12+, then run these commands from the project folder on
+macOS or Windows:
+
+```sh
+npm install
+npm run dev
+```
+
+Open the localhost URL printed by Vite. Copy the `audio/` folder from the
+computer that generated the MP3s to hear them; entries without files are shown
+as unavailable. For a production build, run `npm run build` and `npm run preview`.
+Build again after adding or changing CSV entries or MP3 files.
+
+The first 30 vocabulary entries include starter English translations. Add or
+edit translations for any entry in the app. Translation edits, favorites, and
+practice marks are stored in the browser on that device, not synced or backed
+up. Browser recordings stay in memory and disappear when you change words or
+close the page. Microphone access requires localhost or HTTPS and permission.
+Pinyin is generated automatically and may need checking for context. Tone
+shapes are illustrative, not pitch measurement or pronunciation scores.
+The app does not use or expose the ElevenLabs API key.
+
 ## Project structure
 
 - `generate_audio.py`
