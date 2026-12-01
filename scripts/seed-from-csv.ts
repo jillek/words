@@ -1,7 +1,14 @@
 import { createHash } from 'node:crypto'
-import { mkdtemp, readFile, rm, rmdir, writeFile } from 'node:fs/promises'
+import {
+  access,
+  mkdtemp,
+  readFile,
+  rm,
+  rmdir,
+  writeFile,
+} from 'node:fs/promises'
 import { tmpdir } from 'node:os'
-import { join, resolve } from 'node:path'
+import { join, relative, resolve } from 'node:path'
 import { spawnSync } from 'node:child_process'
 import Papa from 'papaparse'
 
@@ -15,22 +22,33 @@ interface CsvRow {
 }
 
 interface SeedRow {
+  id: string
   conceptId: string
   lexemeId: string
-  audioId: string
   trackItemId: string
   conceptSlug: string
   word: string
   example: string | null
   category: string
-  audioKey: string
-  versionHash: string
+  audioFile: string
   position: number
 }
+
+interface AudioAssetSeed {
+  id: string
+  lexemeId: string
+  clipType: 'word' | 'sentence' | 'combined'
+  r2Key: string
+  versionHash: string
+  pitchContourJson: string | null
+}
+
+type PitchContours = Record<string, number[] | null>
 
 const MAX_PARAMETERS_PER_STATEMENT = 90
 const TRACK_ID = 'track-gnb-mandarin'
 const TRACK_SLUG = 'gnb-mandarin'
+const AUDIO_DIR = resolve('audio')
 const REQUIRED_COLUMNS = [
   'id',
   'word',
@@ -39,6 +57,16 @@ const REQUIRED_COLUMNS = [
   'audio_file',
   'status',
 ] as const
+
+function readOption(args: string[], name: string): string | undefined {
+  const index = args.indexOf(name)
+  if (index < 0) return undefined
+  const value = args[index + 1]
+  if (!value || value.startsWith('--')) {
+    throw new Error(`Expected a value after ${name}`)
+  }
+  return value
+}
 
 function sqlValue(value: string | number | null): string {
   if (value === null) return 'NULL'
@@ -52,6 +80,7 @@ function upsertStatements(
   rows: (string | number | null)[][],
   conflictColumn: string,
   updateColumns: string[],
+  updateExpressions: Record<string, string> = {},
 ): string[] {
   const rowsPerStatement = Math.floor(
     MAX_PARAMETERS_PER_STATEMENT / columns.length,
@@ -64,7 +93,10 @@ function upsertStatements(
       .map((row) => `(${row.map(sqlValue).join(', ')})`)
       .join(',\n')
     const updates = updateColumns
-      .map((column) => `${column} = excluded.${column}`)
+      .map(
+        (column) =>
+          `${column} = ${updateExpressions[column] ?? `excluded.${column}`}`,
+      )
       .join(', ')
     statements.push(
       `INSERT INTO ${table} (${columns.join(', ')}) VALUES\n${values}\n` +
@@ -112,29 +144,140 @@ async function loadRows(): Promise<SeedRow[]> {
     }
     seenIds.add(id)
 
-    const audioKey = row.audio_file.trim().replaceAll('\\', '/')
-    const normalizedAudioKey = audioKey.replace(/^(?:\.\/)+/, '')
-    const versionHash = createHash('sha256')
-      .update(normalizedAudioKey || `missing-audio-${id}`)
-      .digest('hex')
+    const audioFile = row.audio_file.trim().replaceAll('\\', '/')
 
     return {
+      id,
       conceptId: `concept-${id}`,
       lexemeId: `lexeme-${id}`,
-      audioId: `audio-${id}`,
       trackItemId: `gnb-mandarin-${id}`,
       conceptSlug: `csv-${id}`,
       word,
       example: row.example.trim() || null,
       category: row.category.trim() || 'Uncategorized',
-      audioKey: normalizedAudioKey,
-      versionHash,
+      audioFile,
       position: index + 1,
     }
   })
 }
 
-function buildSql(rows: SeedRow[]): string {
+async function loadPitchContours(path: string): Promise<PitchContours> {
+  let contents: string
+  try {
+    contents = await readFile(path, 'utf8')
+  } catch (error) {
+    if ((error as NodeJS.ErrnoException).code === 'ENOENT') return {}
+    throw error
+  }
+
+  const parsed: unknown = JSON.parse(contents)
+  if (typeof parsed !== 'object' || parsed === null || Array.isArray(parsed)) {
+    throw new Error('Pitch contour file must contain a JSON object')
+  }
+
+  const contours: PitchContours = {}
+  for (const [r2Key, value] of Object.entries(parsed)) {
+    if (
+      value !== null &&
+      (!Array.isArray(value) ||
+        !value.every(
+          (point) => typeof point === 'number' && Number.isFinite(point),
+        ))
+    ) {
+      throw new Error(`Invalid pitch contour for "${r2Key}"`)
+    }
+    contours[r2Key] = value as number[] | null
+  }
+  return contours
+}
+
+async function getAudioAssets(
+  rows: SeedRow[],
+  pitchContoursPath: string,
+): Promise<AudioAssetSeed[]> {
+  const pitchContours = await loadPitchContours(pitchContoursPath)
+  const assets: AudioAssetSeed[] = []
+
+  for (const row of rows) {
+    if (!row.audioFile) continue
+    const basePath = resolve(row.audioFile)
+    const audioRelativePath = relative(AUDIO_DIR, basePath)
+    if (
+      audioRelativePath.startsWith('..') ||
+      audioRelativePath === '' ||
+      !basePath.toLowerCase().endsWith('.mp3')
+    ) {
+      throw new Error(
+        `CSV audio_file must point to an MP3 inside audio/: "${row.audioFile}"`,
+      )
+    }
+
+    const candidates: {
+      path: string
+      clipType: AudioAssetSeed['clipType']
+    }[] = row.example
+      ? [
+          { path: basePath, clipType: 'combined' },
+          {
+            path: basePath.replace(/\.mp3$/i, '_word.mp3'),
+            clipType: 'word',
+          },
+          {
+            path: basePath.replace(/\.mp3$/i, '_sentence.mp3'),
+            clipType: 'sentence',
+          },
+        ]
+      : [{ path: basePath, clipType: 'sentence' }]
+
+    for (const candidate of candidates) {
+      try {
+        await access(candidate.path)
+      } catch (error) {
+        if ((error as NodeJS.ErrnoException).code === 'ENOENT') continue
+        throw error
+      }
+
+      const r2Key = relative(resolve(), candidate.path).split('\\').join('/')
+      assets.push({
+        id:
+          candidate.clipType === 'combined'
+            ? `audio-${row.id}`
+            : `audio-${row.id}-${candidate.clipType}`,
+        lexemeId: row.lexemeId,
+        clipType: candidate.clipType,
+        r2Key,
+        versionHash: createHash('sha256')
+          .update(await readFile(candidate.path))
+          .digest('hex'),
+        pitchContourJson:
+          pitchContours[r2Key] == null
+            ? null
+            : JSON.stringify(pitchContours[r2Key]),
+      })
+    }
+  }
+  return assets
+}
+
+function buildSql(rows: SeedRow[], audioAssets: AudioAssetSeed[]): string {
+  const staleStandaloneAudioIds = rows
+    .filter((row) => !row.example)
+    .map((row) => `audio-${row.id}`)
+  const cleanupStatements: string[] = []
+  for (
+    let offset = 0;
+    offset < staleStandaloneAudioIds.length;
+    offset += MAX_PARAMETERS_PER_STATEMENT
+  ) {
+    const ids = staleStandaloneAudioIds
+      .slice(offset, offset + MAX_PARAMETERS_PER_STATEMENT)
+      .map(sqlValue)
+      .join(', ')
+    cleanupStatements.push(
+      `DELETE FROM audio_assets WHERE clip_type = 'combined' AND id IN (${ids});`,
+    )
+  }
+
   const statements = [
     ...upsertStatements(
       'concepts',
@@ -166,6 +309,7 @@ function buildSql(rows: SeedRow[]): string {
       'id',
       ['concept_id', 'lang_code', 'script_text', 'example_sentence'],
     ),
+    ...cleanupStatements,
     ...upsertStatements(
       'audio_assets',
       [
@@ -175,17 +319,26 @@ function buildSql(rows: SeedRow[]): string {
         'r2_key',
         'version_hash',
         'tts_provider',
+        'pitch_contour_json',
       ],
-      rows
-        .filter(({ audioKey }) => audioKey.length > 0)
-        .map(({ audioId, lexemeId, audioKey, versionHash }) => [
-          audioId,
+      audioAssets.map(
+        ({
+          id,
           lexemeId,
-          'combined',
-          audioKey,
+          clipType,
+          versionHash,
+          pitchContourJson,
+          r2Key,
+        }) => [
+          id,
+          lexemeId,
+          clipType,
+          r2Key,
           versionHash,
           'legacy-csv',
-        ]),
+          pitchContourJson,
+        ],
+      ),
       'id',
       [
         'lexeme_id',
@@ -193,7 +346,12 @@ function buildSql(rows: SeedRow[]): string {
         'r2_key',
         'version_hash',
         'tts_provider',
+        'pitch_contour_json',
       ],
+      {
+        pitch_contour_json:
+          'COALESCE(excluded.pitch_contour_json, audio_assets.pitch_contour_json)',
+      },
     ),
     ...upsertStatements(
       'tracks',
@@ -244,15 +402,30 @@ async function main(): Promise<void> {
     throw new Error('vocabulary.csv contains no data rows')
   }
 
-  const sql = buildSql(rows)
+  const pitchContoursPath = resolve(
+    readOption(process.argv.slice(2), '--pitch-contours') ??
+      'audio/pitch_contours.json',
+  )
+  const audioAssets = await getAudioAssets(rows, pitchContoursPath)
+  const sql = buildSql(rows, audioAssets)
   const tempDir = await mkdtemp(join(tmpdir(), 'mandarin-d1-seed-'))
   const sqlPath = join(tempDir, 'seed.sql')
 
   try {
     await writeFile(sqlPath, sql, 'utf8')
     const result = spawnSync(
-      'wrangler',
-      ['d1', 'execute', 'DB', '--local', '--file', sqlPath],
+      'npm',
+      [
+        'exec',
+        '--',
+        'wrangler',
+        'd1',
+        'execute',
+        'DB',
+        '--local',
+        '--file',
+        sqlPath,
+      ],
       { encoding: 'utf8' },
     )
     if (result.error) throw result.error
@@ -262,7 +435,9 @@ async function main(): Promise<void> {
       process.exitCode = result.status ?? 1
       return
     }
-    console.log(`Seeded ${rows.length} concepts into the local D1 database.`)
+    console.log(
+      `Seeded ${rows.length} concepts and ${audioAssets.length} audio assets into the local D1 database.`,
+    )
   } finally {
     await rm(sqlPath, { force: true })
     await rmdir(tempDir)

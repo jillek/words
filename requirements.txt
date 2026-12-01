@@ -1,3 +1,5 @@
 elevenlabs
 python-dotenv
 requests
+librosa>=0.10,<0.12
+numpy>=1.23

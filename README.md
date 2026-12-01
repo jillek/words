@@ -29,11 +29,70 @@ bun run db:migrate:local
 bun run db:seed:local
 ```
 
-The seed is safe to rerun and creates one Mandarin lexeme and combined audio
-reference per CSV row, plus the `gnb-mandarin` track. SQL inserts are chunked
-below D1's 100-parameter statement limit. Before applying remote migrations,
-replace the placeholder D1 database ID in `wrangler.jsonc` with the ID for your
-Cloudflare database.
+The seed is safe to rerun and creates one Mandarin lexeme per CSV row, plus the
+`gnb-mandarin` track. It registers every matching MP3: combined clips for
+vocabulary entries, sentence clips for standalone rows, and any separate word
+or sentence practice clips. SQL inserts are chunked below D1's 100-parameter
+statement limit. Before applying remote migrations, replace the placeholder D1
+database ID in `wrangler.jsonc` with the ID for your Cloudflare database.
+
+Generate normalized voiced-pitch contours for the MP3s before seeding:
+
+```sh
+python3 -m pip install -r requirements.txt
+python3 scripts/extract_pitch_contours.py
+bun run db:seed:local
+```
+
+The contour JSON is written to `audio/pitch_contours.json`; the seeder stores
+each contour on its matching audio asset. It recognizes the combined
+`<base>.mp3`, `<base>_word.mp3`, and `<base>_sentence.mp3` variants, as well as
+standalone sentence files. Clips without enough confidently voiced frames have
+a `null` contour.
+
+Import a language track from JSON containing `track` metadata and an `items`
+array, where each item has a shared semantic `slug` and `scriptText`:
+
+```sh
+bun scripts/import-track.ts --local --file ./edb-k1.json
+```
+
+For example:
+
+```json
+{
+  "track": {
+    "slug": "edb-k1",
+    "title": "EDB K1",
+    "targetLangCode": "zh-HK",
+    "translationLangCode": "en-US",
+    "audience": "kids",
+    "isFreeTier": true
+  },
+  "items": [
+    {
+      "slug": "water",
+      "category": "Daily life",
+      "scriptText": "水",
+      "romanization": "seoi2",
+      "position": 1
+    }
+  ]
+}
+```
+
+For CSV input, provide the track metadata on the command line; the CSV needs
+`slug` and `scriptText` (or `script_text`) columns:
+
+```sh
+bun scripts/import-track.ts --local --file ./bak-nl.csv \
+  --slug bak-nl --title "Dutch BAK" --target-lang nl-NL \
+  --translation-lang en-US --audience kids
+```
+
+Use the same concept `slug` across tracks to link language-specific lexemes.
+Track imports are idempotent and chunk bulk statements below D1's parameter
+limit. Use `--dry-run` to validate an input file without writing to local D1.
 
 The first 30 vocabulary entries include starter English translations. Add or
 edit translations for any entry in the app. Translation edits, favorites, and
