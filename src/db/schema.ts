@@ -1,0 +1,269 @@
+import { relations, sql } from 'drizzle-orm'
+import {
+  index,
+  integer,
+  real,
+  sqliteTable,
+  text,
+  uniqueIndex,
+} from 'drizzle-orm/sqlite-core'
+
+export const LANG_CODES = ['zh-CN', 'zh-HK', 'nl-NL', 'en-US'] as const
+export const CLIP_TYPES = ['word', 'sentence', 'combined'] as const
+export const AUDIENCES = ['adult', 'kids'] as const
+export const VISUAL_MODES = ['standard', 'kids'] as const
+
+const createdAt = () =>
+  integer('created_at', { mode: 'timestamp_ms' })
+    .notNull()
+    .default(sql`(strftime('%s', 'now') * 1000)`)
+
+export const concepts = sqliteTable('concepts', {
+  id: text('id').primaryKey(),
+  slug: text('slug').notNull().unique(),
+  category: text('category').notNull(),
+  iconR2Key: text('icon_r2_key'),
+  createdAt: createdAt(),
+})
+
+export const lexemes = sqliteTable(
+  'lexemes',
+  {
+    id: text('id').primaryKey(),
+    conceptId: text('concept_id')
+      .notNull()
+      .references(() => concepts.id, { onDelete: 'cascade' }),
+    langCode: text('lang_code', { enum: LANG_CODES }).notNull(),
+    scriptText: text('script_text').notNull(),
+    romanization: text('romanization'),
+    tonePattern: text('tone_pattern'),
+    exampleSentence: text('example_sentence'),
+    exampleRomanization: text('example_romanization'),
+    createdAt: createdAt(),
+  },
+  (table) => [
+    index('lexemes_concept_id_idx').on(table.conceptId),
+    index('lexemes_lang_code_idx').on(table.langCode),
+  ],
+)
+
+export const audioAssets = sqliteTable(
+  'audio_assets',
+  {
+    id: text('id').primaryKey(),
+    lexemeId: text('lexeme_id')
+      .notNull()
+      .references(() => lexemes.id, { onDelete: 'cascade' }),
+    clipType: text('clip_type', { enum: CLIP_TYPES }).notNull(),
+    r2Key: text('r2_key').notNull(),
+    versionHash: text('version_hash').notNull(),
+    ttsProvider: text('tts_provider').notNull(),
+    pitchContourJson: text('pitch_contour_json'),
+    createdAt: createdAt(),
+  },
+  (table) => [index('audio_assets_lexeme_id_idx').on(table.lexemeId)],
+)
+
+export const tracks = sqliteTable(
+  'tracks',
+  {
+    id: text('id').primaryKey(),
+    slug: text('slug').notNull().unique(),
+    title: text('title').notNull(),
+    targetLangCode: text('target_lang_code', { enum: LANG_CODES }).notNull(),
+    translationLangCode: text('translation_lang_code', {
+      enum: LANG_CODES,
+    }).notNull(),
+    audience: text('audience', { enum: AUDIENCES }).notNull(),
+    isFreeTier: integer('is_free_tier', { mode: 'boolean' })
+      .notNull()
+      .default(false),
+    createdAt: createdAt(),
+  },
+  (table) => [index('tracks_is_free_tier_idx').on(table.isFreeTier)],
+)
+
+export const trackItems = sqliteTable(
+  'track_items',
+  {
+    id: text('id').primaryKey(),
+    trackId: text('track_id')
+      .notNull()
+      .references(() => tracks.id, { onDelete: 'cascade' }),
+    conceptId: text('concept_id')
+      .notNull()
+      .references(() => concepts.id, { onDelete: 'cascade' }),
+    position: integer('position').notNull(),
+  },
+  (table) => [
+    index('track_items_track_id_idx').on(table.trackId),
+    index('track_items_concept_id_idx').on(table.conceptId),
+    uniqueIndex('track_items_track_position_unique').on(
+      table.trackId,
+      table.position,
+    ),
+  ],
+)
+
+export const userProfiles = sqliteTable('user_profiles', {
+  id: text('id').primaryKey(),
+  userId: text('user_id').notNull(),
+  displayName: text('display_name').notNull(),
+  visualMode: text('visual_mode', { enum: VISUAL_MODES })
+    .notNull()
+    .default('standard'),
+  createdAt: createdAt(),
+})
+
+export const userProgress = sqliteTable(
+  'user_progress',
+  {
+    id: text('id').primaryKey(),
+    profileId: text('profile_id')
+      .notNull()
+      .references(() => userProfiles.id, { onDelete: 'cascade' }),
+    lexemeId: text('lexeme_id')
+      .notNull()
+      .references(() => lexemes.id, { onDelete: 'cascade' }),
+    intervalDays: real('interval_days').notNull().default(0),
+    easeFactor: real('ease_factor').notNull().default(2.5),
+    repetitions: integer('repetitions').notNull().default(0),
+    dueAt: integer('due_at', { mode: 'timestamp_ms' }),
+    lastReviewedAt: integer('last_reviewed_at', { mode: 'timestamp_ms' }),
+    lastPronunciationScore: real('last_pronunciation_score'),
+    createdAt: createdAt(),
+    updatedAt: integer('updated_at', { mode: 'timestamp_ms' })
+      .notNull()
+      .default(sql`(strftime('%s', 'now') * 1000)`),
+  },
+  (table) => [
+    index('user_progress_profile_id_idx').on(table.profileId),
+    index('user_progress_lexeme_id_idx').on(table.lexemeId),
+    uniqueIndex('user_progress_profile_lexeme_unique').on(
+      table.profileId,
+      table.lexemeId,
+    ),
+  ],
+)
+
+export const pronunciationAttempts = sqliteTable(
+  'pronunciation_attempts',
+  {
+    id: text('id').primaryKey(),
+    profileId: text('profile_id')
+      .notNull()
+      .references(() => userProfiles.id, { onDelete: 'cascade' }),
+    lexemeId: text('lexeme_id')
+      .notNull()
+      .references(() => lexemes.id, { onDelete: 'cascade' }),
+    score: real('score').notNull(),
+    createdAt: createdAt(),
+  },
+  (table) => [
+    index('pronunciation_attempts_profile_id_idx').on(table.profileId),
+    index('pronunciation_attempts_lexeme_id_idx').on(table.lexemeId),
+  ],
+)
+
+export const conceptsRelations = relations(concepts, ({ many }) => ({
+  lexemes: many(lexemes),
+  trackItems: many(trackItems),
+}))
+
+export const lexemesRelations = relations(lexemes, ({ one, many }) => ({
+  concept: one(concepts, {
+    fields: [lexemes.conceptId],
+    references: [concepts.id],
+  }),
+  audioAssets: many(audioAssets),
+  userProgress: many(userProgress),
+  pronunciationAttempts: many(pronunciationAttempts),
+}))
+
+export const audioAssetsRelations = relations(audioAssets, ({ one }) => ({
+  lexeme: one(lexemes, {
+    fields: [audioAssets.lexemeId],
+    references: [lexemes.id],
+  }),
+}))
+
+export const tracksRelations = relations(tracks, ({ many }) => ({
+  items: many(trackItems),
+}))
+
+export const trackItemsRelations = relations(trackItems, ({ one }) => ({
+  track: one(tracks, {
+    fields: [trackItems.trackId],
+    references: [tracks.id],
+  }),
+  concept: one(concepts, {
+    fields: [trackItems.conceptId],
+    references: [concepts.id],
+  }),
+}))
+
+export const userProfilesRelations = relations(userProfiles, ({ many }) => ({
+  progress: many(userProgress),
+  pronunciationAttempts: many(pronunciationAttempts),
+}))
+
+export const userProgressRelations = relations(userProgress, ({ one }) => ({
+  profile: one(userProfiles, {
+    fields: [userProgress.profileId],
+    references: [userProfiles.id],
+  }),
+  lexeme: one(lexemes, {
+    fields: [userProgress.lexemeId],
+    references: [lexemes.id],
+  }),
+}))
+
+export const pronunciationAttemptsRelations = relations(
+  pronunciationAttempts,
+  ({ one }) => ({
+    profile: one(userProfiles, {
+      fields: [pronunciationAttempts.profileId],
+      references: [userProfiles.id],
+    }),
+    lexeme: one(lexemes, {
+      fields: [pronunciationAttempts.lexemeId],
+      references: [lexemes.id],
+    }),
+  }),
+)
+
+export const schema = {
+  concepts,
+  lexemes,
+  audioAssets,
+  tracks,
+  trackItems,
+  userProfiles,
+  userProgress,
+  pronunciationAttempts,
+  conceptsRelations,
+  lexemesRelations,
+  audioAssetsRelations,
+  tracksRelations,
+  trackItemsRelations,
+  userProfilesRelations,
+  userProgressRelations,
+  pronunciationAttemptsRelations,
+}
+
+export type Concept = typeof concepts.$inferSelect
+export type NewConcept = typeof concepts.$inferInsert
+export type Lexeme = typeof lexemes.$inferSelect
+export type NewLexeme = typeof lexemes.$inferInsert
+export type AudioAsset = typeof audioAssets.$inferSelect
+export type NewAudioAsset = typeof audioAssets.$inferInsert
+export type Track = typeof tracks.$inferSelect
+export type NewTrack = typeof tracks.$inferInsert
+export type TrackItem = typeof trackItems.$inferSelect
+export type NewTrackItem = typeof trackItems.$inferInsert
+export type UserProfile = typeof userProfiles.$inferSelect
+export type NewUserProfile = typeof userProfiles.$inferInsert
+export type UserProgress = typeof userProgress.$inferSelect
+export type NewUserProgress = typeof userProgress.$inferInsert
+export type PronunciationAttempt = typeof pronunciationAttempts.$inferSelect
+export type NewPronunciationAttempt = typeof pronunciationAttempts.$inferInsert

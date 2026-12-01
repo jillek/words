@@ -226,7 +226,7 @@ def select_rows(rows: List[Dict[str, str]], args: argparse.Namespace) -> List[Di
 
 
 def get_credentials(root: Path) -> Tuple[str, str]:
-    load_dotenv(root / ".env")
+    load_dotenv(root / ".env", override=True)
     api_key = (os.getenv("ELEVENLABS_API_KEY") or "").strip()
     voice_id = (os.getenv("ELEVENLABS_VOICE_ID") or "").strip()
     if not api_key or not voice_id:

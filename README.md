@@ -18,6 +18,23 @@ computer that generated the MP3s to hear them; entries without files are shown
 as unavailable. For a production build, run `npm run build` and `npm run preview`.
 Build again after adding or changing CSV entries or MP3 files.
 
+## D1 database
+
+Install dependencies with `bun install`, then generate and apply the local D1
+schema and seed it from `vocabulary.csv`:
+
+```sh
+bun run db:generate
+bun run db:migrate:local
+bun run db:seed:local
+```
+
+The seed is safe to rerun and creates one Mandarin lexeme and combined audio
+reference per CSV row, plus the `gnb-mandarin` track. SQL inserts are chunked
+below D1's 100-parameter statement limit. Before applying remote migrations,
+replace the placeholder D1 database ID in `wrangler.jsonc` with the ID for your
+Cloudflare database.
+
 The first 30 vocabulary entries include starter English translations. Add or
 edit translations for any entry in the app. Translation edits, favorites, and
 practice marks are stored in the browser on that device, not synced or backed
