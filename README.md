@@ -46,7 +46,7 @@ From the `mandarin_audio` folder:
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1
 pip install --upgrade pip
-pip install requests python-dotenv
+pip install -r requirements.txt
 ```
 
 ## Create your `.env`
@@ -59,6 +59,20 @@ ELEVENLABS_VOICE_ID=your_voice_id
 ```
 
 `.env` is ignored by git via `.gitignore`.
+
+## ElevenLabs Python SDK
+
+The `elevenlabs_client.py` helper creates a server-side ElevenLabs SDK client
+and loads `ELEVENLABS_API_KEY` from the project `.env` file:
+
+```python
+from elevenlabs_client import create_elevenlabs_client
+
+client = create_elevenlabs_client()
+```
+
+Keep the client in server-side Python code; do not expose the API key in
+browser-side code.
 
 ## How to get/set `ELEVENLABS_VOICE_ID`
 
