@@ -484,7 +484,15 @@ def build_arg_parser() -> argparse.ArgumentParser:
     return parser
 
 
+def configure_console_utf8() -> None:
+    if hasattr(sys.stdout, "reconfigure"):
+        sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+    if hasattr(sys.stderr, "reconfigure"):
+        sys.stderr.reconfigure(encoding="utf-8", errors="replace")
+
+
 def main() -> int:
+    configure_console_utf8()
     parser = build_arg_parser()
     args = parser.parse_args()
 
