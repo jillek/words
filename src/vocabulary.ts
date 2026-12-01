@@ -54,7 +54,7 @@ export const initialTranslations: Record<string, Translation> = {
 export const vocabulary = Papa.parse<VocabularyItem>(csv, {
   header: true,
   skipEmptyLines: true,
-}).data.filter((item) => item.id && item.word && item.example)
+}).data.filter((item) => item.id && item.word)
 
 export function translationKey(item: VocabularyItem): string {
   return `${item.id}:${item.word}`

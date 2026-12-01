@@ -1,6 +1,6 @@
 # Mandarin Audio Generator (ElevenLabs)
 
-Generate one reusable Mandarin MP3 file per vocabulary entry for language learning.
+Generate reusable Mandarin MP3 files for vocabulary and sentence practice.
 
 ## Practice web app
 
@@ -23,8 +23,11 @@ edit translations for any entry in the app. Translation edits, favorites, and
 practice marks are stored in the browser on that device, not synced or backed
 up. Browser recordings stay in memory and disappear when you change words or
 close the page. Microphone access requires localhost or HTTPS and permission.
-Pinyin is generated automatically and may need checking for context. Tone
-shapes are illustrative, not pitch measurement or pronunciation scores.
+Pinyin is generated automatically and may need checking for context. The beta
+pitch graph uses the separately generated word or sentence clip and your local
+recording. Each contour is centered on its own median pitch and stretched to
+its voiced duration; this is not time-aligned or a pronunciation score. Quiet,
+noisy, and unvoiced audio may not have enough reliable pitch to display.
 The app does not use or expose the ElevenLabs API key.
 
 ## Project structure
@@ -46,7 +49,15 @@ For each row, generated speech is:
 4. pause
 5. `example`
 
-Only Mandarin text is sent to TTS.
+For vocabulary entries, this combined listening track is preserved. The
+generator also makes separate word-only and example-sentence clips for practice.
+Standalone sentences have one sentence clip. Only the text for each clip is
+sent to TTS; no API request is made by the web app.
+
+The recovered source contains 317 vocabulary entries and 77 standalone
+sentences. The larger numbers in its "Learning structure" section are not
+present as content in these files. Existing word duplicates across categories
+are retained.
 
 ## CSV format
 
@@ -58,6 +69,10 @@ Only Mandarin text is sent to TTS.
 - `category`
 - `audio_file`
 - `status`
+
+Standalone sentences use the `word` column for the full sentence and leave
+`example` empty. Their `audio_file` points to the sentence clip. Existing
+vocabulary audio paths and status values remain compatible.
 
 Example row:
 
@@ -136,6 +151,34 @@ Dry run shows:
 - total characters to submit
 - example filenames
 - TTS text preview for first 3 entries
+
+The dry run now counts individual clips, not just entries. For an existing
+collection that already has the combined tracks, use `--clips practice` to
+generate only the word and sentence reference clips. The default `--clips all`
+creates all missing clips, including standalone sentences. Existing nonempty
+files are skipped unless `--force` is used.
+
+On the Mac, copy the updated project files and `vocabulary.csv`, retain your
+local `.env` and existing `audio/` folder, and run:
+
+```sh
+.venv/bin/python generate_audio.py --dry-run
+.venv/bin/python generate_audio.py --from 1 --to 5
+```
+
+Listen to the five entries before generating the rest with
+`.venv/bin/python generate_audio.py`. Check ElevenLabs credits first: generating
+separate practice clips adds API requests and characters. Copy the completed
+`audio/` folder to the computer running the app.
+
+To add the standalone sentences again after a fresh Markdown import, run:
+
+```sh
+python generate_audio.py --append-sentences "Download the updated Mandarin vocabulary file.md" --import-only
+```
+
+This append is idempotent and preserves the existing CSV rows. Do not use
+`--import-overwrite` unless you intend to replace existing CSV status values.
 
 ## Generate audio
 

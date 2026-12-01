@@ -81,6 +81,19 @@ def build_audio_rel_path(id_int: int, word: str) -> str:
     return f"audio/{format_id(id_int)}_{safe_word}.mp3"
 
 
+def build_audio_variants(row: Dict[str, str]) -> List[Tuple[str, str, str]]:
+    audio_path = Path(row["audio_file"] or build_audio_rel_path(parse_id(row["id"]), row["word"]))
+    if not row["example"]:
+        return [("sentence", audio_path.as_posix(), ensure_trailing_punctuation(row["word"]))]
+    word_path = audio_path.with_name(f"{audio_path.stem}_word{audio_path.suffix}")
+    sentence_path = audio_path.with_name(f"{audio_path.stem}_sentence{audio_path.suffix}")
+    return [
+        ("combined", audio_path.as_posix(), build_tts_text(row["word"], row["example"])),
+        ("word", word_path.as_posix(), ensure_trailing_punctuation(row["word"])),
+        ("sentence", sentence_path.as_posix(), ensure_trailing_punctuation(row["example"])),
+    ]
+
+
 def load_csv_rows(csv_path: Path) -> List[Dict[str, str]]:
     if not csv_path.exists():
         raise FileNotFoundError(f"CSV not found: {csv_path}")
@@ -129,7 +142,7 @@ def parse_markdown_vocabulary(markdown_path: Path) -> List[Dict[str, str]]:
             if matched:
                 word = matched.group(1).strip()
                 example = matched.group(2).strip()
-                if word and example:
+                if word and re.search(r"[\u3400-\u9fff\uf900-\ufaff]", example):
                     items.append((word, example, category))
 
     rows: List[Dict[str, str]] = []
@@ -162,6 +175,28 @@ def import_markdown_to_csv(markdown_path: Path, csv_path: Path, overwrite: bool 
 
     save_csv_rows(csv_path, rows)
     return len(rows)
+
+
+def append_standalone_sentences(markdown_path: Path, rows: List[Dict[str, str]]) -> int:
+    sections = {"Project-management sentences", "FEI, AD and G&B sentences"}
+    existing = {(row["category"], row["word"]) for row in rows if not row["example"]}
+    next_id = max((parse_id(row["id"]) for row in rows), default=0) + 1
+    category = ""
+    added = 0
+    with markdown_path.open("r", encoding="utf-8") as source:
+        for raw_line in source:
+            line = raw_line.strip()
+            if line.startswith("## "):
+                category = line[3:].strip()
+            elif category in sections and re.search(r"[\u3400-\u9fff\uf900-\ufaff]", line) and line.endswith(("。", "！", "？", ".", "!", "?")):
+                if (category, line) in existing:
+                    continue
+                row_id = format_id(next_id)
+                rows.append({"id": row_id, "word": line, "example": "", "category": category, "audio_file": f"audio/{row_id}_sentence.mp3", "status": ""})
+                existing.add((category, line))
+                next_id += 1
+                added += 1
+    return added
 
 
 def select_rows(rows: List[Dict[str, str]], args: argparse.Namespace) -> List[Dict[str, str]]:
@@ -262,40 +297,42 @@ def should_skip_existing(audio_path: Path, force: bool) -> bool:
     return audio_path.exists() and audio_path.stat().st_size > 0 and not force
 
 
-def run_dry_run(root: Path, selected: List[Dict[str, str]], force: bool) -> None:
-    would_generate: List[Dict[str, str]] = []
+def selected_variants(row: Dict[str, str], clips: str) -> List[Tuple[str, str, str]]:
+    variants = build_audio_variants(row)
+    if clips == "all":
+        return variants
+    if clips == "practice":
+        return [variant for variant in variants if variant[0] != "combined"]
+    return [variant for variant in variants if variant[0] == clips]
+
+
+def run_dry_run(root: Path, selected: List[Dict[str, str]], force: bool, clips: str = "all") -> None:
+    would_generate: List[Tuple[str, str, str]] = []
     skipped_existing = 0
 
     for row in selected:
-        id_int = parse_id(row["id"])
-        if not row["audio_file"]:
-            row["audio_file"] = build_audio_rel_path(id_int, row["word"])
+        for variant in selected_variants(row, clips):
+            if should_skip_existing(root / variant[1], force):
+                skipped_existing += 1
+            else:
+                would_generate.append(variant)
 
-        audio_path = root / row["audio_file"]
-        if should_skip_existing(audio_path, force):
-            skipped_existing += 1
-            continue
-        would_generate.append(row)
-
-    total_chars = 0
-    for row in would_generate:
-        tts_text = build_tts_text(row["word"], row["example"])
-        total_chars += len(tts_text)
+    total_chars = sum(len(text) for _, _, text in would_generate)
 
     print("Dry run summary")
     print(f"Selected entries: {len(selected)}")
-    print(f"Would generate: {len(would_generate)}")
-    print(f"Already existing (would skip): {skipped_existing}")
+    print(f"Audio files to generate: {len(would_generate)}")
+    print(f"Existing audio files to skip: {skipped_existing}")
     print(f"Total TTS characters to submit: {total_chars}")
 
     print("\nExample output files:")
-    for row in would_generate[:5]:
-        print(f"- {row['audio_file']}")
+    for kind, path, _ in would_generate[:6]:
+        print(f"- {kind}: {path}")
 
     print("\nTTS text preview (first 3 entries):")
-    for idx, row in enumerate(would_generate[:3], start=1):
-        print(f"\n[{idx}] {row['word']}")
-        print(build_tts_text(row["word"], row["example"]))
+    for idx, (kind, _, text) in enumerate(would_generate[:3], start=1):
+        print(f"\n[{idx}] {kind}")
+        print(text)
 
 
 def generate_audio(args: argparse.Namespace) -> int:
@@ -312,7 +349,7 @@ def generate_audio(args: argparse.Namespace) -> int:
         return 0
 
     if args.dry_run:
-        run_dry_run(root, selected, args.force)
+        run_dry_run(root, selected, args.force, args.clips)
         return 0
 
     api_key, voice_id = get_credentials(root)
@@ -332,88 +369,70 @@ def generate_audio(args: argparse.Namespace) -> int:
 
         word = row["word"].strip()
         example = row["example"].strip()
-        if not word or not example:
+        if not word:
             failed += 1
             row["status"] = "failed"
-            logging.error("Missing word/example for id=%s", row["id"])
+            logging.error("Missing text for id=%s", row["id"])
             save_csv_rows(csv_path, rows)
             continue
 
         if not row["audio_file"]:
             row["audio_file"] = build_audio_rel_path(id_int, word)
 
-        audio_path = root / row["audio_file"]
-
         print(f"[{index}/{total}] {word}")
-
-        if should_skip_existing(audio_path, args.force):
-            skipped += 1
-            if row["status"].lower() != "generated":
-                row["status"] = "skipped"
-            save_csv_rows(csv_path, rows)
-            time.sleep(max(args.delay, 0))
+        row_failed = False
+        variants = selected_variants(row, args.clips)
+        if not variants:
             continue
+        for kind, relative_path, text in variants:
+            audio_path = root / relative_path
+            if should_skip_existing(audio_path, args.force):
+                skipped += 1
+                continue
 
-        text = build_tts_text(word, example)
-
-        attempt = 0
-        success = False
-        while attempt < args.max_retries:
-            attempt += 1
-            try:
-                audio_bytes = request_tts_audio(
-                    api_key=api_key,
-                    voice_id=voice_id,
-                    text=text,
-                    model_id=args.model_id,
-                    timeout=args.timeout,
-                )
-                write_audio_atomically(audio_path, audio_bytes)
-                row["status"] = "generated"
-                generated += 1
-                success = True
-                break
-            except requests.RequestException as ex:
-                wait_time = min(2 ** (attempt - 1), 30)
-                logging.warning(
-                    "Network error id=%s attempt=%s/%s: %s",
-                    row["id"],
-                    attempt,
-                    args.max_retries,
-                    ex,
-                )
-                time.sleep(wait_time)
-            except ElevenLabsError as ex:
-                if str(ex) == "RATE_LIMIT":
-                    wait_time = min(2 ** (attempt - 1), 60)
-                    logging.warning(
-                        "Rate limited for id=%s attempt=%s/%s. Backing off %ss.",
-                        row["id"],
-                        attempt,
-                        args.max_retries,
-                        wait_time,
+            attempt = 0
+            success = False
+            while attempt < args.max_retries:
+                attempt += 1
+                try:
+                    audio_bytes = request_tts_audio(
+                        api_key=api_key, voice_id=voice_id, text=text,
+                        model_id=args.model_id, timeout=args.timeout,
                     )
+                    write_audio_atomically(audio_path, audio_bytes)
+                    generated += 1
+                    success = True
+                    break
+                except requests.RequestException as ex:
+                    wait_time = min(2 ** (attempt - 1), 30)
+                    logging.warning("Network error id=%s clip=%s attempt=%s/%s: %s", row["id"], kind, attempt, args.max_retries, ex)
                     time.sleep(wait_time)
-                    continue
+                except ElevenLabsError as ex:
+                    if str(ex) == "RATE_LIMIT":
+                        wait_time = min(2 ** (attempt - 1), 60)
+                        logging.warning("Rate limited for id=%s clip=%s attempt=%s/%s. Backing off %ss.", row["id"], kind, attempt, args.max_retries, wait_time)
+                        time.sleep(wait_time)
+                        continue
+                    logging.error("TTS error for id=%s clip=%s: %s", row["id"], kind, ex)
+                    break
+                except Exception as ex:
+                    logging.error("Unexpected error for id=%s clip=%s: %s", row["id"], kind, ex)
+                    break
 
-                logging.error("TTS error for id=%s: %s", row["id"], ex)
-                break
-            except Exception as ex:
-                logging.error("Unexpected error for id=%s: %s", row["id"], ex)
-                break
+            if not success:
+                failed += 1
+                row_failed = True
+                logging.error("Failed to generate id=%s clip=%s audio=%s", row["id"], kind, relative_path)
+            time.sleep(max(args.delay, 0))
 
-        if not success:
-            failed += 1
+        complete = all(should_skip_existing(root / path, False) for _, path, _ in build_audio_variants(row))
+        if row_failed:
             row["status"] = "failed"
-            logging.error(
-                "Failed to generate id=%s word=%s audio=%s",
-                row["id"],
-                word,
-                row["audio_file"],
-            )
-
+        elif complete:
+            row["status"] = "generated"
+        elif row["status"].lower() != "failed":
+            row["status"] = "pending"
         save_csv_rows(csv_path, rows)
-        time.sleep(max(args.delay, 0))
 
     print("\nDone")
     print(f"Generated: {generated}")
@@ -440,6 +459,7 @@ def build_arg_parser() -> argparse.ArgumentParser:
 
     parser.add_argument("--dry-run", action="store_true", help="Preview without API calls")
     parser.add_argument("--force", action="store_true", help="Overwrite existing MP3 files")
+    parser.add_argument("--clips", choices=("all", "combined", "practice", "word", "sentence"), default="all", help="Audio types to generate (practice: word and sentence)")
 
     parser.add_argument(
         "--delay",
@@ -469,6 +489,11 @@ def build_arg_parser() -> argparse.ArgumentParser:
         "--import-md",
         type=str,
         help="Import markdown bullet list into vocabulary.csv",
+    )
+    parser.add_argument(
+        "--append-sentences",
+        type=str,
+        help="Append standalone sentences from a Markdown source to the existing CSV",
     )
     parser.add_argument(
         "--import-overwrite",
@@ -516,6 +541,23 @@ def main() -> int:
             print(f"Import failed: {ex}")
             return 1
 
+        if args.import_only and not args.append_sentences:
+            return 0
+
+    if args.append_sentences:
+        markdown_path = Path(args.append_sentences)
+        if not markdown_path.is_absolute():
+            markdown_path = root / markdown_path
+        csv_path = root / args.csv
+        try:
+            rows = load_csv_rows(csv_path)
+            added = append_standalone_sentences(markdown_path, rows)
+            if added:
+                save_csv_rows(csv_path, rows)
+            print(f"Added {added} standalone sentences to {csv_path.name}")
+        except Exception as ex:
+            print(f"Sentence import failed: {ex}")
+            return 1
         if args.import_only:
             return 0
 

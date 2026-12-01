@@ -1,0 +1,81 @@
+import tempfile
+import unittest
+from pathlib import Path
+from unittest.mock import patch
+
+from generate_audio import append_standalone_sentences, build_arg_parser, build_audio_variants, generate_audio, load_csv_rows, parse_markdown_vocabulary, save_csv_rows
+
+
+class AudioVariantsTests(unittest.TestCase):
+    def test_variants_keep_combined_and_add_separate_references(self):
+        row = {"id": "001", "word": "需要", "example": "我们需要更多数据。", "audio_file": "audio/001_需要.mp3"}
+        self.assertEqual(
+            build_audio_variants(row),
+            [
+                ("combined", "audio/001_需要.mp3", "需要。\n需要。\n我们需要更多数据。"),
+                ("word", "audio/001_需要_word.mp3", "需要。"),
+                ("sentence", "audio/001_需要_sentence.mp3", "我们需要更多数据。"),
+            ],
+        )
+
+    def test_all_csv_entries_match_mandarin_source(self):
+        root = Path(__file__).resolve().parent
+        rows = load_csv_rows(root / "vocabulary.csv")
+        source = parse_markdown_vocabulary(root / "Download the updated Mandarin vocabulary file.md")
+        words = [row for row in rows if row["example"]]
+        self.assertEqual(len(words), 317)
+        self.assertEqual([(row["word"], row["example"]) for row in words], [(row["word"], row["example"]) for row in source])
+        self.assertTrue(all(len(build_audio_variants(row)) == 3 for row in words))
+        expected = list(words)
+        append_standalone_sentences(root / "Download the updated Mandarin vocabulary file.md", expected)
+        self.assertEqual([(row["category"], row["word"]) for row in rows if not row["example"]], [(row["category"], row["word"]) for row in expected if not row["example"]])
+
+    def test_standalone_sentences_are_complete_and_idempotent(self):
+        root = Path(__file__).resolve().parent
+        rows = [row for row in load_csv_rows(root / "vocabulary.csv") if row["example"]]
+        source = root / "Download the updated Mandarin vocabulary file.md"
+        self.assertEqual(append_standalone_sentences(source, rows), 77)
+        self.assertEqual(append_standalone_sentences(source, rows), 0)
+        self.assertEqual(len(rows), 394)
+        self.assertEqual(build_audio_variants(rows[-1])[0][0], "sentence")
+
+    def test_import_ignores_english_notes(self):
+        with tempfile.TemporaryDirectory() as directory:
+            source = Path(directory) / "vocabulary.md"
+            source.write_text("# Words\n- **需要** — 我们需要更多数据。\n# Notes\n- 200 project - management sentences\n", encoding="utf-8")
+            rows = parse_markdown_vocabulary(source)
+        self.assertEqual(len(rows), 1)
+        self.assertEqual(rows[0]["word"], "需要")
+
+    def test_existing_combined_audio_is_preserved_when_generating_references(self):
+        root = Path(__file__).resolve().parent
+        row = load_csv_rows(root / "vocabulary.csv")[0]
+        with tempfile.TemporaryDirectory() as directory:
+            project = Path(directory)
+            save_csv_rows(project / "vocabulary.csv", [row])
+            combined = project / row["audio_file"]
+            combined.parent.mkdir(parents=True)
+            combined.write_bytes(b"existing")
+            args = build_arg_parser().parse_args(["--delay", "0"])
+            with patch("generate_audio.__file__", str(project / "generate_audio.py")), patch("generate_audio.setup_logging"), patch("generate_audio.get_credentials", return_value=("key", "voice")), patch("generate_audio.request_tts_audio", return_value=b"new") as request:
+                self.assertEqual(generate_audio(args), 0)
+            self.assertEqual(combined.read_bytes(), b"existing")
+            self.assertEqual(request.call_count, 2)
+            self.assertEqual(load_csv_rows(project / "vocabulary.csv")[0]["status"], "generated")
+            self.assertTrue(all((project / path).exists() for _, path, _ in build_audio_variants(row)))
+
+    def test_partial_clip_run_keeps_failed_status_for_missing_clips(self):
+        root = Path(__file__).resolve().parent
+        row = load_csv_rows(root / "vocabulary.csv")[0]
+        row["status"] = "failed"
+        with tempfile.TemporaryDirectory() as directory:
+            project = Path(directory)
+            save_csv_rows(project / "vocabulary.csv", [row])
+            args = build_arg_parser().parse_args(["--clips", "word", "--delay", "0"])
+            with patch("generate_audio.__file__", str(project / "generate_audio.py")), patch("generate_audio.setup_logging"), patch("generate_audio.get_credentials", return_value=("key", "voice")), patch("generate_audio.request_tts_audio", return_value=b"new"):
+                self.assertEqual(generate_audio(args), 0)
+            self.assertEqual(load_csv_rows(project / "vocabulary.csv")[0]["status"], "failed")
+
+
+if __name__ == "__main__":
+    unittest.main()

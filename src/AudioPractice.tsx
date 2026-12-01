@@ -1,20 +1,28 @@
 import { useEffect, useRef, useState } from 'react'
 import { Mic, Pause, Play, Square } from 'lucide-react'
 import type { VocabularyItem } from './vocabulary'
+import PitchComparison from './PitchComparison'
 
 export default function AudioPractice({ item }: { item: VocabularyItem }) {
   const [available, setAvailable] = useState<boolean | null>(null)
   const [playing, setPlaying] = useState(false)
   const [recording, setRecording] = useState(false)
   const [recordingUrl, setRecordingUrl] = useState('')
+  const [recordedBlob, setRecordedBlob] = useState<Blob | null>(null)
+  const [mode, setMode] = useState<'word' | 'sentence'>(item.example ? 'word' : 'sentence')
+  const [referenceAvailable, setReferenceAvailable] = useState<boolean | null>(null)
+  const [referencePlaying, setReferencePlaying] = useState(false)
   const [message, setMessage] = useState('')
   const audioRef = useRef<HTMLAudioElement | null>(null)
+  const referenceRef = useRef<HTMLAudioElement | null>(null)
   const recorderRef = useRef<MediaRecorder | null>(null)
   const streamRef = useRef<MediaStream | null>(null)
   const chunksRef = useRef<Blob[]>([])
   const recordingUrlRef = useRef('')
   const mountedRef = useRef(true)
   const audioUrl = `/${item.audio_file.split('/').map(encodeURIComponent).join('/')}`
+  const referencePath = item.example ? item.audio_file.replace(/(\.[^./]+)$/, `_${mode}$1`) : item.audio_file
+  const referenceUrl = `/${referencePath.split('/').map(encodeURIComponent).join('/')}`
 
   useEffect(() => {
     mountedRef.current = true
@@ -37,6 +45,18 @@ export default function AudioPractice({ item }: { item: VocabularyItem }) {
     return () => controller.abort()
   }, [audioUrl])
 
+  useEffect(() => {
+    const controller = new AbortController()
+    setReferenceAvailable(null)
+    setReferencePlaying(false)
+    fetch(referenceUrl, { method: 'HEAD', signal: controller.signal })
+      .then((response) => setReferenceAvailable(response.ok && (response.headers.get('content-type') || '').toLowerCase().startsWith('audio/')))
+      .catch((error: unknown) => {
+        if (!(error instanceof DOMException && error.name === 'AbortError')) setReferenceAvailable(false)
+      })
+    return () => controller.abort()
+  }, [referenceUrl])
+
   async function toggleAudio() {
     const audio = audioRef.current
     if (!audio) return
@@ -49,6 +69,24 @@ export default function AudioPractice({ item }: { item: VocabularyItem }) {
     } catch {
       setMessage('Audio could not be played. Check that the MP3 is available.')
     }
+  }
+
+  async function toggleReference() {
+    const audio = referenceRef.current
+    if (!audio) return
+    if (!audio.paused) { audio.pause(); return }
+    try { await audio.play() } catch { setMessage('Reference audio could not be played.') }
+  }
+
+  function changeMode(nextMode: 'word' | 'sentence') {
+    if (recording || mode === nextMode) return
+    referenceRef.current?.pause()
+    if (recordingUrlRef.current) URL.revokeObjectURL(recordingUrlRef.current)
+    recordingUrlRef.current = ''
+    setRecordingUrl('')
+    setRecordedBlob(null)
+    setMessage('')
+    setMode(nextMode)
   }
 
   async function startRecording() {
@@ -73,9 +111,11 @@ export default function AudioPractice({ item }: { item: VocabularyItem }) {
         streamRef.current = null
         if (!mountedRef.current) return
         if (recordingUrlRef.current) URL.revokeObjectURL(recordingUrlRef.current)
-        const url = URL.createObjectURL(new Blob(chunksRef.current, { type: recorder.mimeType || 'audio/webm' }))
+        const blob = new Blob(chunksRef.current, { type: recorder.mimeType || 'audio/webm' })
+        const url = URL.createObjectURL(blob)
         recordingUrlRef.current = url
         setRecordingUrl(url)
+        setRecordedBlob(blob)
         setRecording(false)
       }
       recorder.start()
@@ -88,19 +128,32 @@ export default function AudioPractice({ item }: { item: VocabularyItem }) {
 
   return (
     <div className="audio-practice">
-      <audio ref={audioRef} src={audioUrl} onPlay={() => setPlaying(true)} onPause={() => setPlaying(false)} onEnded={() => setPlaying(false)} onError={() => setAvailable(false)} />
-      <div className="audio-actions">
+      {item.example && <audio ref={audioRef} src={audioUrl} onPlay={() => setPlaying(true)} onPause={() => setPlaying(false)} onEnded={() => setPlaying(false)} onError={() => setAvailable(false)} />}
+      {item.example && <div className="audio-actions">
         <button className="primary-button" onClick={toggleAudio} disabled={available !== true}>
-          {playing ? <Pause size={17} /> : <Play size={17} fill="currentColor" />} Listen
+          {playing ? <Pause size={17} /> : <Play size={17} fill="currentColor" />} Listen to word + example
+        </button>
+      </div>}
+      {item.example && available === false && <p className="audio-note">Full listening track not available yet.</p>}
+      <div className="practice-modes" role="group" aria-label="Pronunciation practice type">
+        {item.example && <button className={mode === 'word' ? 'active' : ''} aria-pressed={mode === 'word'} disabled={recording} onClick={() => changeMode('word')}>Word</button>}
+        <button className={mode === 'sentence' ? 'active' : ''} aria-pressed={mode === 'sentence'} disabled={recording} onClick={() => changeMode('sentence')}>Sentence</button>
+      </div>
+      <p className="practice-prompt" lang="zh-Hans">{mode === 'word' ? item.word : (item.example || item.word)}</p>
+      <audio ref={referenceRef} src={referenceUrl} onPlay={() => setReferencePlaying(true)} onPause={() => setReferencePlaying(false)} onEnded={() => setReferencePlaying(false)} onError={() => setReferenceAvailable(false)} />
+      <div className="audio-actions">
+        <button className="reference-button" onClick={toggleReference} disabled={referenceAvailable !== true}>
+          {referencePlaying ? <Pause size={16} /> : <Play size={16} />} Listen to {mode}
         </button>
         <button className={`record-button ${recording ? 'is-recording' : ''}`} onClick={recording ? () => recorderRef.current?.stop() : startRecording}>
           {recording ? <Square size={16} fill="currentColor" /> : <Mic size={17} />} {recording ? 'Stop recording' : 'Record yourself'}
         </button>
       </div>
-      {available === false && <p className="audio-note">Audio not available for this word yet.</p>}
+      {referenceAvailable === false && <p className="audio-note">{mode === 'word' ? 'Word' : 'Sentence'} reference audio not available yet.</p>}
       {recording && <p className="audio-note recording-note"><span /> Recording on this device</p>}
       {recordingUrl && <div className="recorded-audio"><span>Your recording</span><audio controls src={recordingUrl} /></div>}
       {message && <p className="audio-note error-note" role="status">{message}</p>}
+      <PitchComparison referenceUrl={referenceUrl} recording={recordedBlob} />
     </div>
   )
 }
