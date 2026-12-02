@@ -1,4 +1,4 @@
-import type { TrackId, TrackMeta, WordItem } from '../types/curriculum'
+import type { TrackId, TrackLevel, TrackMeta, WordItem } from '../types/curriculum'
 
 export const AVAILABLE_TRACKS: TrackMeta[] = [
   {
@@ -82,7 +82,6 @@ function parseCsv(csv: string, trackId: TrackId): WordItem[] {
     word: columnIndex(['word']),
     phonetic: columnIndex(['phonetic', 'romanization']),
     translation: columnIndex(['translation', 'meaning']),
-    example: columnIndex(['example', 'examplesentence']),
     audioFile: columnIndex(['audiofile', 'audio']),
     level: columnIndex(['level']),
   }
@@ -95,6 +94,7 @@ function parseCsv(csv: string, trackId: TrackId): WordItem[] {
   }
 
   const iconIndex = columnIndex(['icon'])
+  const categoryIndex = columnIndex(['category'])
   const rows = lines.slice(1).map((line, index) => {
     const values = parseCsvLine(line, index + 2)
     const value = (column: number) => values[column] ?? ''
@@ -103,11 +103,15 @@ function parseCsv(csv: string, trackId: TrackId): WordItem[] {
       word: value(requiredColumns.word),
       phonetic: value(requiredColumns.phonetic),
       translation: value(requiredColumns.translation),
-      example: value(requiredColumns.example),
+      example: value(columnIndex(['example', 'examplesentence'])),
       audioFile: value(requiredColumns.audioFile),
       trackId,
       level: value(requiredColumns.level),
       ...(iconIndex >= 0 && value(iconIndex) ? { icon: value(iconIndex) } : {}),
+      ...(categoryIndex >= 0 &&
+      (value(categoryIndex) === 'toddler' || value(categoryIndex) === 'adult')
+        ? { category: value(categoryIndex) as 'toddler' | 'adult' }
+        : {}),
     }
 
     if (!item.id || !item.word || !item.audioFile || !item.level) {
@@ -119,16 +123,105 @@ function parseCsv(csv: string, trackId: TrackId): WordItem[] {
   return rows
 }
 
-export async function loadTrackWords(trackMeta: TrackMeta): Promise<WordItem[]> {
-  const baseUrl = import.meta.env.BASE_URL
-  const csvPath = trackMeta.csvPath.replace(/^\/+/, '')
-  const response = await fetch(`${baseUrl}${csvPath}`)
+function isTrackId(value: unknown): value is TrackId {
+  return (
+    value === 'hsk1' ||
+    value === 'amsterdamse-schoollijst' ||
+    value === 'cantonese-starter' ||
+    value === 'english-phonics' ||
+    value === 'business-mandarin' ||
+    value === 'mandarin-hsk' ||
+    value === 'cantonese-edb' ||
+    value === 'dutch-bak' ||
+    value === 'mandarin-business'
+  )
+}
 
+function isLanguage(value: unknown): value is TrackMeta['language'] {
+  return value === 'zh-CN' || value === 'zh-HK' || value === 'nl-NL' || value === 'en-US'
+}
+
+function isTrackLevel(value: unknown): value is TrackLevel {
+  if (!value || typeof value !== 'object') return false
+  const level = value as Record<string, unknown>
+  return (
+    typeof level.id === 'string' &&
+    typeof level.title === 'string' &&
+    typeof level.file === 'string' &&
+    (level.code === undefined || typeof level.code === 'string') &&
+    (level.category === undefined ||
+      level.category === 'toddler' ||
+      level.category === 'adult')
+  )
+}
+
+function parseManifestTrack(value: unknown): TrackMeta {
+  if (!value || typeof value !== 'object') {
+    throw new Error('Track manifest contains an invalid track')
+  }
+  const track = value as Record<string, unknown>
+  if (
+    !isTrackId(track.id) ||
+    typeof track.title !== 'string' ||
+    typeof track.description !== 'string' ||
+    !isLanguage(track.language) ||
+    (track.category !== 'toddler' && track.category !== 'adult')
+  ) {
+    throw new Error('Track manifest contains incomplete track metadata')
+  }
+  const rawLevels = track.levels
+  if (!Array.isArray(rawLevels) || !rawLevels.every(isTrackLevel)) {
+    throw new Error(`Track manifest entry "${track.id}" has invalid levels`)
+  }
+  return {
+    id: track.id,
+    title: track.title,
+    description: track.description,
+    language: track.language,
+    category: track.category,
+    levels: rawLevels,
+  }
+}
+
+export async function loadAvailableTracks(): Promise<TrackMeta[]> {
+  const response = await fetch(`${import.meta.env.BASE_URL}tracks/manifest.json`)
   if (!response.ok) {
-    throw new Error(
-      `Could not load "${trackMeta.title}" CSV (${response.status} ${response.statusText})`,
+    throw new Error(`Could not load track manifest (${response.status} ${response.statusText})`)
+  }
+  const manifest: unknown = await response.json()
+  if (
+    !manifest ||
+    typeof manifest !== 'object' ||
+    !Array.isArray((manifest as Record<string, unknown>).tracks)
+  ) {
+    throw new Error('Track manifest must contain a tracks array')
+  }
+  const tracks = (manifest as { tracks: unknown[] }).tracks.map(parseManifestTrack)
+  if (!tracks.length) throw new Error('Track manifest contains no tracks')
+  return tracks
+}
+
+async function loadTrackCsv(path: string, title: string): Promise<string> {
+  const response = await fetch(`${import.meta.env.BASE_URL}${path.replace(/^\/+/, '')}`)
+  if (!response.ok) {
+    throw new Error(`Could not load "${title}" CSV (${response.status} ${response.statusText})`)
+  }
+  return response.text()
+}
+
+export async function loadTrackWords(trackMeta: TrackMeta): Promise<WordItem[]> {
+  if (trackMeta.levels?.length) {
+    const csvFiles = await Promise.all(
+      trackMeta.levels.map(async (level) => ({
+        level,
+        csv: await loadTrackCsv(`tracks/${level.file}`, `${trackMeta.title}: ${level.title}`),
+      })),
     )
+    return csvFiles.flatMap(({ csv }) => parseCsv(csv, trackMeta.id))
   }
 
-  return parseCsv(await response.text(), trackMeta.id)
+  if (!trackMeta.csvPath) {
+    throw new Error(`Track "${trackMeta.title}" has no CSV file`)
+  }
+  return parseCsv(await loadTrackCsv(trackMeta.csvPath, trackMeta.title), trackMeta.id)
 }

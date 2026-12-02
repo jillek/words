@@ -1,0 +1,184 @@
+{
+  "version": 1,
+  "sources": [
+    {
+      "name": "HSK Meaning (Separate Pinyin), krmanik/cedict-json",
+      "url": "https://github.com/krmanik/cedict-json/tree/63c2569948629323b515833930fdd10f285401b6/HSK%20Meaning/Separate%20Pinyin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes": "Filtered by HSK level and converted to the app CSV schema."
+    },
+    {
+      "name": "CC-CEDICT",
+      "url": "https://www.mdbg.net/chinese/export/cedict/cedict_1_0_ts_utf-8_mdbg.txt.gz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes": "Used to enrich migrated business vocabulary with pinyin and English definitions."
+    },
+    {
+      "name": "Local vocabulary.csv",
+      "license": "Local project source",
+      "changes": "Migrated as a multi-topic Mandarin vocabulary track; retained requested grooming_beauty.csv filename."
+    },
+    {
+      "name": "Original starter fallback lists",
+      "license": "Original project content",
+      "changes": "Used for Cantonese, Dutch BAK, and any HSK level whose download is unavailable."
+    }
+  ],
+  "tracks": [
+    {
+      "id": "mandarin-hsk",
+      "title": "Mandarin HSK 1-9",
+      "description": "Mandarin vocabulary organized by HSK level.",
+      "language": "zh-CN",
+      "category": "adult",
+      "levels": [
+        {
+          "id": "hsk1",
+          "title": "HSK 1 (Beginner)",
+          "file": "mandarin/hsk1.csv",
+          "code": "HSK1"
+        },
+        {
+          "id": "hsk2",
+          "title": "HSK 2 (Elementary)",
+          "file": "mandarin/hsk2.csv",
+          "code": "HSK2"
+        },
+        {
+          "id": "hsk3",
+          "title": "HSK 3 (Intermediate)",
+          "file": "mandarin/hsk3.csv",
+          "code": "HSK3"
+        },
+        {
+          "id": "hsk4",
+          "title": "HSK 4 (Upper Intermediate)",
+          "file": "mandarin/hsk4.csv",
+          "code": "HSK4"
+        },
+        {
+          "id": "hsk5",
+          "title": "HSK 5 (Advanced)",
+          "file": "mandarin/hsk5.csv",
+          "code": "HSK5"
+        },
+        {
+          "id": "hsk6",
+          "title": "HSK 6 (Proficient)",
+          "file": "mandarin/hsk6.csv",
+          "code": "HSK6"
+        },
+        {
+          "id": "hsk7-9",
+          "title": "HSK 7-9 (Advanced)",
+          "file": "mandarin/hsk7_9.csv",
+          "code": "HSK7-9"
+        }
+      ]
+    },
+    {
+      "id": "cantonese-edb",
+      "title": "Hong Kong EDB School Cantonese",
+      "description": "Starter Jyutping vocabulary for Hong Kong school stages.",
+      "language": "zh-HK",
+      "category": "toddler",
+      "levels": [
+        {
+          "id": "pn",
+          "title": "Pre-Nursery (PN)",
+          "file": "cantonese/pn.csv",
+          "code": "PN",
+          "category": "toddler"
+        },
+        {
+          "id": "k1",
+          "title": "Kindergarten 1 (K1)",
+          "file": "cantonese/k1.csv",
+          "code": "K1",
+          "category": "toddler"
+        },
+        {
+          "id": "k2",
+          "title": "Kindergarten 2 (K2)",
+          "file": "cantonese/k2.csv",
+          "code": "K2",
+          "category": "toddler"
+        },
+        {
+          "id": "k3",
+          "title": "Kindergarten 3 (K3)",
+          "file": "cantonese/k3.csv",
+          "code": "K3",
+          "category": "toddler"
+        },
+        {
+          "id": "primary_ks1",
+          "title": "Primary Key Stage 1",
+          "file": "cantonese/primary_ks1.csv",
+          "code": "PRIMARY KS1",
+          "category": "adult"
+        },
+        {
+          "id": "primary_ks2",
+          "title": "Primary Key Stage 2",
+          "file": "cantonese/primary_ks2.csv",
+          "code": "PRIMARY KS2",
+          "category": "adult"
+        }
+      ]
+    },
+    {
+      "id": "dutch-bak",
+      "title": "Basiswoordenlijst Amsterdamse Kleuters (BAK)",
+      "description": "Dutch vocabulary for toddlers and kindergarten learners.",
+      "language": "nl-NL",
+      "category": "toddler",
+      "levels": [
+        {
+          "id": "peuters",
+          "title": "Peuters (2-4 jaar)",
+          "file": "dutch_bak/peuters.csv",
+          "code": "Peuters (2-4 jaar)"
+        },
+        {
+          "id": "kleuters_groep1",
+          "title": "Kleuters Groep 1",
+          "file": "dutch_bak/kleuters_groep1.csv",
+          "code": "Kleuters Groep 1"
+        },
+        {
+          "id": "kleuters_groep2",
+          "title": "Kleuters Groep 2",
+          "file": "dutch_bak/kleuters_groep2.csv",
+          "code": "Kleuters Groep 2"
+        }
+      ]
+    },
+    {
+      "id": "mandarin-business",
+      "title": "Mandarin Project, Engineering & Grooming Vocabulary",
+      "description": "Project, engineering, and grooming vocabulary migrated from vocabulary.csv.",
+      "language": "zh-CN",
+      "category": "adult",
+      "levels": [
+        {
+          "id": "all",
+          "title": "Full Vocabulary",
+          "file": "mandarin/grooming_beauty.csv",
+          "code": "All"
+        }
+      ]
+    }
+  ],
+  "build": {
+    "hskSourceFallbackLevels": [],
+    "hskDownloadWarnings": [],
+    "ccCedictLoaded": true,
+    "cantoneseUsesOriginalStarterLists": true,
+    "dutchUsesOriginalStarterLists": true,
+    "businessEntriesSegmented": 208,
+    "businessEntriesMissingEnrichment": 0
+  }
+}

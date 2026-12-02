@@ -4,7 +4,7 @@ import AudioPractice from './AudioPractice'
 import TrackSelector from './components/TrackSelector'
 import WordCard from './components/WordCard'
 import type { TrackMeta, WordItem } from './types/curriculum'
-import { AVAILABLE_TRACKS, loadTrackWords } from './utils/trackLoader'
+import { loadTrackWords } from './utils/trackLoader'
 import type { VocabularyItem } from './vocabulary'
 
 interface ProgressState {
@@ -87,6 +87,12 @@ function App() {
   }, [track, trackLoadVersion])
 
   const levels = Array.from(new Set(words.map((word) => word.level)))
+  const levelTitles = new Map(
+    (track?.levels ?? []).map((trackLevel) => [
+      trackLevel.code ?? trackLevel.id,
+      trackLevel.title,
+    ]),
+  )
   const search = query.trim().toLowerCase()
   const filtered = words.filter((word) => {
     const text = `${word.word} ${word.phonetic} ${word.translation} ${word.example}`.toLowerCase()
@@ -100,6 +106,7 @@ function App() {
   })
 
   const item = words.find((word) => word.id === selectedId) ?? words[0]
+  const activeCategory = item?.category ?? track?.category
   const selectedIndex = item ? filtered.findIndex((word) => word.id === item.id) : -1
   const itemKey = item ? progressKey(item) : ''
   const isFavorite = Boolean(item && progress.favorites.includes(itemKey))
@@ -178,7 +185,7 @@ function App() {
               <div className="select-wrap">
                 <select value={level} onChange={(event) => setLevel(event.target.value)} aria-label="Filter by level">
                   <option>All levels</option>
-                  {levels.map((wordLevel) => <option key={wordLevel}>{wordLevel}</option>)}
+                  {levels.map((wordLevel) => <option key={wordLevel} value={wordLevel}>{levelTitles.get(wordLevel) ?? wordLevel}</option>)}
                 </select>
                 <ChevronDown size={15} />
               </div>
@@ -233,10 +240,10 @@ function App() {
                     <Heart size={20} fill={isFavorite ? 'currentColor' : 'none'} />
                   </button>
                 </div>
-                <WordCard key={`${track.id}:${item.id}`} word={item} category={track.category} />
+                <WordCard key={`${track.id}:${item.id}`} word={item} category={item.category ?? track.category} />
                 {practiceItem && <AudioPractice key={`audio:${track.id}:${item.id}`} item={practiceItem} lang={track.language} />}
                 <div className="card-footer">
-                  <span className="track-language-label">{track.language} · {track.category}</span>
+                  <span className="track-language-label">{track.language} · {activeCategory}</span>
                   <button className={`mark-button ${isPracticed ? 'marked' : ''}`} onClick={() => toggleProgress('practiced', itemKey)}>
                     <Check size={16} /> {isPracticed ? 'Practiced' : 'Mark practiced'}
                   </button>

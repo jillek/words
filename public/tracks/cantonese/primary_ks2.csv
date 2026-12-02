@@ -1,0 +1,16 @@
+id,word,phonetic,translation,level,category,icon,audio_file
+yue-primary_ks2-001,自然,zi6 jin4,nature,PRIMARY KS2,adult,🌿,audio/cantonese/primary_ks2/001.mp3
+yue-primary_ks2-002,環境,waan4 ging2,environment,PRIMARY KS2,adult,🌎,audio/cantonese/primary_ks2/002.mp3
+yue-primary_ks2-003,植物,zin6 mat6,plant,PRIMARY KS2,adult,🌱,audio/cantonese/primary_ks2/003.mp3
+yue-primary_ks2-004,昆蟲,kwan1 cung4,insect,PRIMARY KS2,adult,🐞,audio/cantonese/primary_ks2/004.mp3
+yue-primary_ks2-005,太空,taai3 hung1,outer space,PRIMARY KS2,adult,🚀,audio/cantonese/primary_ks2/005.mp3
+yue-primary_ks2-006,地球,dei6 kau4,Earth,PRIMARY KS2,adult,🌍,audio/cantonese/primary_ks2/006.mp3
+yue-primary_ks2-007,科學,fo1 hok6,science,PRIMARY KS2,adult,🔬,audio/cantonese/primary_ks2/007.mp3
+yue-primary_ks2-008,歷史,lik6 si2,history,PRIMARY KS2,adult,📖,audio/cantonese/primary_ks2/008.mp3
+yue-primary_ks2-009,文化,man4 faa3,culture,PRIMARY KS2,adult,🎭,audio/cantonese/primary_ks2/009.mp3
+yue-primary_ks2-010,音樂,jam1 ngok6,music,PRIMARY KS2,adult,🎵,audio/cantonese/primary_ks2/010.mp3
+yue-primary_ks2-011,藝術,ngai6 seot6,art,PRIMARY KS2,adult,🎨,audio/cantonese/primary_ks2/011.mp3
+yue-primary_ks2-012,社區,se5 keoi1,community,PRIMARY KS2,adult,🏘️,audio/cantonese/primary_ks2/012.mp3
+yue-primary_ks2-013,合作,hap6 zok3,cooperation,PRIMARY KS2,adult,🤝,audio/cantonese/primary_ks2/013.mp3
+yue-primary_ks2-014,責任,zaak3 jam6,responsibility,PRIMARY KS2,adult,✅,audio/cantonese/primary_ks2/014.mp3
+yue-primary_ks2-015,未來,mei6 loi4,future,PRIMARY KS2,adult,🔮,audio/cantonese/primary_ks2/015.mp3

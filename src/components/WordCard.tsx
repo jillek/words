@@ -8,6 +8,10 @@ const trackLanguages: Record<TrackId, Language> = {
   'cantonese-starter': 'zh-HK',
   'english-phonics': 'en-US',
   'business-mandarin': 'zh-CN',
+  'mandarin-hsk': 'zh-CN',
+  'cantonese-edb': 'zh-HK',
+  'dutch-bak': 'nl-NL',
+  'mandarin-business': 'zh-CN',
 }
 
 const iconMap: Record<string, string> = {
@@ -43,7 +47,7 @@ export default function WordCard({ word, category }: WordCardProps) {
   const [playbackRate, setPlaybackRate] = useState(1)
   const [audioError, setAudioError] = useState('')
   const iconKey = word.icon?.trim().toLowerCase()
-  const illustration = iconKey ? iconMap[iconKey] ?? '✨' : '✨'
+  const illustration = iconKey ? iconMap[iconKey] ?? word.icon ?? '✨' : '✨'
   const isIllustrated = category === 'toddler' || Boolean(word.icon)
   const audioSrc = `/${word.audioFile.replace(/^\/+/, '').split('/').map(encodeURIComponent).join('/')}`
   const language = trackLanguages[word.trackId]

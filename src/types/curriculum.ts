@@ -4,6 +4,10 @@ export type TrackId =
   | 'cantonese-starter'
   | 'english-phonics'
   | 'business-mandarin'
+  | 'mandarin-hsk'
+  | 'cantonese-edb'
+  | 'dutch-bak'
+  | 'mandarin-business'
 
 export type Language = 'zh-CN' | 'zh-HK' | 'nl-NL' | 'en-US'
 
@@ -17,6 +21,15 @@ export interface WordItem {
   audioFile: string
   trackId: TrackId
   level: string
+  category?: 'toddler' | 'adult'
+}
+
+export interface TrackLevel {
+  id: string
+  title: string
+  file: string
+  code?: string
+  category?: 'toddler' | 'adult'
 }
 
 export interface TrackMeta {
@@ -25,5 +38,6 @@ export interface TrackMeta {
   description: string
   language: Language
   category: 'toddler' | 'adult'
-  csvPath: string
+  csvPath?: string
+  levels?: TrackLevel[]
 }

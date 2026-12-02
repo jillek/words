@@ -1,0 +1,16 @@
+id,word,phonetic,translation,level,category,icon,audio_file
+yue-k2-001,公園,gung1 jyun4,park,K2,toddler,🌳,audio/cantonese/k2/001.mp3
+yue-k2-002,學校,hok6 haau6,school,K2,toddler,🏫,audio/cantonese/k2/002.mp3
+yue-k2-003,老師,lou5 si1,teacher,K2,toddler,👩‍🏫,audio/cantonese/k2/003.mp3
+yue-k2-004,同學,tung4 hok6,classmate,K2,toddler,🧒,audio/cantonese/k2/004.mp3
+yue-k2-005,早餐,zou2 caan1,breakfast,K2,toddler,🍞,audio/cantonese/k2/005.mp3
+yue-k2-006,牛奶,ngau4 naai5,milk,K2,toddler,🥛,audio/cantonese/k2/006.mp3
+yue-k2-007,雞蛋,gai1 daan2,egg,K2,toddler,🥚,audio/cantonese/k2/007.mp3
+yue-k2-008,衣服,ji1 fuk6,clothes,K2,toddler,👕,audio/cantonese/k2/008.mp3
+yue-k2-009,帽,mou2,hat,K2,toddler,🧢,audio/cantonese/k2/009.mp3
+yue-k2-010,雨傘,jyu5 saan3,umbrella,K2,toddler,☂️,audio/cantonese/k2/010.mp3
+yue-k2-011,屋,uk1,house,K2,toddler,🏠,audio/cantonese/k2/011.mp3
+yue-k2-012,窗,coeng1,window,K2,toddler,🪟,audio/cantonese/k2/012.mp3
+yue-k2-013,門,mun4,door,K2,toddler,🚪,audio/cantonese/k2/013.mp3
+yue-k2-014,高,gou1,"tall, high",K2,toddler,⬆️,audio/cantonese/k2/014.mp3
+yue-k2-015,快,faai3,fast,K2,toddler,⚡,audio/cantonese/k2/015.mp3

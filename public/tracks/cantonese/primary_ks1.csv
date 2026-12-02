@@ -1,0 +1,16 @@
+id,word,phonetic,translation,level,category,icon,audio_file
+yue-primary_ks1-001,家庭,gaa1 ting4,family,PRIMARY KS1,adult,🏠,audio/cantonese/primary_ks1/001.mp3
+yue-primary_ks1-002,健康,gin6 hong1,health,PRIMARY KS1,adult,❤️,audio/cantonese/primary_ks1/002.mp3
+yue-primary_ks1-003,食物,sik6 mat6,food,PRIMARY KS1,adult,🍚,audio/cantonese/primary_ks1/003.mp3
+yue-primary_ks1-004,水果,seoi2 gwo2,fruit,PRIMARY KS1,adult,🍎,audio/cantonese/primary_ks1/004.mp3
+yue-primary_ks1-005,蔬菜,so1 coi3,vegetables,PRIMARY KS1,adult,🥬,audio/cantonese/primary_ks1/005.mp3
+yue-primary_ks1-006,運動,wan6 dung6,exercise,PRIMARY KS1,adult,⚽,audio/cantonese/primary_ks1/006.mp3
+yue-primary_ks1-007,安全,on1 cyun4,safety,PRIMARY KS1,adult,🦺,audio/cantonese/primary_ks1/007.mp3
+yue-primary_ks1-008,天氣,tin1 hei3,weather,PRIMARY KS1,adult,🌦️,audio/cantonese/primary_ks1/008.mp3
+yue-primary_ks1-009,季節,gwai3 zit3,season,PRIMARY KS1,adult,🍂,audio/cantonese/primary_ks1/009.mp3
+yue-primary_ks1-010,動物,dung6 mat6,animal,PRIMARY KS1,adult,🐾,audio/cantonese/primary_ks1/010.mp3
+yue-primary_ks1-011,海洋,hoi2 joeng4,ocean,PRIMARY KS1,adult,🌊,audio/cantonese/primary_ks1/011.mp3
+yue-primary_ks1-012,交通,gaau1 tung1,transport,PRIMARY KS1,adult,🚌,audio/cantonese/primary_ks1/012.mp3
+yue-primary_ks1-013,城市,sing4 si5,city,PRIMARY KS1,adult,🏙️,audio/cantonese/primary_ks1/013.mp3
+yue-primary_ks1-014,農場,nung4 coeng4,farm,PRIMARY KS1,adult,🚜,audio/cantonese/primary_ks1/014.mp3
+yue-primary_ks1-015,圖書館,tou4 syu1 gun2,library,PRIMARY KS1,adult,📚,audio/cantonese/primary_ks1/015.mp3

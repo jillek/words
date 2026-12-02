@@ -1,0 +1,967 @@
+id,word,phonetic,translation,level,category,icon,audio_file
+zh-hsk3-001,爱心,ài xīn,love; compassion; caring,HSK3,adult,,audio/mandarin/hsk3/001.mp3
+zh-hsk3-002,安排,ān pái,to arrange; to plan; to set up,HSK3,adult,,audio/mandarin/hsk3/002.mp3
+zh-hsk3-003,安装,ān zhuāng,to install; to erect; to fix,HSK3,adult,,audio/mandarin/hsk3/003.mp3
+zh-hsk3-004,按,àn,to press; to push; to leave aside or shelve,HSK3,adult,,audio/mandarin/hsk3/004.mp3
+zh-hsk3-005,按照,àn zhào,according to; in accordance with; in the light of,HSK3,adult,,audio/mandarin/hsk3/005.mp3
+zh-hsk3-006,把,bǎ bà,to hold; to contain; to grasp,HSK3,adult,,audio/mandarin/hsk3/006.mp3
+zh-hsk3-007,把握,bǎ wò,to grasp (also fig.); to seize; to hold,HSK3,adult,,audio/mandarin/hsk3/007.mp3
+zh-hsk3-008,白,Bái bái,surname Bai; white; snowy,HSK3,adult,,audio/mandarin/hsk3/008.mp3
+zh-hsk3-009,白菜,bái cài,"Chinese cabbage; pak choi; CL:棵[ke1], 個|个[ge4]",HSK3,adult,,audio/mandarin/hsk3/009.mp3
+zh-hsk3-010,班级,bān jí,class (group of students); grade (in school),HSK3,adult,,audio/mandarin/hsk3/010.mp3
+zh-hsk3-011,搬,bān,to move (i.e. relocate oneself); to move (sth relatively heavy or bulky); to shift,HSK3,adult,,audio/mandarin/hsk3/011.mp3
+zh-hsk3-012,搬家,bān jiā,to move house; removal,HSK3,adult,,audio/mandarin/hsk3/012.mp3
+zh-hsk3-013,板,bǎn pàn,board; plank; plate,HSK3,adult,,audio/mandarin/hsk3/013.mp3
+zh-hsk3-014,办理,bàn lǐ,to handle; to transact; to conduct,HSK3,adult,,audio/mandarin/hsk3/014.mp3
+zh-hsk3-015,保,Bǎo bǎo,Bulgaria; Bulgarian; abbr. for 保加利亞|保加利亚[Bao3 jia1 li4 ya4],HSK3,adult,,audio/mandarin/hsk3/015.mp3
+zh-hsk3-016,保安,bǎo ān,to ensure public security; to ensure safety (for workers engaged in production); public security,HSK3,adult,,audio/mandarin/hsk3/016.mp3
+zh-hsk3-017,保持,bǎo chí,to keep; to maintain; to hold,HSK3,adult,,audio/mandarin/hsk3/017.mp3
+zh-hsk3-018,保存,bǎo cún,to conserve; to preserve; to keep,HSK3,adult,,audio/mandarin/hsk3/018.mp3
+zh-hsk3-019,保护,bǎo hù,to protect; to defend; to safeguard,HSK3,adult,,audio/mandarin/hsk3/019.mp3
+zh-hsk3-020,保留,bǎo liú,to retain; to continue to have; to preserve,HSK3,adult,,audio/mandarin/hsk3/020.mp3
+zh-hsk3-021,保险,bǎo xiǎn,insurance; to insure; safe,HSK3,adult,,audio/mandarin/hsk3/021.mp3
+zh-hsk3-022,保证,bǎo zhèng,guarantee; to guarantee; to ensure,HSK3,adult,,audio/mandarin/hsk3/022.mp3
+zh-hsk3-023,报,bào,to announce; to inform; report,HSK3,adult,,audio/mandarin/hsk3/023.mp3
+zh-hsk3-024,报到,bào dào,to report for duty; to check in; to register,HSK3,adult,,audio/mandarin/hsk3/024.mp3
+zh-hsk3-025,报道,bào dào,"to report (news); report; CL:篇[pian1],份[fen4]",HSK3,adult,,audio/mandarin/hsk3/025.mp3
+zh-hsk3-026,报告,bào gào,to inform; to report; to make known,HSK3,adult,,audio/mandarin/hsk3/026.mp3
+zh-hsk3-027,背,bēi bèi,variant of 背[bei1]; to be burdened; to carry on the back or shoulder,HSK3,adult,,audio/mandarin/hsk3/027.mp3
+zh-hsk3-028,北部,běi bù,northern part,HSK3,adult,,audio/mandarin/hsk3/028.mp3
+zh-hsk3-029,背后,bèi hòu,behind; at the back; in the rear,HSK3,adult,,audio/mandarin/hsk3/029.mp3
+zh-hsk3-030,被,bèi,quilt; by; (indicates passive-voice clauses),HSK3,adult,,audio/mandarin/hsk3/030.mp3
+zh-hsk3-031,被子,bèi zi,quilt; CL:床[chuang2],HSK3,adult,,audio/mandarin/hsk3/031.mp3
+zh-hsk3-032,本来,běn lái,original; originally; at first,HSK3,adult,,audio/mandarin/hsk3/032.mp3
+zh-hsk3-033,本领,běn lǐng,skill; ability; capability,HSK3,adult,,audio/mandarin/hsk3/033.mp3
+zh-hsk3-034,本事,běn shì běn shi,source material; original story; ability,HSK3,adult,,audio/mandarin/hsk3/034.mp3
+zh-hsk3-035,比较,bǐ jiào,to compare; to contrast; comparatively,HSK3,adult,,audio/mandarin/hsk3/035.mp3
+zh-hsk3-036,比例,bǐ lì,proportion; scale,HSK3,adult,,audio/mandarin/hsk3/036.mp3
+zh-hsk3-037,比赛,bǐ sài,"competition (sports etc); match; CL:場|场[chang3],次[ci4]",HSK3,adult,,audio/mandarin/hsk3/037.mp3
+zh-hsk3-038,必然,bì rán,inevitable; certain; necessity,HSK3,adult,,audio/mandarin/hsk3/038.mp3
+zh-hsk3-039,必要,bì yào,necessary; essential; indispensable,HSK3,adult,,audio/mandarin/hsk3/039.mp3
+zh-hsk3-040,变化,biàn huà,change; variation; to change,HSK3,adult,,audio/mandarin/hsk3/040.mp3
+zh-hsk3-041,变为,biàn wéi,to change into,HSK3,adult,,audio/mandarin/hsk3/041.mp3
+zh-hsk3-042,标题,biāo tí,title; heading; headline,HSK3,adult,,audio/mandarin/hsk3/042.mp3
+zh-hsk3-043,标准,biāo zhǔn,(an official) standard; norm; criterion,HSK3,adult,,audio/mandarin/hsk3/043.mp3
+zh-hsk3-044,表达,biǎo dá,to express; to convey,HSK3,adult,,audio/mandarin/hsk3/044.mp3
+zh-hsk3-045,表格,biǎo gé,"form; table; CL:張|张[zhang1],份[fen4]",HSK3,adult,,audio/mandarin/hsk3/045.mp3
+zh-hsk3-046,表面,biǎo miàn,surface; face; outside,HSK3,adult,,audio/mandarin/hsk3/046.mp3
+zh-hsk3-047,表明,biǎo míng,to make clear; to make known; to state clearly,HSK3,adult,,audio/mandarin/hsk3/047.mp3
+zh-hsk3-048,表现,biǎo xiàn,to show; to show off; to display,HSK3,adult,,audio/mandarin/hsk3/048.mp3
+zh-hsk3-049,表演,biǎo yǎn,play; show; performance,HSK3,adult,,audio/mandarin/hsk3/049.mp3
+zh-hsk3-050,并,bìng,and; furthermore; also,HSK3,adult,,audio/mandarin/hsk3/050.mp3
+zh-hsk3-051,并且,bìng qiě,and; besides; moreover,HSK3,adult,,audio/mandarin/hsk3/051.mp3
+zh-hsk3-052,播出,bō chū,to broadcast; to put out TV programs,HSK3,adult,,audio/mandarin/hsk3/052.mp3
+zh-hsk3-053,播放,bō fàng,to broadcast; to transmit,HSK3,adult,,audio/mandarin/hsk3/053.mp3
+zh-hsk3-054,不必,bù bì,need not; does not have to; not necessarily,HSK3,adult,,audio/mandarin/hsk3/054.mp3
+zh-hsk3-055,不断,bù duàn,unceasing; uninterrupted; continuous,HSK3,adult,,audio/mandarin/hsk3/055.mp3
+zh-hsk3-056,不论,bù lùn,"whatever; no matter what (who, how etc); regardless of",HSK3,adult,,audio/mandarin/hsk3/056.mp3
+zh-hsk3-057,补,bǔ,to repair; to patch; to mend,HSK3,adult,,audio/mandarin/hsk3/057.mp3
+zh-hsk3-058,补充,bǔ chōng,to replenish; to supplement; to complement,HSK3,adult,,audio/mandarin/hsk3/058.mp3
+zh-hsk3-059,不安,bù ān,unpeaceful; unstable; uneasy,HSK3,adult,,audio/mandarin/hsk3/059.mp3
+zh-hsk3-060,不得不,bù dé bù,have no choice or option but to; cannot but; have to,HSK3,adult,,audio/mandarin/hsk3/060.mp3
+zh-hsk3-061,不光,bù guāng,not the only one; not only,HSK3,adult,,audio/mandarin/hsk3/061.mp3
+zh-hsk3-062,不仅,bù jǐn,not only (this one); not just (...) but also,HSK3,adult,,audio/mandarin/hsk3/062.mp3
+zh-hsk3-063,布,bù,variant of 布[bu4]; to announce; to spread,HSK3,adult,,audio/mandarin/hsk3/063.mp3
+zh-hsk3-064,步,Bù bù,surname Bu; a step; a pace,HSK3,adult,,audio/mandarin/hsk3/064.mp3
+zh-hsk3-065,部,bù,ministry; department; section,HSK3,adult,,audio/mandarin/hsk3/065.mp3
+zh-hsk3-066,部门,bù mén,department; branch; section,HSK3,adult,,audio/mandarin/hsk3/066.mp3
+zh-hsk3-067,部长,bù zhǎng,head of a (government etc) department; section chief; section head,HSK3,adult,,audio/mandarin/hsk3/067.mp3
+zh-hsk3-068,才能,cái néng,talent; ability; capacity,HSK3,adult,,audio/mandarin/hsk3/068.mp3
+zh-hsk3-069,采取,cǎi qǔ,"to adopt or carry out (measures, policies, course of action); to take",HSK3,adult,,audio/mandarin/hsk3/069.mp3
+zh-hsk3-070,采用,cǎi yòng,to adopt; to employ; to use,HSK3,adult,,audio/mandarin/hsk3/070.mp3
+zh-hsk3-071,彩色,cǎi sè,color; multi-colored; CL:種|种[zhong3],HSK3,adult,,audio/mandarin/hsk3/071.mp3
+zh-hsk3-072,曾经,céng jīng,once; already; former,HSK3,adult,,audio/mandarin/hsk3/072.mp3
+zh-hsk3-073,产生,chǎn shēng,to arise; to come into being; to come about,HSK3,adult,,audio/mandarin/hsk3/073.mp3
+zh-hsk3-074,长城,Cháng chéng,the Great Wall,HSK3,adult,,audio/mandarin/hsk3/074.mp3
+zh-hsk3-075,长处,cháng chù,good aspects; strong points,HSK3,adult,,audio/mandarin/hsk3/075.mp3
+zh-hsk3-076,长期,cháng qī,long term; long time; long range (of a forecast),HSK3,adult,,audio/mandarin/hsk3/076.mp3
+zh-hsk3-077,厂,hǎn chǎng,"'cliff' radical in Chinese characters (Kangxi radical 27), occurring in 原, 历, 压 etc; factory; yard",HSK3,adult,,audio/mandarin/hsk3/077.mp3
+zh-hsk3-078,场合,chǎng hé,situation; occasion; context,HSK3,adult,,audio/mandarin/hsk3/078.mp3
+zh-hsk3-079,场所,chǎng suǒ,location; place,HSK3,adult,,audio/mandarin/hsk3/079.mp3
+zh-hsk3-080,超级,chāo jí,super-; ultra-; hyper-,HSK3,adult,,audio/mandarin/hsk3/080.mp3
+zh-hsk3-081,朝,Cháo cháo zhāo,abbr. for 朝鮮|朝鲜[Chao2 xian3] Korea; imperial or royal court; government,HSK3,adult,,audio/mandarin/hsk3/081.mp3
+zh-hsk3-082,吵,chǎo,to quarrel; to make a noise; noisy,HSK3,adult,,audio/mandarin/hsk3/082.mp3
+zh-hsk3-083,吵架,chǎo jià,to quarrel; to have a row; quarrel,HSK3,adult,,audio/mandarin/hsk3/083.mp3
+zh-hsk3-084,衬衫,chèn shān,shirt; blouse; CL:件[jian4],HSK3,adult,,audio/mandarin/hsk3/084.mp3
+zh-hsk3-085,衬衣,chèn yī,shirt; CL:件[jian4],HSK3,adult,,audio/mandarin/hsk3/085.mp3
+zh-hsk3-086,称为,chēng wéi,called; to call sth (by a name); to name,HSK3,adult,,audio/mandarin/hsk3/086.mp3
+zh-hsk3-087,成功,Chéng gōng chéng gōng,"Chenggong or Chengkung town in Taitung county 臺東縣|台东县[Tai2 dong1 xian4], southeast Taiwan; success; to succeed",HSK3,adult,,audio/mandarin/hsk3/087.mp3
+zh-hsk3-088,成果,chéng guǒ,result; achievement; gain,HSK3,adult,,audio/mandarin/hsk3/088.mp3
+zh-hsk3-089,成就,chéng jiù,accomplishment; success; achievement,HSK3,adult,,audio/mandarin/hsk3/089.mp3
+zh-hsk3-090,成立,chéng lì,to establish; to set up; to be tenable,HSK3,adult,,audio/mandarin/hsk3/090.mp3
+zh-hsk3-091,成熟,chéng shú,mature; ripe; to mature,HSK3,adult,,audio/mandarin/hsk3/091.mp3
+zh-hsk3-092,成员,chéng yuán,member,HSK3,adult,,audio/mandarin/hsk3/092.mp3
+zh-hsk3-093,成长,chéng zhǎng,to mature; to grow; growth,HSK3,adult,,audio/mandarin/hsk3/093.mp3
+zh-hsk3-094,城,chéng,city walls; city; town,HSK3,adult,,audio/mandarin/hsk3/094.mp3
+zh-hsk3-095,城市,chéng shì,city; town; CL:座[zuo4],HSK3,adult,,audio/mandarin/hsk3/095.mp3
+zh-hsk3-096,程度,chéng dù,degree (level or extent); level; CL:個|个[ge4],HSK3,adult,,audio/mandarin/hsk3/096.mp3
+zh-hsk3-097,持续,chí xù,to continue; to persist; sustainable,HSK3,adult,,audio/mandarin/hsk3/097.mp3
+zh-hsk3-098,充满,chōng mǎn,full of; brimming with; very full,HSK3,adult,,audio/mandarin/hsk3/098.mp3
+zh-hsk3-099,重,chóng zhòng,to repeat; repetition; again,HSK3,adult,,audio/mandarin/hsk3/099.mp3
+zh-hsk3-100,初,chū,at first; (at the) beginning; first,HSK3,adult,,audio/mandarin/hsk3/100.mp3
+zh-hsk3-101,初步,chū bù,initial; preliminary; tentative,HSK3,adult,,audio/mandarin/hsk3/101.mp3
+zh-hsk3-102,初级,chū jí,junior; primary,HSK3,adult,,audio/mandarin/hsk3/102.mp3
+zh-hsk3-103,初中,chū zhōng,junior high school; abbr. for 初級中學|初级中学[chu1 ji2 zhong1 xue2],HSK3,adult,,audio/mandarin/hsk3/103.mp3
+zh-hsk3-104,除了,chú le,besides; apart from (... also...); in addition to,HSK3,adult,,audio/mandarin/hsk3/104.mp3
+zh-hsk3-105,处理,chǔ lǐ,to handle; to treat; to deal with,HSK3,adult,,audio/mandarin/hsk3/105.mp3
+zh-hsk3-106,传,chuán zhuàn,to pass on; to spread; to transmit,HSK3,adult,,audio/mandarin/hsk3/106.mp3
+zh-hsk3-107,传播,chuán bō,to disseminate; to propagate; to spread,HSK3,adult,,audio/mandarin/hsk3/107.mp3
+zh-hsk3-108,传来,chuán lái,(of a sound) to come through; to be heard; (of news) to arrive,HSK3,adult,,audio/mandarin/hsk3/108.mp3
+zh-hsk3-109,传说,chuán shuō,legend; folklore; to repeat from mouth to mouth,HSK3,adult,,audio/mandarin/hsk3/109.mp3
+zh-hsk3-110,创新,chuàng xīn,innovation; to bring forth new ideas; to blaze new trails,HSK3,adult,,audio/mandarin/hsk3/110.mp3
+zh-hsk3-111,创业,chuàng yè,to begin an undertaking; to start a major task; to initiate,HSK3,adult,,audio/mandarin/hsk3/111.mp3
+zh-hsk3-112,创造,chuàng zào,to create; to bring about; to produce,HSK3,adult,,audio/mandarin/hsk3/112.mp3
+zh-hsk3-113,创作,chuàng zuò,to create; to produce; to write,HSK3,adult,,audio/mandarin/hsk3/113.mp3
+zh-hsk3-114,从来,cóng lái,always; at all times; never (if used in negative sentence),HSK3,adult,,audio/mandarin/hsk3/114.mp3
+zh-hsk3-115,从前,cóng qián,previously; formerly; once upon a time,HSK3,adult,,audio/mandarin/hsk3/115.mp3
+zh-hsk3-116,从事,cóng shì,to go for; to engage in; to undertake,HSK3,adult,,audio/mandarin/hsk3/116.mp3
+zh-hsk3-117,村,cūn,village; variant of 村[cun1],HSK3,adult,,audio/mandarin/hsk3/117.mp3
+zh-hsk3-118,存,cún,to exist; to deposit; to store,HSK3,adult,,audio/mandarin/hsk3/118.mp3
+zh-hsk3-119,存在,cún zài,to exist; to be; existence,HSK3,adult,,audio/mandarin/hsk3/119.mp3
+zh-hsk3-120,错误,cuò wù,error; mistake; CL:個|个[ge4],HSK3,adult,,audio/mandarin/hsk3/120.mp3
+zh-hsk3-121,达到,dá dào,to reach; to achieve; to attain,HSK3,adult,,audio/mandarin/hsk3/121.mp3
+zh-hsk3-122,打破,dǎ pò,to break; to smash,HSK3,adult,,audio/mandarin/hsk3/122.mp3
+zh-hsk3-123,打听,dǎ ting,to ask about; to make some inquiries; to ask around,HSK3,adult,,audio/mandarin/hsk3/123.mp3
+zh-hsk3-124,大概,dà gài,roughly; probably; rough,HSK3,adult,,audio/mandarin/hsk3/124.mp3
+zh-hsk3-125,大使馆,dà shǐ guǎn,"embassy; CL:座[zuo4],個|个[ge4]",HSK3,adult,,audio/mandarin/hsk3/125.mp3
+zh-hsk3-126,大约,dà yuē,approximately; probably,HSK3,adult,,audio/mandarin/hsk3/126.mp3
+zh-hsk3-127,大夫,dà fū dài fu,senior official (in imperial China); doctor; physician,HSK3,adult,,audio/mandarin/hsk3/127.mp3
+zh-hsk3-128,代,dài,to substitute; to act on behalf of others; to replace,HSK3,adult,,audio/mandarin/hsk3/128.mp3
+zh-hsk3-129,代表,dài biǎo,"representative; delegate; CL:位[wei4],個|个[ge4],名[ming2]",HSK3,adult,,audio/mandarin/hsk3/129.mp3
+zh-hsk3-130,代表团,dài biǎo tuán,delegation; CL:個|个[ge4],HSK3,adult,,audio/mandarin/hsk3/130.mp3
+zh-hsk3-131,带动,dài dòng,to spur; to provide impetus; to drive,HSK3,adult,,audio/mandarin/hsk3/131.mp3
+zh-hsk3-132,带领,dài lǐng,to guide; to lead,HSK3,adult,,audio/mandarin/hsk3/132.mp3
+zh-hsk3-133,单元,dān yuán,unit (forming an entity); element; (in a residential building) entrance or staircase,HSK3,adult,,audio/mandarin/hsk3/133.mp3
+zh-hsk3-134,当初,dāng chū,at that time; originally,HSK3,adult,,audio/mandarin/hsk3/134.mp3
+zh-hsk3-135,当地,dāng dì,local,HSK3,adult,,audio/mandarin/hsk3/135.mp3
+zh-hsk3-136,当然,dāng rán,only natural; as it should be; certainly,HSK3,adult,,audio/mandarin/hsk3/136.mp3
+zh-hsk3-137,当中,dāng zhōng,among; in the middle; in the center,HSK3,adult,,audio/mandarin/hsk3/137.mp3
+zh-hsk3-138,刀,Dāo dāo,surname Dao; knife; blade,HSK3,adult,,audio/mandarin/hsk3/138.mp3
+zh-hsk3-139,导演,dǎo yǎn,to direct; director (film etc),HSK3,adult,,audio/mandarin/hsk3/139.mp3
+zh-hsk3-140,到达,dào dá,to reach; to arrive,HSK3,adult,,audio/mandarin/hsk3/140.mp3
+zh-hsk3-141,到底,dào dǐ,finally; in the end; when all is said and done,HSK3,adult,,audio/mandarin/hsk3/141.mp3
+zh-hsk3-142,得分,dé fēn,to score,HSK3,adult,,audio/mandarin/hsk3/142.mp3
+zh-hsk3-143,等待,děng dài,to wait; to wait for,HSK3,adult,,audio/mandarin/hsk3/143.mp3
+zh-hsk3-144,底下,dǐ xia,the location below sth; afterwards,HSK3,adult,,audio/mandarin/hsk3/144.mp3
+zh-hsk3-145,地区,dì qū,local; regional; district (not necessarily formal administrative unit),HSK3,adult,,audio/mandarin/hsk3/145.mp3
+zh-hsk3-146,电视剧,diàn shì jù,TV play; soap opera; CL:部[bu4],HSK3,adult,,audio/mandarin/hsk3/146.mp3
+zh-hsk3-147,电视台,diàn shì tái,television station; CL:個|个[ge4],HSK3,adult,,audio/mandarin/hsk3/147.mp3
+zh-hsk3-148,电台,diàn tái,transmitter-receiver; broadcasting station; radio station,HSK3,adult,,audio/mandarin/hsk3/148.mp3
+zh-hsk3-149,电子邮件,diàn zǐ yóu jiàn,"email; CL:封[feng1],份[fen4]",HSK3,adult,,audio/mandarin/hsk3/149.mp3
+zh-hsk3-150,调,diào tiáo,to transfer; to move (troops or cadres); to investigate,HSK3,adult,,audio/mandarin/hsk3/150.mp3
+zh-hsk3-151,调查,diào chá,investigation; inquiry; to investigate,HSK3,adult,,audio/mandarin/hsk3/151.mp3
+zh-hsk3-152,订,dìng,to agree; to conclude; to draw up,HSK3,adult,,audio/mandarin/hsk3/152.mp3
+zh-hsk3-153,定期,dìng qī,at set dates; at regular intervals; periodic,HSK3,adult,,audio/mandarin/hsk3/153.mp3
+zh-hsk3-154,东部,dōng bù,the east; eastern part,HSK3,adult,,audio/mandarin/hsk3/154.mp3
+zh-hsk3-155,动力,dòng lì,power; motion; propulsion,HSK3,adult,,audio/mandarin/hsk3/155.mp3
+zh-hsk3-156,动人,dòng rén,touching; moving,HSK3,adult,,audio/mandarin/hsk3/156.mp3
+zh-hsk3-157,读者,dú zhě,reader; CL:個|个[ge4],HSK3,adult,,audio/mandarin/hsk3/157.mp3
+zh-hsk3-158,短处,duǎn chù,shortcoming; defect; fault,HSK3,adult,,audio/mandarin/hsk3/158.mp3
+zh-hsk3-159,短裤,duǎn kù,short pants; shorts,HSK3,adult,,audio/mandarin/hsk3/159.mp3
+zh-hsk3-160,短期,duǎn qī,short term; short-term,HSK3,adult,,audio/mandarin/hsk3/160.mp3
+zh-hsk3-161,断,duàn,to break; to snap; to cut off,HSK3,adult,,audio/mandarin/hsk3/161.mp3
+zh-hsk3-162,队员,duì yuán,team member,HSK3,adult,,audio/mandarin/hsk3/162.mp3
+zh-hsk3-163,对待,duì dài,to treat; treatment,HSK3,adult,,audio/mandarin/hsk3/163.mp3
+zh-hsk3-164,对方,duì fāng,counterpart; other person involved; opposite side,HSK3,adult,,audio/mandarin/hsk3/164.mp3
+zh-hsk3-165,对手,duì shǒu,opponent; rival; competitor,HSK3,adult,,audio/mandarin/hsk3/165.mp3
+zh-hsk3-166,对象,duì xiàng,target; object; partner,HSK3,adult,,audio/mandarin/hsk3/166.mp3
+zh-hsk3-167,顿,dùn,to stop; to pause; to arrange,HSK3,adult,,audio/mandarin/hsk3/167.mp3
+zh-hsk3-168,发表,fā biǎo,to issue; to publish,HSK3,adult,,audio/mandarin/hsk3/168.mp3
+zh-hsk3-169,发出,fā chū,"to issue (an order, decree etc); to send out; to dispatch",HSK3,adult,,audio/mandarin/hsk3/169.mp3
+zh-hsk3-170,发达,fā dá,developed (country etc); flourishing; to develop,HSK3,adult,,audio/mandarin/hsk3/170.mp3
+zh-hsk3-171,发动,fā dòng,to start; to launch; to unleash,HSK3,adult,,audio/mandarin/hsk3/171.mp3
+zh-hsk3-172,发明,fā míng,to invent; an invention; CL:個|个[ge4],HSK3,adult,,audio/mandarin/hsk3/172.mp3
+zh-hsk3-173,发生,fā shēng,to happen; to occur; to take place,HSK3,adult,,audio/mandarin/hsk3/173.mp3
+zh-hsk3-174,发送,fā sòng,to transmit; to dispatch; to issue (an official document or credential),HSK3,adult,,audio/mandarin/hsk3/174.mp3
+zh-hsk3-175,发言,fā yán,to make a speech; statement; utterance,HSK3,adult,,audio/mandarin/hsk3/175.mp3
+zh-hsk3-176,发展,fā zhǎn,development; growth; to develop,HSK3,adult,,audio/mandarin/hsk3/176.mp3
+zh-hsk3-177,反对,fǎn duì,to fight against; to oppose; to be opposed to,HSK3,adult,,audio/mandarin/hsk3/177.mp3
+zh-hsk3-178,反复,fǎn fù,variant of 反覆|反复[fan3 fu4]; repeatedly; over and over,HSK3,adult,,audio/mandarin/hsk3/178.mp3
+zh-hsk3-179,反应,fǎn yìng,to react; to respond; reaction,HSK3,adult,,audio/mandarin/hsk3/179.mp3
+zh-hsk3-180,反正,fǎn zhèng,anyway; in any case; to come over from the enemy's side,HSK3,adult,,audio/mandarin/hsk3/180.mp3
+zh-hsk3-181,范围,fàn wéi,range; scope; limit,HSK3,adult,,audio/mandarin/hsk3/181.mp3
+zh-hsk3-182,方式,fāng shì,way; manner; style,HSK3,adult,,audio/mandarin/hsk3/182.mp3
+zh-hsk3-183,防,fáng,to protect; to defend; to guard against,HSK3,adult,,audio/mandarin/hsk3/183.mp3
+zh-hsk3-184,防止,fáng zhǐ,to prevent; to guard against; to take precautions,HSK3,adult,,audio/mandarin/hsk3/184.mp3
+zh-hsk3-185,房东,fáng dōng,landlord,HSK3,adult,,audio/mandarin/hsk3/185.mp3
+zh-hsk3-186,房屋,fáng wū,"house; building; CL:所[suo3],套[tao4]",HSK3,adult,,audio/mandarin/hsk3/186.mp3
+zh-hsk3-187,房租,fáng zū,rent for a room or house,HSK3,adult,,audio/mandarin/hsk3/187.mp3
+zh-hsk3-188,访问,fǎng wèn,to visit; to call on; to interview,HSK3,adult,,audio/mandarin/hsk3/188.mp3
+zh-hsk3-189,放到,fàng dào,Put in,HSK3,adult,,audio/mandarin/hsk3/189.mp3
+zh-hsk3-190,飞行,fēi xíng,(of planes etc) to fly; flying; flight,HSK3,adult,,audio/mandarin/hsk3/190.mp3
+zh-hsk3-191,费,Fèi fèi,surname Fei; to cost; to spend,HSK3,adult,,audio/mandarin/hsk3/191.mp3
+zh-hsk3-192,费用,fèi yòng,cost; expenditure; expense,HSK3,adult,,audio/mandarin/hsk3/192.mp3
+zh-hsk3-193,分别,fēn bié,to part or leave each other; to distinguish; difference,HSK3,adult,,audio/mandarin/hsk3/193.mp3
+zh-hsk3-194,分配,fēn pèi,to distribute; to assign; to allocate,HSK3,adult,,audio/mandarin/hsk3/194.mp3
+zh-hsk3-195,分组,fēn zǔ,to divide into groups; subgroup,HSK3,adult,,audio/mandarin/hsk3/195.mp3
+zh-hsk3-196,丰富,fēng fù,to enrich; rich; plentiful,HSK3,adult,,audio/mandarin/hsk3/196.mp3
+zh-hsk3-197,风险,fēng xiǎn,risk; hazard,HSK3,adult,,audio/mandarin/hsk3/197.mp3
+zh-hsk3-198,否定,fǒu dìng,to negate; to deny; to reject,HSK3,adult,,audio/mandarin/hsk3/198.mp3
+zh-hsk3-199,否认,fǒu rèn,to declare to be untrue; to deny,HSK3,adult,,audio/mandarin/hsk3/199.mp3
+zh-hsk3-200,服装,fú zhuāng,dress; clothing; costume,HSK3,adult,,audio/mandarin/hsk3/200.mp3
+zh-hsk3-201,福,Fú fú,surname Fu; abbr. for Fujian province 福建省[Fu2 jian4 sheng3]; good fortune,HSK3,adult,,audio/mandarin/hsk3/201.mp3
+zh-hsk3-202,父母,fù mǔ,father and mother; parents,HSK3,adult,,audio/mandarin/hsk3/202.mp3
+zh-hsk3-203,父亲,fù qīn,father; also pr. [fu4 qin5]; CL:個|个[ge4],HSK3,adult,,audio/mandarin/hsk3/203.mp3
+zh-hsk3-204,付,Fù fù,surname Fu; to pay; to hand over to,HSK3,adult,,audio/mandarin/hsk3/204.mp3
+zh-hsk3-205,负责,fù zé,to be in charge of; to take responsibility for; to be to blame,HSK3,adult,,audio/mandarin/hsk3/205.mp3
+zh-hsk3-206,复印,fù yìn,to photocopy; to duplicate a document,HSK3,adult,,audio/mandarin/hsk3/206.mp3
+zh-hsk3-207,复杂,fù zá,complicated; complex,HSK3,adult,,audio/mandarin/hsk3/207.mp3
+zh-hsk3-208,富,Fù fù,surname Fu; rich; abundant,HSK3,adult,,audio/mandarin/hsk3/208.mp3
+zh-hsk3-209,改进,gǎi jìn,to improve; to make better; CL:個|个[ge4],HSK3,adult,,audio/mandarin/hsk3/209.mp3
+zh-hsk3-210,改造,gǎi zào,to transform; to reform; to remodel,HSK3,adult,,audio/mandarin/hsk3/210.mp3
+zh-hsk3-211,概念,gài niàn,concept; idea; CL:個|个[ge4],HSK3,adult,,audio/mandarin/hsk3/211.mp3
+zh-hsk3-212,赶,gǎn,to overtake; to catch up with; to hurry,HSK3,adult,,audio/mandarin/hsk3/212.mp3
+zh-hsk3-213,赶到,gǎn dào,to hurry (to some place),HSK3,adult,,audio/mandarin/hsk3/213.mp3
+zh-hsk3-214,赶紧,gǎn jǐn,hurriedly; without delay,HSK3,adult,,audio/mandarin/hsk3/214.mp3
+zh-hsk3-215,赶快,gǎn kuài,at once; immediately,HSK3,adult,,audio/mandarin/hsk3/215.mp3
+zh-hsk3-216,敢,gǎn,to dare; daring; (polite) may I venture,HSK3,adult,,audio/mandarin/hsk3/216.mp3
+zh-hsk3-217,感冒,gǎn mào,"to catch cold; (common) cold; CL:場|场[chang2],次[ci4]",HSK3,adult,,audio/mandarin/hsk3/217.mp3
+zh-hsk3-218,感情,gǎn qíng,emotion; sentiment; affection,HSK3,adult,,audio/mandarin/hsk3/218.mp3
+zh-hsk3-219,感受,gǎn shòu,to sense; perception; to feel (through the senses),HSK3,adult,,audio/mandarin/hsk3/219.mp3
+zh-hsk3-220,干吗,gàn má,see 幹嘛|干嘛[gan4 ma2],HSK3,adult,,audio/mandarin/hsk3/220.mp3
+zh-hsk3-221,高速,gāo sù,high speed,HSK3,adult,,audio/mandarin/hsk3/221.mp3
+zh-hsk3-222,高速公路,gāo sù gōng lù,expressway; highway; freeway,HSK3,adult,,audio/mandarin/hsk3/222.mp3
+zh-hsk3-223,告别,gào bié,to leave; to bid farewell to; to say good-bye to,HSK3,adult,,audio/mandarin/hsk3/223.mp3
+zh-hsk3-224,歌迷,gē mí,fan of a singer,HSK3,adult,,audio/mandarin/hsk3/224.mp3
+zh-hsk3-225,歌声,gē shēng,singing voice; fig. original voice of a poet,HSK3,adult,,audio/mandarin/hsk3/225.mp3
+zh-hsk3-226,歌手,gē shǒu,singer,HSK3,adult,,audio/mandarin/hsk3/226.mp3
+zh-hsk3-227,个人,gè rén,individual; personal; oneself,HSK3,adult,,audio/mandarin/hsk3/227.mp3
+zh-hsk3-228,个性,gè xìng,individuality; personality,HSK3,adult,,audio/mandarin/hsk3/228.mp3
+zh-hsk3-229,各,gè,each; every,HSK3,adult,,audio/mandarin/hsk3/229.mp3
+zh-hsk3-230,各地,gè dì,in all parts of (a country); various regions,HSK3,adult,,audio/mandarin/hsk3/230.mp3
+zh-hsk3-231,各位,gè wèi,"everybody; all (guests, colleagues etc); all of you",HSK3,adult,,audio/mandarin/hsk3/231.mp3
+zh-hsk3-232,各种,gè zhǒng,every kind of; all kinds of; various kinds,HSK3,adult,,audio/mandarin/hsk3/232.mp3
+zh-hsk3-233,各自,gè zì,each; respective; apiece,HSK3,adult,,audio/mandarin/hsk3/233.mp3
+zh-hsk3-234,根本,gēn běn,fundamental; basic; root,HSK3,adult,,audio/mandarin/hsk3/234.mp3
+zh-hsk3-235,更加,gèng jiā,more (than sth else); even more,HSK3,adult,,audio/mandarin/hsk3/235.mp3
+zh-hsk3-236,工厂,gōng chǎng,"factory; CL:家[jia1],座[zuo4]",HSK3,adult,,audio/mandarin/hsk3/236.mp3
+zh-hsk3-237,工程师,gōng chéng shī,"engineer; CL:個|个[ge4],位[wei4],名[ming2]",HSK3,adult,,audio/mandarin/hsk3/237.mp3
+zh-hsk3-238,工夫,gōng fū gōng fu,"(old) laborer; period of time (may be months, or mere seconds); spare time",HSK3,adult,,audio/mandarin/hsk3/238.mp3
+zh-hsk3-239,工具,gōng jù,tool; instrument; utensil,HSK3,adult,,audio/mandarin/hsk3/239.mp3
+zh-hsk3-240,工业,gōng yè,industry,HSK3,adult,,audio/mandarin/hsk3/240.mp3
+zh-hsk3-241,工资,gōng zī,"wages; pay; CL:個|个[ge4],份[fen4],月[yue4]",HSK3,adult,,audio/mandarin/hsk3/241.mp3
+zh-hsk3-242,公布,gōng bù,to announce; to make public; to publish,HSK3,adult,,audio/mandarin/hsk3/242.mp3
+zh-hsk3-243,公共,gōng gòng,public; common; communal,HSK3,adult,,audio/mandarin/hsk3/243.mp3
+zh-hsk3-244,公开,gōng kāi,public; to publish; to make public,HSK3,adult,,audio/mandarin/hsk3/244.mp3
+zh-hsk3-245,公民,gōng mín,citizen,HSK3,adult,,audio/mandarin/hsk3/245.mp3
+zh-hsk3-246,公务员,gōng wù yuán,functionary; office-bearer,HSK3,adult,,audio/mandarin/hsk3/246.mp3
+zh-hsk3-247,功夫,gōng fu,skill; art; kung fu,HSK3,adult,,audio/mandarin/hsk3/247.mp3
+zh-hsk3-248,功课,gōng kè,homework; assignment; task,HSK3,adult,,audio/mandarin/hsk3/248.mp3
+zh-hsk3-249,功能,gōng néng,function; capability,HSK3,adult,,audio/mandarin/hsk3/249.mp3
+zh-hsk3-250,共同,gòng tóng,common; joint; jointly,HSK3,adult,,audio/mandarin/hsk3/250.mp3
+zh-hsk3-251,共有,gòng yǒu,to have altogether; in all,HSK3,adult,,audio/mandarin/hsk3/251.mp3
+zh-hsk3-252,姑娘,gū niang,girl; young woman; young lady,HSK3,adult,,audio/mandarin/hsk3/252.mp3
+zh-hsk3-253,古,Gǔ gǔ,surname Gu; ancient; old,HSK3,adult,,audio/mandarin/hsk3/253.mp3
+zh-hsk3-254,古代,gǔ dài,ancient times; olden times,HSK3,adult,,audio/mandarin/hsk3/254.mp3
+zh-hsk3-255,故乡,gù xiāng,home; homeland; native place,HSK3,adult,,audio/mandarin/hsk3/255.mp3
+zh-hsk3-256,挂,guà,to hang or suspend (from a hook etc); to hang up (the phone); (of a line) to be dead,HSK3,adult,,audio/mandarin/hsk3/256.mp3
+zh-hsk3-257,关系,guān xi,relation; relationship; to concern,HSK3,adult,,audio/mandarin/hsk3/257.mp3
+zh-hsk3-258,关注,guān zhù,to pay attention to; to follow sth closely; concern,HSK3,adult,,audio/mandarin/hsk3/258.mp3
+zh-hsk3-259,观察,guān chá,to observe; to watch; to survey,HSK3,adult,,audio/mandarin/hsk3/259.mp3
+zh-hsk3-260,观看,guān kàn,to watch; to view,HSK3,adult,,audio/mandarin/hsk3/260.mp3
+zh-hsk3-261,观念,guān niàn,notion; thought; concept,HSK3,adult,,audio/mandarin/hsk3/261.mp3
+zh-hsk3-262,观众,guān zhòng,spectators; audience; visitors (to an exhibition etc),HSK3,adult,,audio/mandarin/hsk3/262.mp3
+zh-hsk3-263,管,guǎn Guǎn,variant of 管[guan3]; to take care (of); to control,HSK3,adult,,audio/mandarin/hsk3/263.mp3
+zh-hsk3-264,管理,guǎn lǐ,to supervise; to manage; to administer,HSK3,adult,,audio/mandarin/hsk3/264.mp3
+zh-hsk3-265,光,guāng,light; ray; CL:道[dao4],HSK3,adult,,audio/mandarin/hsk3/265.mp3
+zh-hsk3-266,光明,guāng míng,light; radiance; (fig.) bright (prospects etc),HSK3,adult,,audio/mandarin/hsk3/266.mp3
+zh-hsk3-267,广播,guǎng bō,broadcast; CL:個|个[ge4]; broadcasting,HSK3,adult,,audio/mandarin/hsk3/267.mp3
+zh-hsk3-268,广大,guǎng dà,(of an area) vast or extensive; large-scale; widespread,HSK3,adult,,audio/mandarin/hsk3/268.mp3
+zh-hsk3-269,规定,guī dìng,provision; to fix; to set,HSK3,adult,,audio/mandarin/hsk3/269.mp3
+zh-hsk3-270,规范,guī fàn,norm; standard; specification,HSK3,adult,,audio/mandarin/hsk3/270.mp3
+zh-hsk3-271,国内,guó nèi,domestic; internal (to a country); civil,HSK3,adult,,audio/mandarin/hsk3/271.mp3
+zh-hsk3-272,国庆,Guó qìng,National Day,HSK3,adult,,audio/mandarin/hsk3/272.mp3
+zh-hsk3-273,果然,guǒ rán,really; sure enough; as expected,HSK3,adult,,audio/mandarin/hsk3/273.mp3
+zh-hsk3-274,果汁,guǒ zhī,fruit juice,HSK3,adult,,audio/mandarin/hsk3/274.mp3
+zh-hsk3-275,过程,guò chéng,course of events; process; CL:個|个[ge4],HSK3,adult,,audio/mandarin/hsk3/275.mp3
+zh-hsk3-276,过去,guò qù guò qu,(in the) past; former; previous,HSK3,adult,,audio/mandarin/hsk3/276.mp3
+zh-hsk3-277,哈哈,hā hā,(onom.) laughing out loud,HSK3,adult,,audio/mandarin/hsk3/277.mp3
+zh-hsk3-278,海关,hǎi guān,customs (i.e. border crossing inspection); CL:個|个[ge4],HSK3,adult,,audio/mandarin/hsk3/278.mp3
+zh-hsk3-279,害怕,hài pà,to be afraid; to be scared,HSK3,adult,,audio/mandarin/hsk3/279.mp3
+zh-hsk3-280,行,háng xíng,a row; series; age order (of brothers),HSK3,adult,,audio/mandarin/hsk3/280.mp3
+zh-hsk3-281,好好,hǎo hǎo,well; carefully; nicely,HSK3,adult,,audio/mandarin/hsk3/281.mp3
+zh-hsk3-282,好奇,hào qí,inquisitive; curious; inquisitiveness,HSK3,adult,,audio/mandarin/hsk3/282.mp3
+zh-hsk3-283,合,gě hé,"100 ml; one-tenth of a peck; measure for dry grain equal to one-tenth of sheng 升 or liter, or one-hundredth dou 斗",HSK3,adult,,audio/mandarin/hsk3/283.mp3
+zh-hsk3-284,合法,hé fǎ,lawful; legitimate; legal,HSK3,adult,,audio/mandarin/hsk3/284.mp3
+zh-hsk3-285,合格,hé gé,to meet the standard required; qualified; eligible (voter etc),HSK3,adult,,audio/mandarin/hsk3/285.mp3
+zh-hsk3-286,合理,hé lǐ,rational; reasonable; fair,HSK3,adult,,audio/mandarin/hsk3/286.mp3
+zh-hsk3-287,合作,hé zuò,to cooperate; to collaborate; to work together,HSK3,adult,,audio/mandarin/hsk3/287.mp3
+zh-hsk3-288,和平,Hé píng hé píng,"Heping district of Shenyang city 沈陽市|沈阳市, Liaoning; Hoping township in Taichung county 臺中縣|台中县[Tai2 zhong1 xian4], Taiwan; peace",HSK3,adult,,audio/mandarin/hsk3/288.mp3
+zh-hsk3-289,红茶,hóng chá,"black tea; CL:杯[bei1],壺|壶[hu2]",HSK3,adult,,audio/mandarin/hsk3/289.mp3
+zh-hsk3-290,红酒,hóng jiǔ,Red wine,HSK3,adult,,audio/mandarin/hsk3/290.mp3
+zh-hsk3-291,后果,hòu guǒ,consequences; aftermath,HSK3,adult,,audio/mandarin/hsk3/291.mp3
+zh-hsk3-292,后面,hòu mian,rear; back; behind,HSK3,adult,,audio/mandarin/hsk3/292.mp3
+zh-hsk3-293,后年,hòu nián,the year after next,HSK3,adult,,audio/mandarin/hsk3/293.mp3
+zh-hsk3-294,互联网,Hù lián wǎng,Internet,HSK3,adult,,audio/mandarin/hsk3/294.mp3
+zh-hsk3-295,互相,hù xiāng,each other; mutually; mutual,HSK3,adult,,audio/mandarin/hsk3/295.mp3
+zh-hsk3-296,划船,huá chuán,to row a boat; rowing boat; rowing (sport),HSK3,adult,,audio/mandarin/hsk3/296.mp3
+zh-hsk3-297,华人,Huá rén,ethnic Chinese person or people,HSK3,adult,,audio/mandarin/hsk3/297.mp3
+zh-hsk3-298,化,huā huà,variant of 花[hua1]; to make into; to change into,HSK3,adult,,audio/mandarin/hsk3/298.mp3
+zh-hsk3-299,话剧,huà jù,"stage play; modern drama; CL:臺|台[tai2],部[bu4]",HSK3,adult,,audio/mandarin/hsk3/299.mp3
+zh-hsk3-300,话题,huà tí,subject (of a talk or conversation); topic,HSK3,adult,,audio/mandarin/hsk3/300.mp3
+zh-hsk3-301,欢乐,huān lè,gaiety; gladness; glee,HSK3,adult,,audio/mandarin/hsk3/301.mp3
+zh-hsk3-302,环,Huán huán,surname Huan; ring; hoop,HSK3,adult,,audio/mandarin/hsk3/302.mp3
+zh-hsk3-303,环保,huán bǎo,environmental protection; environmentally friendly; abbr. for 環境保護|环境保护[huan2 jing4 bao3 hu4],HSK3,adult,,audio/mandarin/hsk3/303.mp3
+zh-hsk3-304,环境,huán jìng,environment; circumstances; surroundings,HSK3,adult,,audio/mandarin/hsk3/304.mp3
+zh-hsk3-305,会议,huì yì,"meeting; conference; CL:場|场[chang3],屆|届[jie4]",HSK3,adult,,audio/mandarin/hsk3/305.mp3
+zh-hsk3-306,会员,huì yuán,member,HSK3,adult,,audio/mandarin/hsk3/306.mp3
+zh-hsk3-307,活,huó,to live; alive; living,HSK3,adult,,audio/mandarin/hsk3/307.mp3
+zh-hsk3-308,火,Huǒ huǒ,surname Huo; fire; urgent,HSK3,adult,,audio/mandarin/hsk3/308.mp3
+zh-hsk3-309,机器,jī qì,"machine; CL:臺|台[tai2],部[bu4],個|个[ge4]",HSK3,adult,,audio/mandarin/hsk3/309.mp3
+zh-hsk3-310,积极,jī jí,active; energetic; vigorous,HSK3,adult,,audio/mandarin/hsk3/310.mp3
+zh-hsk3-311,基本,jī běn,basic; fundamental; main,HSK3,adult,,audio/mandarin/hsk3/311.mp3
+zh-hsk3-312,基本上,jī běn shang,basically; on the whole,HSK3,adult,,audio/mandarin/hsk3/312.mp3
+zh-hsk3-313,基础,jī chǔ,base; foundation; basis,HSK3,adult,,audio/mandarin/hsk3/313.mp3
+zh-hsk3-314,及时,jí shí,in time; promptly; without delay,HSK3,adult,,audio/mandarin/hsk3/314.mp3
+zh-hsk3-315,…极了,jí le,…Extremely,HSK3,adult,,audio/mandarin/hsk3/315.mp3
+zh-hsk3-316,集体,jí tǐ,collective; social; team,HSK3,adult,,audio/mandarin/hsk3/316.mp3
+zh-hsk3-317,集中,jí zhōng,to concentrate; to centralize; to focus,HSK3,adult,,audio/mandarin/hsk3/317.mp3
+zh-hsk3-318,计算,jì suàn,to count; to calculate; to compute,HSK3,adult,,audio/mandarin/hsk3/318.mp3
+zh-hsk3-319,记录,jì lù,to record; record (written account); note-taker,HSK3,adult,,audio/mandarin/hsk3/319.mp3
+zh-hsk3-320,记者,jì zhě,reporter; journalist; CL:個|个[ge4],HSK3,adult,,audio/mandarin/hsk3/320.mp3
+zh-hsk3-321,纪录,jì lù,"variant of 記錄|记录[ji4 lu4] (but in Taiwan, not for the verb sense 'to record')",HSK3,adult,,audio/mandarin/hsk3/321.mp3
+zh-hsk3-322,纪念,jì niàn,to commemorate; to remember; CL:個|个[ge4],HSK3,adult,,audio/mandarin/hsk3/322.mp3
+zh-hsk3-323,技术,jì shù,technology; technique; skill,HSK3,adult,,audio/mandarin/hsk3/323.mp3
+zh-hsk3-324,继续,jì xù,to continue; to proceed with; to go on with,HSK3,adult,,audio/mandarin/hsk3/324.mp3
+zh-hsk3-325,加工,jiā gōng,to process; processing; working (of machinery),HSK3,adult,,audio/mandarin/hsk3/325.mp3
+zh-hsk3-326,加快,jiā kuài,to accelerate; to speed up,HSK3,adult,,audio/mandarin/hsk3/326.mp3
+zh-hsk3-327,加强,jiā qiáng,to reinforce; to strengthen; to increase,HSK3,adult,,audio/mandarin/hsk3/327.mp3
+zh-hsk3-328,家具,jiā jù,"furniture; CL:件[jian4],套[tao4]",HSK3,adult,,audio/mandarin/hsk3/328.mp3
+zh-hsk3-329,家属,jiā shǔ,family member; (family) dependent,HSK3,adult,,audio/mandarin/hsk3/329.mp3
+zh-hsk3-330,家乡,jiā xiāng,hometown; native place; CL:個|个[ge4],HSK3,adult,,audio/mandarin/hsk3/330.mp3
+zh-hsk3-331,价格,jià gé,price; CL:個|个[ge4],HSK3,adult,,audio/mandarin/hsk3/331.mp3
+zh-hsk3-332,价钱,jià qian,price,HSK3,adult,,audio/mandarin/hsk3/332.mp3
+zh-hsk3-333,价值,jià zhí,"value; worth; fig. values (ethical, cultural etc)",HSK3,adult,,audio/mandarin/hsk3/333.mp3
+zh-hsk3-334,架,jià,to support; frame; rack,HSK3,adult,,audio/mandarin/hsk3/334.mp3
+zh-hsk3-335,坚持,jiān chí,to persevere with; to persist in; to insist on,HSK3,adult,,audio/mandarin/hsk3/335.mp3
+zh-hsk3-336,坚决,jiān jué,firm; resolute; determined,HSK3,adult,,audio/mandarin/hsk3/336.mp3
+zh-hsk3-337,坚强,jiān qiáng,staunch; strong,HSK3,adult,,audio/mandarin/hsk3/337.mp3
+zh-hsk3-338,简单,jiǎn dān,simple; not complicated,HSK3,adult,,audio/mandarin/hsk3/338.mp3
+zh-hsk3-339,简直,jiǎn zhí,simply; at all; practically,HSK3,adult,,audio/mandarin/hsk3/339.mp3
+zh-hsk3-340,建,jiàn,to establish; to found; to set up,HSK3,adult,,audio/mandarin/hsk3/340.mp3
+zh-hsk3-341,建成,jiàn chéng,to establish; to build,HSK3,adult,,audio/mandarin/hsk3/341.mp3
+zh-hsk3-342,建立,jiàn lì,to establish; to set up; to found,HSK3,adult,,audio/mandarin/hsk3/342.mp3
+zh-hsk3-343,建设,jiàn shè,to build; to construct; construction,HSK3,adult,,audio/mandarin/hsk3/343.mp3
+zh-hsk3-344,建议,jiàn yì,to propose; to suggest; to recommend,HSK3,adult,,audio/mandarin/hsk3/344.mp3
+zh-hsk3-345,将近,jiāng jìn,almost; nearly; close to,HSK3,adult,,audio/mandarin/hsk3/345.mp3
+zh-hsk3-346,将来,jiāng lái,in the future; future; the future,HSK3,adult,,audio/mandarin/hsk3/346.mp3
+zh-hsk3-347,交费,jiāo fèi,Pay a fee,HSK3,adult,,audio/mandarin/hsk3/347.mp3
+zh-hsk3-348,交警,jiāo jǐng,traffic police; abbr. for 交通警察,HSK3,adult,,audio/mandarin/hsk3/348.mp3
+zh-hsk3-349,交流,jiāo liú,to exchange; exchange; communication,HSK3,adult,,audio/mandarin/hsk3/349.mp3
+zh-hsk3-350,交往,jiāo wǎng,to associate (with); to have contact (with); to hang out (with),HSK3,adult,,audio/mandarin/hsk3/350.mp3
+zh-hsk3-351,交易,jiāo yì,(business) transaction; business deal; CL:筆|笔[bi3],HSK3,adult,,audio/mandarin/hsk3/351.mp3
+zh-hsk3-352,叫,jiào,to shout; to call; to order,HSK3,adult,,audio/mandarin/hsk3/352.mp3
+zh-hsk3-353,较,jiào,to compare; to dispute; compared to,HSK3,adult,,audio/mandarin/hsk3/353.mp3
+zh-hsk3-354,教材,jiào cái,teaching material; CL:本[ben3],HSK3,adult,,audio/mandarin/hsk3/354.mp3
+zh-hsk3-355,教练,jiào liàn,instructor; sports coach; trainer,HSK3,adult,,audio/mandarin/hsk3/355.mp3
+zh-hsk3-356,结实,jiē shí jiē shi,to bear fruit; rugged; sturdy,HSK3,adult,,audio/mandarin/hsk3/356.mp3
+zh-hsk3-357,接待,jiē dài,to receive (a visitor); to admit (allow sb to enter),HSK3,adult,,audio/mandarin/hsk3/357.mp3
+zh-hsk3-358,接近,jiē jìn,to approach; to get close to,HSK3,adult,,audio/mandarin/hsk3/358.mp3
+zh-hsk3-359,节约,jié yuē,to economize; to conserve (resources); economy,HSK3,adult,,audio/mandarin/hsk3/359.mp3
+zh-hsk3-360,结合,jié hé,to combine; to link; to integrate,HSK3,adult,,audio/mandarin/hsk3/360.mp3
+zh-hsk3-361,结婚,jié hūn,to marry; to get married; CL:次[ci4],HSK3,adult,,audio/mandarin/hsk3/361.mp3
+zh-hsk3-362,结束,jié shù,termination; to finish; to end,HSK3,adult,,audio/mandarin/hsk3/362.mp3
+zh-hsk3-363,解决,jiě jué,to settle (a dispute); to resolve; to solve,HSK3,adult,,audio/mandarin/hsk3/363.mp3
+zh-hsk3-364,解开,jiě kāi,to untie; to undo,HSK3,adult,,audio/mandarin/hsk3/364.mp3
+zh-hsk3-365,金,Jīn jīn,surname Jin; surname Kim (Korean); Jurchen Jin dynasty (1115-1234),HSK3,adult,,audio/mandarin/hsk3/365.mp3
+zh-hsk3-366,金牌,jīn pái,gold medal; CL:枚[mei2],HSK3,adult,,audio/mandarin/hsk3/366.mp3
+zh-hsk3-367,仅,jǐn,barely; only; merely,HSK3,adult,,audio/mandarin/hsk3/367.mp3
+zh-hsk3-368,仅仅,jǐn jǐn,barely; only; merely,HSK3,adult,,audio/mandarin/hsk3/368.mp3
+zh-hsk3-369,尽量,jǐn liàng jìn liàng,as much as possible; to the greatest extent; as much as possible,HSK3,adult,,audio/mandarin/hsk3/369.mp3
+zh-hsk3-370,紧,jǐn,tight; strict; close at hand,HSK3,adult,,audio/mandarin/hsk3/370.mp3
+zh-hsk3-371,紧急,jǐn jí,urgent; emergency,HSK3,adult,,audio/mandarin/hsk3/371.mp3
+zh-hsk3-372,紧张,jǐn zhāng,nervous; keyed up; intense,HSK3,adult,,audio/mandarin/hsk3/372.mp3
+zh-hsk3-373,进步,jìn bù,progress; improvement; to improve,HSK3,adult,,audio/mandarin/hsk3/373.mp3
+zh-hsk3-374,进一步,jìn yī bù,one step further; to move forward a step; further onwards,HSK3,adult,,audio/mandarin/hsk3/374.mp3
+zh-hsk3-375,进展,jìn zhǎn,to make headway; to make progress,HSK3,adult,,audio/mandarin/hsk3/375.mp3
+zh-hsk3-376,近期,jìn qī,near in time; in the near future; very soon,HSK3,adult,,audio/mandarin/hsk3/376.mp3
+zh-hsk3-377,京剧,Jīng jù,"Beijing opera; CL:場|场[chang3],出[chu1]",HSK3,adult,,audio/mandarin/hsk3/377.mp3
+zh-hsk3-378,经济,jīng jì,economy; economic,HSK3,adult,,audio/mandarin/hsk3/378.mp3
+zh-hsk3-379,经历,jīng lì,"experience; CL:個|个[ge4],次[ci4]; to experience",HSK3,adult,,audio/mandarin/hsk3/379.mp3
+zh-hsk3-380,经验,jīng yàn,experience; to experience,HSK3,adult,,audio/mandarin/hsk3/380.mp3
+zh-hsk3-381,经营,jīng yíng,to engage in (business etc); to run; to operate,HSK3,adult,,audio/mandarin/hsk3/381.mp3
+zh-hsk3-382,精彩,jīng cǎi,wonderful; marvelous; brilliant,HSK3,adult,,audio/mandarin/hsk3/382.mp3
+zh-hsk3-383,精神,jīng shén jīng shen,spirit; mind; consciousness,HSK3,adult,,audio/mandarin/hsk3/383.mp3
+zh-hsk3-384,景色,jǐng sè,scenery; scene; landscape,HSK3,adult,,audio/mandarin/hsk3/384.mp3
+zh-hsk3-385,警察,jǐng chá,police; police officer; CL:個|个[ge4],HSK3,adult,,audio/mandarin/hsk3/385.mp3
+zh-hsk3-386,静,jìng,still; calm; quiet,HSK3,adult,,audio/mandarin/hsk3/386.mp3
+zh-hsk3-387,久,jiǔ,(long) time; (long) duration of time,HSK3,adult,,audio/mandarin/hsk3/387.mp3
+zh-hsk3-388,旧,jiù,old; opposite: new 新; former,HSK3,adult,,audio/mandarin/hsk3/388.mp3
+zh-hsk3-389,救,jiù,variant of 救[jiu4]; to save; to assist,HSK3,adult,,audio/mandarin/hsk3/389.mp3
+zh-hsk3-390,就是,jiù shì,(emphasizes that sth is precisely or exactly as stated); precisely; exactly,HSK3,adult,,audio/mandarin/hsk3/390.mp3
+zh-hsk3-391,就业,jiù yè,looking for employment; getting a job; to start a career,HSK3,adult,,audio/mandarin/hsk3/391.mp3
+zh-hsk3-392,举办,jǔ bàn,to conduct; to hold,HSK3,adult,,audio/mandarin/hsk3/392.mp3
+zh-hsk3-393,具体,jù tǐ,concrete; definite; specific,HSK3,adult,,audio/mandarin/hsk3/393.mp3
+zh-hsk3-394,具有,jù yǒu,to have; to possess,HSK3,adult,,audio/mandarin/hsk3/394.mp3
+zh-hsk3-395,剧场,jù chǎng,theater; CL:個|个[ge4],HSK3,adult,,audio/mandarin/hsk3/395.mp3
+zh-hsk3-396,据说,jù shuō,it is said that; reportedly,HSK3,adult,,audio/mandarin/hsk3/396.mp3
+zh-hsk3-397,决定,jué dìng,to decide (to do something); to resolve; decision,HSK3,adult,,audio/mandarin/hsk3/397.mp3
+zh-hsk3-398,决赛,jué sài,finals (of a competition),HSK3,adult,,audio/mandarin/hsk3/398.mp3
+zh-hsk3-399,决心,jué xīn,determination; resolution; determined,HSK3,adult,,audio/mandarin/hsk3/399.mp3
+zh-hsk3-400,绝对,jué duì,absolute; unconditional,HSK3,adult,,audio/mandarin/hsk3/400.mp3
+zh-hsk3-401,咖啡,kā fēi,coffee (loanword); CL:杯[bei1],HSK3,adult,,audio/mandarin/hsk3/401.mp3
+zh-hsk3-402,开发,kāi fā,to exploit (a resource); to open up (for development); to develop,HSK3,adult,,audio/mandarin/hsk3/402.mp3
+zh-hsk3-403,开放,kāi fàng,to bloom; to open; to be open (to the public),HSK3,adult,,audio/mandarin/hsk3/403.mp3
+zh-hsk3-404,开始,kāi shǐ,to begin; beginning; to start,HSK3,adult,,audio/mandarin/hsk3/404.mp3
+zh-hsk3-405,开业,kāi yè,to open a business; to open a practice; open (for business),HSK3,adult,,audio/mandarin/hsk3/405.mp3
+zh-hsk3-406,开展,kāi zhǎn,to launch; to develop; to unfold,HSK3,adult,,audio/mandarin/hsk3/406.mp3
+zh-hsk3-407,看起来,kàn qǐ lai,seemingly; apparently; looks as if,HSK3,adult,,audio/mandarin/hsk3/407.mp3
+zh-hsk3-408,看上去,kàn shang qu,it would appear; it seems (that),HSK3,adult,,audio/mandarin/hsk3/408.mp3
+zh-hsk3-409,考验,kǎo yàn,to test; to put to the test; trial,HSK3,adult,,audio/mandarin/hsk3/409.mp3
+zh-hsk3-410,科技,kē jì,science and technology,HSK3,adult,,audio/mandarin/hsk3/410.mp3
+zh-hsk3-411,可靠,kě kào,reliable,HSK3,adult,,audio/mandarin/hsk3/411.mp3
+zh-hsk3-412,可乐,kě lè,amusing; entertaining; (loanword) cola,HSK3,adult,,audio/mandarin/hsk3/412.mp3
+zh-hsk3-413,克服,kè fú,(try to) overcome (hardships etc); to conquer; to put up with,HSK3,adult,,audio/mandarin/hsk3/413.mp3
+zh-hsk3-414,客观,kè guān,objective; impartial,HSK3,adult,,audio/mandarin/hsk3/414.mp3
+zh-hsk3-415,课程,kè chéng,"course; academic program; CL:堂[tang2],節|节[jie2],門|门[men2]",HSK3,adult,,audio/mandarin/hsk3/415.mp3
+zh-hsk3-416,空,kōng kòng,empty; air; sky,HSK3,adult,,audio/mandarin/hsk3/416.mp3
+zh-hsk3-417,空调,kōng tiáo,air conditioning; air conditioner (including units that have a heating mode); CL:臺|台[tai2],HSK3,adult,,audio/mandarin/hsk3/417.mp3
+zh-hsk3-418,恐怕,kǒng pà,fear; to dread; I'm afraid that...,HSK3,adult,,audio/mandarin/hsk3/418.mp3
+zh-hsk3-419,空儿,kòng r,spare time; free time,HSK3,adult,,audio/mandarin/hsk3/419.mp3
+zh-hsk3-420,裤子,kù zi,trousers; pants; CL:條|条[tiao2],HSK3,adult,,audio/mandarin/hsk3/420.mp3
+zh-hsk3-421,快速,kuài sù,fast; high-speed; rapid,HSK3,adult,,audio/mandarin/hsk3/421.mp3
+zh-hsk3-422,困,kùn,to trap; to surround; hard-pressed,HSK3,adult,,audio/mandarin/hsk3/422.mp3
+zh-hsk3-423,困难,kùn nan,difficult; challenging; straitened circumstances,HSK3,adult,,audio/mandarin/hsk3/423.mp3
+zh-hsk3-424,浪费,làng fèi,to waste; to squander,HSK3,adult,,audio/mandarin/hsk3/424.mp3
+zh-hsk3-425,老百姓,lǎo bǎi xìng,ordinary people; the 'person in the street'; CL:個|个[ge4],HSK3,adult,,audio/mandarin/hsk3/425.mp3
+zh-hsk3-426,老板,lǎo bǎn Lǎo bǎn,variant of 老闆|老板[lao3 ban3]; boss; business proprietor,HSK3,adult,,audio/mandarin/hsk3/426.mp3
+zh-hsk3-427,老太太,lǎo tài tai,elderly lady (respectful); esteemed mother; CL:位[wei4],HSK3,adult,,audio/mandarin/hsk3/427.mp3
+zh-hsk3-428,老头儿,lǎo tóu r,see 老頭子|老头子[lao3 tou2 zi5],HSK3,adult,,audio/mandarin/hsk3/428.mp3
+zh-hsk3-429,乐,Lè Yuè lè yuè,surname Le; surname Yue; happy,HSK3,adult,,audio/mandarin/hsk3/429.mp3
+zh-hsk3-430,乐观,lè guān,optimistic; hopeful,HSK3,adult,,audio/mandarin/hsk3/430.mp3
+zh-hsk3-431,类,lèi,kind; type; class,HSK3,adult,,audio/mandarin/hsk3/431.mp3
+zh-hsk3-432,类似,lèi sì,similar; analogous,HSK3,adult,,audio/mandarin/hsk3/432.mp3
+zh-hsk3-433,离婚,lí hūn,to divorce; divorced from (one's spouse),HSK3,adult,,audio/mandarin/hsk3/433.mp3
+zh-hsk3-434,里面,lǐ miàn,inside; interior,HSK3,adult,,audio/mandarin/hsk3/434.mp3
+zh-hsk3-435,理发,lǐ fà,a barber; hairdressing,HSK3,adult,,audio/mandarin/hsk3/435.mp3
+zh-hsk3-436,理解,lǐ jiě,to comprehend; to understand; comprehension,HSK3,adult,,audio/mandarin/hsk3/436.mp3
+zh-hsk3-437,理论,lǐ lùn,theory; CL:個|个[ge4]; to argue,HSK3,adult,,audio/mandarin/hsk3/437.mp3
+zh-hsk3-438,理由,lǐ yóu,reason; grounds; justification,HSK3,adult,,audio/mandarin/hsk3/438.mp3
+zh-hsk3-439,力,Lì lì,surname Li; power; force,HSK3,adult,,audio/mandarin/hsk3/439.mp3
+zh-hsk3-440,力量,lì liang,power; force; strength,HSK3,adult,,audio/mandarin/hsk3/440.mp3
+zh-hsk3-441,立刻,lì kè,forthwith; immediate; prompt,HSK3,adult,,audio/mandarin/hsk3/441.mp3
+zh-hsk3-442,利用,lì yòng,to exploit; to make use of; to use,HSK3,adult,,audio/mandarin/hsk3/442.mp3
+zh-hsk3-443,连,Lián lián,surname Lian; to link; to join,HSK3,adult,,audio/mandarin/hsk3/443.mp3
+zh-hsk3-444,连忙,lián máng,promptly; at once,HSK3,adult,,audio/mandarin/hsk3/444.mp3
+zh-hsk3-445,连续,lián xù,continuous; in a row; serial,HSK3,adult,,audio/mandarin/hsk3/445.mp3
+zh-hsk3-446,连续剧,lián xù jù,serialized drama; dramatic series; show in parts,HSK3,adult,,audio/mandarin/hsk3/446.mp3
+zh-hsk3-447,联合,lián hé,to combine; to join; unite,HSK3,adult,,audio/mandarin/hsk3/447.mp3
+zh-hsk3-448,联合国,Lián hé guó,United Nations,HSK3,adult,,audio/mandarin/hsk3/448.mp3
+zh-hsk3-449,联系,lián xì,variant of 聯繫|联系[lian2 xi4]; connection; contact,HSK3,adult,,audio/mandarin/hsk3/449.mp3
+zh-hsk3-450,凉水,liáng shuǐ,cool water; unboiled water,HSK3,adult,,audio/mandarin/hsk3/450.mp3
+zh-hsk3-451,了,le liǎo liào,(modal particle intensifying preceding clause); (completed action marker); to finish,HSK3,adult,,audio/mandarin/hsk3/451.mp3
+zh-hsk3-452,领,lǐng,neck; collar; to lead,HSK3,adult,,audio/mandarin/hsk3/452.mp3
+zh-hsk3-453,领导,lǐng dǎo,lead; leading; to lead,HSK3,adult,,audio/mandarin/hsk3/453.mp3
+zh-hsk3-454,领先,lǐng xiān,to lead; to be in front,HSK3,adult,,audio/mandarin/hsk3/454.mp3
+zh-hsk3-455,另外,lìng wài,additional; in addition; besides,HSK3,adult,,audio/mandarin/hsk3/455.mp3
+zh-hsk3-456,另一方面,lìng yī fāng miàn,on the other hand; another aspect,HSK3,adult,,audio/mandarin/hsk3/456.mp3
+zh-hsk3-457,留学,liú xué,to study abroad,HSK3,adult,,audio/mandarin/hsk3/457.mp3
+zh-hsk3-458,龙,Lóng lóng,surname Long; dragon; CL:條|条[tiao2],HSK3,adult,,audio/mandarin/hsk3/458.mp3
+zh-hsk3-459,录,Lù lù,surname Lu; diary; record,HSK3,adult,,audio/mandarin/hsk3/459.mp3
+zh-hsk3-460,录音,lù yīn,to record (sound); sound recording; CL:個|个[ge4],HSK3,adult,,audio/mandarin/hsk3/460.mp3
+zh-hsk3-461,路线,lù xiàn,itinerary; route; political line (e.g. right revisionist road),HSK3,adult,,audio/mandarin/hsk3/461.mp3
+zh-hsk3-462,旅馆,lu guǎn,hotel; CL:家[jia1],HSK3,adult,,audio/mandarin/hsk3/462.mp3
+zh-hsk3-463,旅行社,lu xíng shè,travel agency,HSK3,adult,,audio/mandarin/hsk3/463.mp3
+zh-hsk3-464,绿茶,lu chá,green tea,HSK3,adult,,audio/mandarin/hsk3/464.mp3
+zh-hsk3-465,乱,luàn,in confusion or disorder; in a confused state of mind; disorder,HSK3,adult,,audio/mandarin/hsk3/465.mp3
+zh-hsk3-466,落后,luò hòu,to fall behind; to lag (in technology etc); backward,HSK3,adult,,audio/mandarin/hsk3/466.mp3
+zh-hsk3-467,麻烦,má fan,inconvenient; troublesome; annoying,HSK3,adult,,audio/mandarin/hsk3/467.mp3
+zh-hsk3-468,马,Mǎ mǎ,surname Ma; abbr. for Malaysia 馬來西亞|马来西亚[Ma3 lai2 xi1 ya4]; horse,HSK3,adult,,audio/mandarin/hsk3/468.mp3
+zh-hsk3-469,满足,mǎn zú,to satisfy; to meet (the needs of); satisfied,HSK3,adult,,audio/mandarin/hsk3/469.mp3
+zh-hsk3-470,慢慢,màn màn,slowly,HSK3,adult,,audio/mandarin/hsk3/470.mp3
+zh-hsk3-471,毛,Máo máo,surname Mao; hair; feather,HSK3,adult,,audio/mandarin/hsk3/471.mp3
+zh-hsk3-472,毛病,máo bìng,fault; defect; shortcomings,HSK3,adult,,audio/mandarin/hsk3/472.mp3
+zh-hsk3-473,没用,méi yòng,useless,HSK3,adult,,audio/mandarin/hsk3/473.mp3
+zh-hsk3-474,媒体,méi tǐ,"media, esp. news media",HSK3,adult,,audio/mandarin/hsk3/474.mp3
+zh-hsk3-475,每,měi,each; every,HSK3,adult,,audio/mandarin/hsk3/475.mp3
+zh-hsk3-476,美,Měi měi,the Americas; abbr. for 美洲[Mei3 zhou1]; USA,HSK3,adult,,audio/mandarin/hsk3/476.mp3
+zh-hsk3-477,美好,měi hǎo,beautiful; fine,HSK3,adult,,audio/mandarin/hsk3/477.mp3
+zh-hsk3-478,美丽,měi lì,beautiful,HSK3,adult,,audio/mandarin/hsk3/478.mp3
+zh-hsk3-479,美食,měi shí,culinary delicacy; fine food; gourmet food,HSK3,adult,,audio/mandarin/hsk3/479.mp3
+zh-hsk3-480,美术,měi shù,art; fine arts; painting,HSK3,adult,,audio/mandarin/hsk3/480.mp3
+zh-hsk3-481,美元,Měi yuán,American dollar; US dollar,HSK3,adult,,audio/mandarin/hsk3/481.mp3
+zh-hsk3-482,迷,mí,to bewilder; crazy about; fan,HSK3,adult,,audio/mandarin/hsk3/482.mp3
+zh-hsk3-483,米,Mǐ mǐ,surname Mi; rice; CL:粒[li4],HSK3,adult,,audio/mandarin/hsk3/483.mp3
+zh-hsk3-484,面对,miàn duì,to confront; to face,HSK3,adult,,audio/mandarin/hsk3/484.mp3
+zh-hsk3-485,面积,miàn jī,"area (of a floor, piece of land etc); surface area; tract of land",HSK3,adult,,audio/mandarin/hsk3/485.mp3
+zh-hsk3-486,民间,mín jiān,among the people; popular; folk,HSK3,adult,,audio/mandarin/hsk3/486.mp3
+zh-hsk3-487,民族,mín zú,nationality; ethnic group; CL:個|个[ge4],HSK3,adult,,audio/mandarin/hsk3/487.mp3
+zh-hsk3-488,明确,míng què,clear-cut; definite; explicit,HSK3,adult,,audio/mandarin/hsk3/488.mp3
+zh-hsk3-489,明显,míng xiǎn,clear; distinct; obvious,HSK3,adult,,audio/mandarin/hsk3/489.mp3
+zh-hsk3-490,命运,mìng yùn,fate; destiny; CL:個|个[ge4],HSK3,adult,,audio/mandarin/hsk3/490.mp3
+zh-hsk3-491,某,mǒu,some; a certain; sb or sth indefinite,HSK3,adult,,audio/mandarin/hsk3/491.mp3
+zh-hsk3-492,母亲,mǔ qīn,mother; also pr. [mu3 qin5]; CL:個|个[ge4],HSK3,adult,,audio/mandarin/hsk3/492.mp3
+zh-hsk3-493,木头,mù tou,"slow-witted; blockhead; log (of wood, timber etc)",HSK3,adult,,audio/mandarin/hsk3/493.mp3
+zh-hsk3-494,目标,mù biāo,target; goal; objective,HSK3,adult,,audio/mandarin/hsk3/494.mp3
+zh-hsk3-495,目前,mù qián,at the present time; currently,HSK3,adult,,audio/mandarin/hsk3/495.mp3
+zh-hsk3-496,奶茶,nǎi chá,milk tea,HSK3,adult,,audio/mandarin/hsk3/496.mp3
+zh-hsk3-497,男子,nán zǐ,a man; a male,HSK3,adult,,audio/mandarin/hsk3/497.mp3
+zh-hsk3-498,南部,nán bù,southern part,HSK3,adult,,audio/mandarin/hsk3/498.mp3
+zh-hsk3-499,难道,nán dào,don't tell me ...; could it be that...?,HSK3,adult,,audio/mandarin/hsk3/499.mp3
+zh-hsk3-500,难度,nán dù,trouble; problem,HSK3,adult,,audio/mandarin/hsk3/500.mp3
+zh-hsk3-501,内,nèi,inside; inner; internal,HSK3,adult,,audio/mandarin/hsk3/501.mp3
+zh-hsk3-502,内容,nèi róng,content; substance; details,HSK3,adult,,audio/mandarin/hsk3/502.mp3
+zh-hsk3-503,内心,nèi xīn,heart; innermost being; (math.) incenter,HSK3,adult,,audio/mandarin/hsk3/503.mp3
+zh-hsk3-504,能不能,néng bù néng,Can you,HSK3,adult,,audio/mandarin/hsk3/504.mp3
+zh-hsk3-505,能力,néng lì,capability; ability; CL:個|个[ge4],HSK3,adult,,audio/mandarin/hsk3/505.mp3
+zh-hsk3-506,年初,nián chū,beginning of the year,HSK3,adult,,audio/mandarin/hsk3/506.mp3
+zh-hsk3-507,年代,nián dài,a decade of a century (e.g. the Sixties); age; era,HSK3,adult,,audio/mandarin/hsk3/507.mp3
+zh-hsk3-508,年底,nián dǐ,the end of the year; year-end,HSK3,adult,,audio/mandarin/hsk3/508.mp3
+zh-hsk3-509,年纪,nián jì,"age; CL:把[ba3],個|个[ge4]",HSK3,adult,,audio/mandarin/hsk3/509.mp3
+zh-hsk3-510,念,niàn,"variant of 念[nian4], to read aloud; to read; to study (a subject)",HSK3,adult,,audio/mandarin/hsk3/510.mp3
+zh-hsk3-511,牛,Niú niú,surname Niu; ox; cow,HSK3,adult,,audio/mandarin/hsk3/511.mp3
+zh-hsk3-512,农村,nóng cūn,rural area; village; CL:個|个[ge4],HSK3,adult,,audio/mandarin/hsk3/512.mp3
+zh-hsk3-513,农民,nóng mín,peasant; farmer; CL:個|个[ge4],HSK3,adult,,audio/mandarin/hsk3/513.mp3
+zh-hsk3-514,农业,nóng yè,agriculture; farming,HSK3,adult,,audio/mandarin/hsk3/514.mp3
+zh-hsk3-515,女子,nǔ zǐ,woman; female,HSK3,adult,,audio/mandarin/hsk3/515.mp3
+zh-hsk3-516,暖和,nuǎn huo,warm; nice and warm,HSK3,adult,,audio/mandarin/hsk3/516.mp3
+zh-hsk3-517,怕,Pà pà,surname Pa; to be afraid; to fear,HSK3,adult,,audio/mandarin/hsk3/517.mp3
+zh-hsk3-518,拍,pāi,to pat; to clap; to slap,HSK3,adult,,audio/mandarin/hsk3/518.mp3
+zh-hsk3-519,排,pái,a row; a line; to set in order,HSK3,adult,,audio/mandarin/hsk3/519.mp3
+zh-hsk3-520,排名,pái míng,ranking; ordered list; to rank nth out of 100,HSK3,adult,,audio/mandarin/hsk3/520.mp3
+zh-hsk3-521,牌子,pái zi,sign; trademark; brand,HSK3,adult,,audio/mandarin/hsk3/521.mp3
+zh-hsk3-522,派,pài,clique; school; group,HSK3,adult,,audio/mandarin/hsk3/522.mp3
+zh-hsk3-523,判断,pàn duàn,to judge; to determine; judgment,HSK3,adult,,audio/mandarin/hsk3/523.mp3
+zh-hsk3-524,胖,pán pàng,healthy; at ease; fat,HSK3,adult,,audio/mandarin/hsk3/524.mp3
+zh-hsk3-525,跑步,pǎo bù,to run; to jog; (military) to march at the double,HSK3,adult,,audio/mandarin/hsk3/525.mp3
+zh-hsk3-526,配,pèi,to join; to fit; to mate,HSK3,adult,,audio/mandarin/hsk3/526.mp3
+zh-hsk3-527,配合,pèi hé,matching; fitting in with; compatible with,HSK3,adult,,audio/mandarin/hsk3/527.mp3
+zh-hsk3-528,批评,pī píng,to criticize; criticism; CL:個|个[ge4],HSK3,adult,,audio/mandarin/hsk3/528.mp3
+zh-hsk3-529,批准,pī zhǔn,to approve; to ratify,HSK3,adult,,audio/mandarin/hsk3/529.mp3
+zh-hsk3-530,皮,Pí pí,surname Pi; leather; skin,HSK3,adult,,audio/mandarin/hsk3/530.mp3
+zh-hsk3-531,皮包,pí bāo,handbag; briefcase,HSK3,adult,,audio/mandarin/hsk3/531.mp3
+zh-hsk3-532,啤酒,pí jiǔ,"beer (loanword); CL:杯[bei1],瓶[ping2],罐[guan4],桶[tong3],缸[gang1]",HSK3,adult,,audio/mandarin/hsk3/532.mp3
+zh-hsk3-533,票价,piào jià,ticket price; fare; admission fee,HSK3,adult,,audio/mandarin/hsk3/533.mp3
+zh-hsk3-534,评价,píng jià,to evaluate; to assess,HSK3,adult,,audio/mandarin/hsk3/534.mp3
+zh-hsk3-535,苹果,píng guǒ,"apple; CL:個|个[ge4],顆|颗[ke1]",HSK3,adult,,audio/mandarin/hsk3/535.mp3
+zh-hsk3-536,破,pò,broken; damaged; worn out,HSK3,adult,,audio/mandarin/hsk3/536.mp3
+zh-hsk3-537,破坏,pò huài,destruction; damage; to wreck,HSK3,adult,,audio/mandarin/hsk3/537.mp3
+zh-hsk3-538,普遍,pǔ biàn,universal; general; widespread,HSK3,adult,,audio/mandarin/hsk3/538.mp3
+zh-hsk3-539,普及,pǔ jí,to spread extensively; to generalize; widespread,HSK3,adult,,audio/mandarin/hsk3/539.mp3
+zh-hsk3-540,期,qī,variant of 期[qi1]; period; cycle,HSK3,adult,,audio/mandarin/hsk3/540.mp3
+zh-hsk3-541,齐,Qí qí,(name of states and dynasties at several different periods); surname Qi; neat,HSK3,adult,,audio/mandarin/hsk3/541.mp3
+zh-hsk3-542,其次,qí cì,next; secondly,HSK3,adult,,audio/mandarin/hsk3/542.mp3
+zh-hsk3-543,其实,qí shí,actually; in fact; really,HSK3,adult,,audio/mandarin/hsk3/543.mp3
+zh-hsk3-544,奇怪,qí guài,strange; odd; to marvel,HSK3,adult,,audio/mandarin/hsk3/544.mp3
+zh-hsk3-545,气候,qì hòu,climate; atmosphere; situation,HSK3,adult,,audio/mandarin/hsk3/545.mp3
+zh-hsk3-546,千万,qiān wàn,ten million; countless; many,HSK3,adult,,audio/mandarin/hsk3/546.mp3
+zh-hsk3-547,前后,qián hòu,around; from beginning to end; all around,HSK3,adult,,audio/mandarin/hsk3/547.mp3
+zh-hsk3-548,前进,qián jìn,to go forward; to forge ahead; to advance,HSK3,adult,,audio/mandarin/hsk3/548.mp3
+zh-hsk3-549,前面,qián miàn,ahead; in front; preceding,HSK3,adult,,audio/mandarin/hsk3/549.mp3
+zh-hsk3-550,前往,qián wǎng,to leave for; to proceed towards; to go,HSK3,adult,,audio/mandarin/hsk3/550.mp3
+zh-hsk3-551,强,Qiáng jiàng qiáng qiǎng,surname Qiang; stubborn; unyielding,HSK3,adult,,audio/mandarin/hsk3/551.mp3
+zh-hsk3-552,强大,qiáng dà,large; formidable; powerful,HSK3,adult,,audio/mandarin/hsk3/552.mp3
+zh-hsk3-553,强调,qiáng diào,to emphasize (a statement); to stress,HSK3,adult,,audio/mandarin/hsk3/553.mp3
+zh-hsk3-554,强烈,qiáng liè,intense; (violently) strong,HSK3,adult,,audio/mandarin/hsk3/554.mp3
+zh-hsk3-555,桥,qiáo,bridge; CL:座[zuo4],HSK3,adult,,audio/mandarin/hsk3/555.mp3
+zh-hsk3-556,巧,qiǎo,opportunely; coincidentally; as it happens,HSK3,adult,,audio/mandarin/hsk3/556.mp3
+zh-hsk3-557,亲,qīn qìng,parent; one's own (flesh and blood); relative,HSK3,adult,,audio/mandarin/hsk3/557.mp3
+zh-hsk3-558,亲切,qīn qiè,amiable; cordial; close and dear,HSK3,adult,,audio/mandarin/hsk3/558.mp3
+zh-hsk3-559,亲人,qīn rén,one's close relatives,HSK3,adult,,audio/mandarin/hsk3/559.mp3
+zh-hsk3-560,亲自,qīn zì,personally; in person; oneself,HSK3,adult,,audio/mandarin/hsk3/560.mp3
+zh-hsk3-561,情感,qíng gǎn,feeling; emotion; to move (emotionally),HSK3,adult,,audio/mandarin/hsk3/561.mp3
+zh-hsk3-562,情况,qíng kuàng,circumstances; state of affairs; situation,HSK3,adult,,audio/mandarin/hsk3/562.mp3
+zh-hsk3-563,请教,qǐng jiào,to ask for guidance; to consult,HSK3,adult,,audio/mandarin/hsk3/563.mp3
+zh-hsk3-564,庆祝,qìng zhù,to celebrate,HSK3,adult,,audio/mandarin/hsk3/564.mp3
+zh-hsk3-565,球迷,qiú mí,fan (ball sports); CL:個|个[ge4],HSK3,adult,,audio/mandarin/hsk3/565.mp3
+zh-hsk3-566,区,Ōu qū,surname Ou; area; region,HSK3,adult,,audio/mandarin/hsk3/566.mp3
+zh-hsk3-567,区别,qū bié,difference; to distinguish; to discriminate,HSK3,adult,,audio/mandarin/hsk3/567.mp3
+zh-hsk3-568,取消,qǔ xiāo,to cancel; cancellation,HSK3,adult,,audio/mandarin/hsk3/568.mp3
+zh-hsk3-569,去世,qù shì,to pass away; to die,HSK3,adult,,audio/mandarin/hsk3/569.mp3
+zh-hsk3-570,全场,quán chǎng,everyone present; the whole audience; across-the-board,HSK3,adult,,audio/mandarin/hsk3/570.mp3
+zh-hsk3-571,全面,quán miàn,all-around; comprehensive; total,HSK3,adult,,audio/mandarin/hsk3/571.mp3
+zh-hsk3-572,全球,quán qiú,entire; total; global,HSK3,adult,,audio/mandarin/hsk3/572.mp3
+zh-hsk3-573,缺,quē,deficiency; lack; scarce,HSK3,adult,,audio/mandarin/hsk3/573.mp3
+zh-hsk3-574,缺点,quē diǎn,weak point; fault; shortcoming,HSK3,adult,,audio/mandarin/hsk3/574.mp3
+zh-hsk3-575,缺少,quē shǎo,lack; shortage of; shortfall,HSK3,adult,,audio/mandarin/hsk3/575.mp3
+zh-hsk3-576,确保,què bǎo,to ensure; to guarantee,HSK3,adult,,audio/mandarin/hsk3/576.mp3
+zh-hsk3-577,确定,què dìng,definite; certain; fixed,HSK3,adult,,audio/mandarin/hsk3/577.mp3
+zh-hsk3-578,确实,què shí,indeed; really; reliable,HSK3,adult,,audio/mandarin/hsk3/578.mp3
+zh-hsk3-579,裙子,qún zi,skirt; CL:條|条[tiao2],HSK3,adult,,audio/mandarin/hsk3/579.mp3
+zh-hsk3-580,群,qún,variant of 群[qun2]; group; crowd,HSK3,adult,,audio/mandarin/hsk3/580.mp3
+zh-hsk3-581,热爱,rè ài,to love ardently; to adore,HSK3,adult,,audio/mandarin/hsk3/581.mp3
+zh-hsk3-582,热烈,rè liè,enthusiastic; ardent; warm,HSK3,adult,,audio/mandarin/hsk3/582.mp3
+zh-hsk3-583,人才,rén cái,talent; talented person; looks,HSK3,adult,,audio/mandarin/hsk3/583.mp3
+zh-hsk3-584,人工,rén gōng,artificial; manpower; manual work,HSK3,adult,,audio/mandarin/hsk3/584.mp3
+zh-hsk3-585,人类,rén lèi,humanity; human race; mankind,HSK3,adult,,audio/mandarin/hsk3/585.mp3
+zh-hsk3-586,人民,rén mín,the people; CL:個|个[ge4],HSK3,adult,,audio/mandarin/hsk3/586.mp3
+zh-hsk3-587,人民币,rén mín bì,Renminbi (RMB); Chinese Yuan (CNY),HSK3,adult,,audio/mandarin/hsk3/587.mp3
+zh-hsk3-588,人群,rén qún,crowd,HSK3,adult,,audio/mandarin/hsk3/588.mp3
+zh-hsk3-589,人生,rén shēng,life (one's time on earth),HSK3,adult,,audio/mandarin/hsk3/589.mp3
+zh-hsk3-590,人员,rén yuán,staff; crew; personnel,HSK3,adult,,audio/mandarin/hsk3/590.mp3
+zh-hsk3-591,认出,rèn chū,recognition; to recognize,HSK3,adult,,audio/mandarin/hsk3/591.mp3
+zh-hsk3-592,认得,rèn de,to recognize; to remember sth (or sb) on seeing it; to know,HSK3,adult,,audio/mandarin/hsk3/592.mp3
+zh-hsk3-593,认可,rèn kě,to approve; approval; acknowledgment,HSK3,adult,,audio/mandarin/hsk3/593.mp3
+zh-hsk3-594,任,Rèn rèn,surname Ren; to assign; to appoint,HSK3,adult,,audio/mandarin/hsk3/594.mp3
+zh-hsk3-595,任何,rèn hé,any; whatever; whichever,HSK3,adult,,audio/mandarin/hsk3/595.mp3
+zh-hsk3-596,任务,rèn wu,mission; assignment; task,HSK3,adult,,audio/mandarin/hsk3/596.mp3
+zh-hsk3-597,仍,réng,still; yet; to remain,HSK3,adult,,audio/mandarin/hsk3/597.mp3
+zh-hsk3-598,仍然,réng rán,still; yet,HSK3,adult,,audio/mandarin/hsk3/598.mp3
+zh-hsk3-599,日常,rì cháng,daily; everyday,HSK3,adult,,audio/mandarin/hsk3/599.mp3
+zh-hsk3-600,容易,róng yì,easy; likely; liable (to),HSK3,adult,,audio/mandarin/hsk3/600.mp3
+zh-hsk3-601,如何,rú hé,how; what way; what,HSK3,adult,,audio/mandarin/hsk3/601.mp3
+zh-hsk3-602,散步,sàn bù,to take a walk; to go for a walk,HSK3,adult,,audio/mandarin/hsk3/602.mp3
+zh-hsk3-603,沙发,shā fā,"sofa (loanword); CL:條|条[tiao2],張|张[zhang1]; (Internet slang) the first reply or replier to a forum post",HSK3,adult,,audio/mandarin/hsk3/603.mp3
+zh-hsk3-604,沙子,shā zi,"sand; grit; CL:粒[li4],把[ba3]",HSK3,adult,,audio/mandarin/hsk3/604.mp3
+zh-hsk3-605,伤,shāng,to injure; injury; wound,HSK3,adult,,audio/mandarin/hsk3/605.mp3
+zh-hsk3-606,伤心,shāng xīn,to grieve; to be broken-hearted; to feel deeply hurt,HSK3,adult,,audio/mandarin/hsk3/606.mp3
+zh-hsk3-607,商品,shāng pǐn,good; commodity; merchandise,HSK3,adult,,audio/mandarin/hsk3/607.mp3
+zh-hsk3-608,商业,shāng yè,business; trade; commerce,HSK3,adult,,audio/mandarin/hsk3/608.mp3
+zh-hsk3-609,上来,shàng lái,to come up; to approach; (verb complement indicating success),HSK3,adult,,audio/mandarin/hsk3/609.mp3
+zh-hsk3-610,上面,shàng mian,on top of; above-mentioned,HSK3,adult,,audio/mandarin/hsk3/610.mp3
+zh-hsk3-611,上去,shàng qù,to go up,HSK3,adult,,audio/mandarin/hsk3/611.mp3
+zh-hsk3-612,上升,shàng shēng,to rise; to go up; to ascend,HSK3,adult,,audio/mandarin/hsk3/612.mp3
+zh-hsk3-613,上衣,shàng yī,jacket; upper outer garment; CL:件[jian4],HSK3,adult,,audio/mandarin/hsk3/613.mp3
+zh-hsk3-614,设备,shè bèi,equipment; facilities; installations,HSK3,adult,,audio/mandarin/hsk3/614.mp3
+zh-hsk3-615,设计,shè jì,plan; design; to design,HSK3,adult,,audio/mandarin/hsk3/615.mp3
+zh-hsk3-616,设立,shè lì,to set up; to establish,HSK3,adult,,audio/mandarin/hsk3/616.mp3
+zh-hsk3-617,社会,shè huì,society; CL:個|个[ge4],HSK3,adult,,audio/mandarin/hsk3/617.mp3
+zh-hsk3-618,身份证,shēn fèn zhèng,identity card; ID,HSK3,adult,,audio/mandarin/hsk3/618.mp3
+zh-hsk3-619,深,shēn,old variant of 深[shen1]; deep; depth,HSK3,adult,,audio/mandarin/hsk3/619.mp3
+zh-hsk3-620,深刻,shēn kè,profound; deep; deep-going,HSK3,adult,,audio/mandarin/hsk3/620.mp3
+zh-hsk3-621,深入,shēn rù,to penetrate deeply; thorough,HSK3,adult,,audio/mandarin/hsk3/621.mp3
+zh-hsk3-622,升,shēng,to ascend; to rise to the rank of; to promote,HSK3,adult,,audio/mandarin/hsk3/622.mp3
+zh-hsk3-623,生,shēng,to be born; to give birth; life,HSK3,adult,,audio/mandarin/hsk3/623.mp3
+zh-hsk3-624,生产,shēng chǎn,to produce; to manufacture; to give birth to a child,HSK3,adult,,audio/mandarin/hsk3/624.mp3
+zh-hsk3-625,生存,shēng cún,to exist; to survive,HSK3,adult,,audio/mandarin/hsk3/625.mp3
+zh-hsk3-626,生动,shēng dòng,vivid; lively,HSK3,adult,,audio/mandarin/hsk3/626.mp3
+zh-hsk3-627,生命,shēng mìng,life; living; biological,HSK3,adult,,audio/mandarin/hsk3/627.mp3
+zh-hsk3-628,生意,shēng yì shēng yi,life force; vitality; business,HSK3,adult,,audio/mandarin/hsk3/628.mp3
+zh-hsk3-629,生长,shēng zhǎng,to grow,HSK3,adult,,audio/mandarin/hsk3/629.mp3
+zh-hsk3-630,声明,shēng míng,to state; to declare; statement,HSK3,adult,,audio/mandarin/hsk3/630.mp3
+zh-hsk3-631,胜,shèng,victory; success; to beat,HSK3,adult,,audio/mandarin/hsk3/631.mp3
+zh-hsk3-632,胜利,shèng lì,victory; CL:個|个[ge4],HSK3,adult,,audio/mandarin/hsk3/632.mp3
+zh-hsk3-633,失去,shī qù,to lose,HSK3,adult,,audio/mandarin/hsk3/633.mp3
+zh-hsk3-634,石头,shí tou,stone; CL:塊|块[kuai4],HSK3,adult,,audio/mandarin/hsk3/634.mp3
+zh-hsk3-635,石油,shí yóu,oil; petroleum,HSK3,adult,,audio/mandarin/hsk3/635.mp3
+zh-hsk3-636,时,shí Shí,old variant of 時|时[shi2]; o'clock; time,HSK3,adult,,audio/mandarin/hsk3/636.mp3
+zh-hsk3-637,时代,Shí dài shí dài,"Time, US weekly news magazine; age; era",HSK3,adult,,audio/mandarin/hsk3/637.mp3
+zh-hsk3-638,时刻,shí kè,moment; CL:個|个[ge4]; constantly,HSK3,adult,,audio/mandarin/hsk3/638.mp3
+zh-hsk3-639,实际上,shí jì shàng,in fact; in reality; as a matter of fact,HSK3,adult,,audio/mandarin/hsk3/639.mp3
+zh-hsk3-640,实力,shí lì,strength,HSK3,adult,,audio/mandarin/hsk3/640.mp3
+zh-hsk3-641,实行,shí xíng,to implement; to carry out; to put into practice,HSK3,adult,,audio/mandarin/hsk3/641.mp3
+zh-hsk3-642,实验,shí yàn,"experiment; test; CL:個|个[ge4],次[ci4]",HSK3,adult,,audio/mandarin/hsk3/642.mp3
+zh-hsk3-643,实验室,shí yàn shì,laboratory; CL:間|间[jian1],HSK3,adult,,audio/mandarin/hsk3/643.mp3
+zh-hsk3-644,食品,shí pǐn,foodstuff; food; provisions,HSK3,adult,,audio/mandarin/hsk3/644.mp3
+zh-hsk3-645,使,shǐ,to make; to cause; to enable,HSK3,adult,,audio/mandarin/hsk3/645.mp3
+zh-hsk3-646,始终,shǐ zhōng,from beginning to end; all along,HSK3,adult,,audio/mandarin/hsk3/646.mp3
+zh-hsk3-647,世纪,shì jì,century; CL:個|个[ge4],HSK3,adult,,audio/mandarin/hsk3/647.mp3
+zh-hsk3-648,世界,shì jiè,world; CL:個|个[ge4],HSK3,adult,,audio/mandarin/hsk3/648.mp3
+zh-hsk3-649,世界杯,Shì jiè bēi,World Cup,HSK3,adult,,audio/mandarin/hsk3/649.mp3
+zh-hsk3-650,市场,shì chǎng,marketplace; market (also in abstract),HSK3,adult,,audio/mandarin/hsk3/650.mp3
+zh-hsk3-651,事故,shì gù,"accident; CL:樁|桩[zhuang1],起[qi3],次[ci4]",HSK3,adult,,audio/mandarin/hsk3/651.mp3
+zh-hsk3-652,事件,shì jiàn,event; happening; incident,HSK3,adult,,audio/mandarin/hsk3/652.mp3
+zh-hsk3-653,事实,shì shí,fact; CL:個|个[ge4],HSK3,adult,,audio/mandarin/hsk3/653.mp3
+zh-hsk3-654,事实上,shì shí shàng,in fact; in reality; actually,HSK3,adult,,audio/mandarin/hsk3/654.mp3
+zh-hsk3-655,事业,shì yè,undertaking; project; activity,HSK3,adult,,audio/mandarin/hsk3/655.mp3
+zh-hsk3-656,试题,shì tí,exam question; test topic,HSK3,adult,,audio/mandarin/hsk3/656.mp3
+zh-hsk3-657,试验,shì yàn,"experiment; test; CL:次[ci4],個|个[ge4]",HSK3,adult,,audio/mandarin/hsk3/657.mp3
+zh-hsk3-658,适合,shì hé,to fit; to suit,HSK3,adult,,audio/mandarin/hsk3/658.mp3
+zh-hsk3-659,适应,shì yìng,to adapt; to fit; to suit,HSK3,adult,,audio/mandarin/hsk3/659.mp3
+zh-hsk3-660,适用,shì yòng,to be applicable,HSK3,adult,,audio/mandarin/hsk3/660.mp3
+zh-hsk3-661,室,Shì shì,surname Shi; room; work unit,HSK3,adult,,audio/mandarin/hsk3/661.mp3
+zh-hsk3-662,收费,shōu fèi,to charge a fee,HSK3,adult,,audio/mandarin/hsk3/662.mp3
+zh-hsk3-663,收看,shōu kàn,to view; to watch TV; to receive TV channels,HSK3,adult,,audio/mandarin/hsk3/663.mp3
+zh-hsk3-664,收听,shōu tīng,to listen (to); to listen (in),HSK3,adult,,audio/mandarin/hsk3/664.mp3
+zh-hsk3-665,收音机,shōu yīn jī,radio; CL:臺|台[tai2],HSK3,adult,,audio/mandarin/hsk3/665.mp3
+zh-hsk3-666,手续,shǒu xù,"procedure; CL:道[dao4],個|个[ge4]; formalities",HSK3,adult,,audio/mandarin/hsk3/666.mp3
+zh-hsk3-667,手指,shǒu zhǐ,"finger; CL:個|个[ge4],隻|只[zhi1]",HSK3,adult,,audio/mandarin/hsk3/667.mp3
+zh-hsk3-668,首都,shǒu dū,capital (city); CL:個|个[ge4],HSK3,adult,,audio/mandarin/hsk3/668.mp3
+zh-hsk3-669,首先,shǒu xiān,first (of all); in the first place,HSK3,adult,,audio/mandarin/hsk3/669.mp3
+zh-hsk3-670,受,shòu,to receive; to accept; to suffer,HSK3,adult,,audio/mandarin/hsk3/670.mp3
+zh-hsk3-671,受伤,shòu shāng,to sustain injuries; wounded (in an accident etc); harmed,HSK3,adult,,audio/mandarin/hsk3/671.mp3
+zh-hsk3-672,书架,shū jià,bookshelf; CL:個|个[ge4],HSK3,adult,,audio/mandarin/hsk3/672.mp3
+zh-hsk3-673,输,shū,to lose; to transport; to donate,HSK3,adult,,audio/mandarin/hsk3/673.mp3
+zh-hsk3-674,输入,shū rù,to import; to input,HSK3,adult,,audio/mandarin/hsk3/674.mp3
+zh-hsk3-675,熟人,shú rén,acquaintance; friend,HSK3,adult,,audio/mandarin/hsk3/675.mp3
+zh-hsk3-676,属,shǔ zhǔ,category; genus (taxonomy); family members,HSK3,adult,,audio/mandarin/hsk3/676.mp3
+zh-hsk3-677,属于,shǔ yú,to be classified as; to belong to; to be part of,HSK3,adult,,audio/mandarin/hsk3/677.mp3
+zh-hsk3-678,束,Shù shù,surname Shu; to bind; bunch,HSK3,adult,,audio/mandarin/hsk3/678.mp3
+zh-hsk3-679,数量,shù liàng,amount; quantity; CL:個|个[ge4],HSK3,adult,,audio/mandarin/hsk3/679.mp3
+zh-hsk3-680,双,Shuāng shuāng,surname Shuang; two; double,HSK3,adult,,audio/mandarin/hsk3/680.mp3
+zh-hsk3-681,双方,shuāng fāng,bilateral; both sides; both parties involved,HSK3,adult,,audio/mandarin/hsk3/681.mp3
+zh-hsk3-682,思想,sī xiǎng,thought; thinking; idea,HSK3,adult,,audio/mandarin/hsk3/682.mp3
+zh-hsk3-683,死,sǐ,to die; impassable; uncrossable,HSK3,adult,,audio/mandarin/hsk3/683.mp3
+zh-hsk3-684,速度,sù dù,speed; rate; velocity,HSK3,adult,,audio/mandarin/hsk3/684.mp3
+zh-hsk3-685,随,Suí suí,surname Sui; to follow; to comply with,HSK3,adult,,audio/mandarin/hsk3/685.mp3
+zh-hsk3-686,所,suǒ,"actually; place; classifier for houses, small buildings, institutions etc",HSK3,adult,,audio/mandarin/hsk3/686.mp3
+zh-hsk3-687,所长,suǒ cháng suǒ zhǎng,what one is good at; head of an institute etc,HSK3,adult,,audio/mandarin/hsk3/687.mp3
+zh-hsk3-688,台,Tái tái,Taiwan (abbr.); surname Tai; Taiwan (abbr.),HSK3,adult,,audio/mandarin/hsk3/688.mp3
+zh-hsk3-689,谈,Tán tán,surname Tan; to speak; to talk,HSK3,adult,,audio/mandarin/hsk3/689.mp3
+zh-hsk3-690,谈话,tán huà,talk; conversation; CL:次[ci4],HSK3,adult,,audio/mandarin/hsk3/690.mp3
+zh-hsk3-691,谈判,tán pàn,to negotiate; negotiation; talks,HSK3,adult,,audio/mandarin/hsk3/691.mp3
+zh-hsk3-692,汤,Tāng shāng tāng,surname Tang; rushing current; soup,HSK3,adult,,audio/mandarin/hsk3/692.mp3
+zh-hsk3-693,糖,táng,sugar; sweets; candy,HSK3,adult,,audio/mandarin/hsk3/693.mp3
+zh-hsk3-694,特色,tè sè,characteristic; distinguishing feature or quality,HSK3,adult,,audio/mandarin/hsk3/694.mp3
+zh-hsk3-695,提前,tí qián,to shift to an earlier date; to do sth ahead of time; in advance,HSK3,adult,,audio/mandarin/hsk3/695.mp3
+zh-hsk3-696,提问,tí wèn,to question; to quiz; to grill,HSK3,adult,,audio/mandarin/hsk3/696.mp3
+zh-hsk3-697,题目,tí mù,subject; title; topic,HSK3,adult,,audio/mandarin/hsk3/697.mp3
+zh-hsk3-698,体会,tǐ huì,to know from experience; to learn through experience; to realize,HSK3,adult,,audio/mandarin/hsk3/698.mp3
+zh-hsk3-699,体现,tǐ xiàn,to embody; to reflect; to incarnate,HSK3,adult,,audio/mandarin/hsk3/699.mp3
+zh-hsk3-700,体验,tǐ yàn,to experience for oneself,HSK3,adult,,audio/mandarin/hsk3/700.mp3
+zh-hsk3-701,天空,tiān kōng,sky,HSK3,adult,,audio/mandarin/hsk3/701.mp3
+zh-hsk3-702,甜,tián,sweet,HSK3,adult,,audio/mandarin/hsk3/702.mp3
+zh-hsk3-703,调整,tiáo zhěng,to adjust; adjustment; revision,HSK3,adult,,audio/mandarin/hsk3/703.mp3
+zh-hsk3-704,跳,tiào,to jump; to hop; to skip over,HSK3,adult,,audio/mandarin/hsk3/704.mp3
+zh-hsk3-705,跳高,tiào gāo,high jump (athletics),HSK3,adult,,audio/mandarin/hsk3/705.mp3
+zh-hsk3-706,跳舞,tiào wǔ,to dance,HSK3,adult,,audio/mandarin/hsk3/706.mp3
+zh-hsk3-707,跳远,tiào yuǎn,long jump (athletics),HSK3,adult,,audio/mandarin/hsk3/707.mp3
+zh-hsk3-708,铁,Tiě tiě,surname Tie; iron (metal); arms,HSK3,adult,,audio/mandarin/hsk3/708.mp3
+zh-hsk3-709,铁路,tiě lù,railroad; railway; CL:條|条[tiao2],HSK3,adult,,audio/mandarin/hsk3/709.mp3
+zh-hsk3-710,听力,tīng lì,hearing; listening ability,HSK3,adult,,audio/mandarin/hsk3/710.mp3
+zh-hsk3-711,听众,tīng zhòng,audience; listeners,HSK3,adult,,audio/mandarin/hsk3/711.mp3
+zh-hsk3-712,停止,tíng zhǐ,to stop; to halt; to cease,HSK3,adult,,audio/mandarin/hsk3/712.mp3
+zh-hsk3-713,通常,tōng cháng,regular; usual; normal,HSK3,adult,,audio/mandarin/hsk3/713.mp3
+zh-hsk3-714,通信,tōng xìn,to correspond (by letter etc); to communicate; communication,HSK3,adult,,audio/mandarin/hsk3/714.mp3
+zh-hsk3-715,同意,tóng yì,to agree; to consent; to approve,HSK3,adult,,audio/mandarin/hsk3/715.mp3
+zh-hsk3-716,痛,tòng,ache; pain; sorrow,HSK3,adult,,audio/mandarin/hsk3/716.mp3
+zh-hsk3-717,痛苦,tòng kǔ,pain; suffering; painful,HSK3,adult,,audio/mandarin/hsk3/717.mp3
+zh-hsk3-718,头,tóu tou,head; hair style; the top,HSK3,adult,,audio/mandarin/hsk3/718.mp3
+zh-hsk3-719,头脑,tóu nǎo,brains; mind; skull,HSK3,adult,,audio/mandarin/hsk3/719.mp3
+zh-hsk3-720,突出,tū chū,prominent; outstanding; to give prominence to,HSK3,adult,,audio/mandarin/hsk3/720.mp3
+zh-hsk3-721,突然,tū rán,sudden; abrupt; unexpected,HSK3,adult,,audio/mandarin/hsk3/721.mp3
+zh-hsk3-722,图,tú,diagram; picture; drawing,HSK3,adult,,audio/mandarin/hsk3/722.mp3
+zh-hsk3-723,图画,tú huà,drawing; picture,HSK3,adult,,audio/mandarin/hsk3/723.mp3
+zh-hsk3-724,土,Tǔ tǔ,Tu (ethnic group); surname Tu; earth,HSK3,adult,,audio/mandarin/hsk3/724.mp3
+zh-hsk3-725,团,tuán,round; lump; ball,HSK3,adult,,audio/mandarin/hsk3/725.mp3
+zh-hsk3-726,团结,tuán jié,to unite; unity; solidarity,HSK3,adult,,audio/mandarin/hsk3/726.mp3
+zh-hsk3-727,团体,tuán tǐ,group; organization; team,HSK3,adult,,audio/mandarin/hsk3/727.mp3
+zh-hsk3-728,推动,tuī dòng,to push (for acceptance of a plan); to push forward; to promote,HSK3,adult,,audio/mandarin/hsk3/728.mp3
+zh-hsk3-729,推广,tuī guǎng,to extend; to spread; to popularize,HSK3,adult,,audio/mandarin/hsk3/729.mp3
+zh-hsk3-730,推进,tuī jìn,to impel; to carry forward; to push on,HSK3,adult,,audio/mandarin/hsk3/730.mp3
+zh-hsk3-731,推开,tuī kāi,to push open (a gate etc); to push away; to reject,HSK3,adult,,audio/mandarin/hsk3/731.mp3
+zh-hsk3-732,退,tuì,to retreat; to decline; to move back,HSK3,adult,,audio/mandarin/hsk3/732.mp3
+zh-hsk3-733,退出,tuì chū,to withdraw; to abort; to quit,HSK3,adult,,audio/mandarin/hsk3/733.mp3
+zh-hsk3-734,退休,tuì xiū,to retire; retirement (from work),HSK3,adult,,audio/mandarin/hsk3/734.mp3
+zh-hsk3-735,外交,wài jiāo,diplomacy; diplomatic; foreign affairs,HSK3,adult,,audio/mandarin/hsk3/735.mp3
+zh-hsk3-736,外面,wài miàn wài mian,surface; exterior; external appearance,HSK3,adult,,audio/mandarin/hsk3/736.mp3
+zh-hsk3-737,外文,wài wén,foreign language (written),HSK3,adult,,audio/mandarin/hsk3/737.mp3
+zh-hsk3-738,完美,wán měi,perfect; perfection; perfectly,HSK3,adult,,audio/mandarin/hsk3/738.mp3
+zh-hsk3-739,完善,wán shàn,perfect; to make perfect; to improve,HSK3,adult,,audio/mandarin/hsk3/739.mp3
+zh-hsk3-740,完整,wán zhěng,complete; intact,HSK3,adult,,audio/mandarin/hsk3/740.mp3
+zh-hsk3-741,玩具,wán jù,plaything; toy,HSK3,adult,,audio/mandarin/hsk3/741.mp3
+zh-hsk3-742,往往,wǎng wǎng,often; frequently,HSK3,adult,,audio/mandarin/hsk3/742.mp3
+zh-hsk3-743,危害,wēi hài,to jeopardize; to harm; to endanger,HSK3,adult,,audio/mandarin/hsk3/743.mp3
+zh-hsk3-744,危险,wēi xiǎn,danger; dangerous,HSK3,adult,,audio/mandarin/hsk3/744.mp3
+zh-hsk3-745,为,wéi wèi,as (in the capacity of); to take sth as; to act as,HSK3,adult,,audio/mandarin/hsk3/745.mp3
+zh-hsk3-746,围,Wéi wéi,surname Wei; to encircle; to surround,HSK3,adult,,audio/mandarin/hsk3/746.mp3
+zh-hsk3-747,伟大,wěi dà,huge; great; grand,HSK3,adult,,audio/mandarin/hsk3/747.mp3
+zh-hsk3-748,卫生,wèi shēng,health; hygiene; sanitation,HSK3,adult,,audio/mandarin/hsk3/748.mp3
+zh-hsk3-749,卫生间,wèi shēng jiān,bathroom; toilet; WC,HSK3,adult,,audio/mandarin/hsk3/749.mp3
+zh-hsk3-750,为了,wèi le,in order to; for the purpose of; so as to,HSK3,adult,,audio/mandarin/hsk3/750.mp3
+zh-hsk3-751,温暖,wēn nuǎn,warm,HSK3,adult,,audio/mandarin/hsk3/751.mp3
+zh-hsk3-752,文化,wén huà,culture; civilization; cultural,HSK3,adult,,audio/mandarin/hsk3/752.mp3
+zh-hsk3-753,文件,wén jiàn,document; file; CL:份[fen4],HSK3,adult,,audio/mandarin/hsk3/753.mp3
+zh-hsk3-754,文明,wén míng,civilized; civilization; culture,HSK3,adult,,audio/mandarin/hsk3/754.mp3
+zh-hsk3-755,文学,wén xué,literature; CL:種|种[zhong3],HSK3,adult,,audio/mandarin/hsk3/755.mp3
+zh-hsk3-756,文章,wén zhāng,article; essay; literary works,HSK3,adult,,audio/mandarin/hsk3/756.mp3
+zh-hsk3-757,文字,wén zì,character; script; writing,HSK3,adult,,audio/mandarin/hsk3/757.mp3
+zh-hsk3-758,握手,wò shǒu,to shake hands,HSK3,adult,,audio/mandarin/hsk3/758.mp3
+zh-hsk3-759,屋子,wū zi,house; room; CL:間|间[jian1],HSK3,adult,,audio/mandarin/hsk3/759.mp3
+zh-hsk3-760,武器,wǔ qì,weapon; arms; CL:種|种[zhong3],HSK3,adult,,audio/mandarin/hsk3/760.mp3
+zh-hsk3-761,武术,wǔ shù,military skill or technique (in former times); all kinds of martial art sports (some claiming spiritual development); self-defense,HSK3,adult,,audio/mandarin/hsk3/761.mp3
+zh-hsk3-762,舞台,wǔ tái,stage; arena; fig. in the limelight,HSK3,adult,,audio/mandarin/hsk3/762.mp3
+zh-hsk3-763,西部,xī bù,western part,HSK3,adult,,audio/mandarin/hsk3/763.mp3
+zh-hsk3-764,希望,xī wàng,to wish for; to desire; hope,HSK3,adult,,audio/mandarin/hsk3/764.mp3
+zh-hsk3-765,系,xì jì,to connect; to relate to; to tie up,HSK3,adult,,audio/mandarin/hsk3/765.mp3
+zh-hsk3-766,下来,xià lai,"to come down; (after verb of motion, indicates motion down and towards us, also fig.); (indicates continuation from the past towards us)",HSK3,adult,,audio/mandarin/hsk3/766.mp3
+zh-hsk3-767,下面,xià mian xià miàn,below; under; next,HSK3,adult,,audio/mandarin/hsk3/767.mp3
+zh-hsk3-768,下去,xià qù,to go down; to descend; to go on,HSK3,adult,,audio/mandarin/hsk3/768.mp3
+zh-hsk3-769,先进,xiān jìn,advanced (technology); to advance,HSK3,adult,,audio/mandarin/hsk3/769.mp3
+zh-hsk3-770,显得,xiǎn de,to seem; to look; to appear,HSK3,adult,,audio/mandarin/hsk3/770.mp3
+zh-hsk3-771,显然,xiǎn rán,clear; evident; obvious(ly),HSK3,adult,,audio/mandarin/hsk3/771.mp3
+zh-hsk3-772,显示,xiǎn shì,to show; to illustrate; to display,HSK3,adult,,audio/mandarin/hsk3/772.mp3
+zh-hsk3-773,现场,xiàn chǎng,"the scene (of a crime, accident etc); (on) the spot; (at) the site",HSK3,adult,,audio/mandarin/hsk3/773.mp3
+zh-hsk3-774,现代,Xiàn dài xiàn dài,"Hyundai, South Korean company; modern times; modern age",HSK3,adult,,audio/mandarin/hsk3/774.mp3
+zh-hsk3-775,现金,xiàn jīn,cash,HSK3,adult,,audio/mandarin/hsk3/775.mp3
+zh-hsk3-776,现实,xiàn shí,reality; actuality; real,HSK3,adult,,audio/mandarin/hsk3/776.mp3
+zh-hsk3-777,现象,xiàn xiàng,"appearance; phenomenon; CL:個|个[ge4],種|种[zhong3]",HSK3,adult,,audio/mandarin/hsk3/777.mp3
+zh-hsk3-778,线,xiàn,variant of 線|线[xian4]; thread; string,HSK3,adult,,audio/mandarin/hsk3/778.mp3
+zh-hsk3-779,相比,xiāng bǐ,to compare,HSK3,adult,,audio/mandarin/hsk3/779.mp3
+zh-hsk3-780,相当,xiāng dāng,equivalent to; appropriate; considerably,HSK3,adult,,audio/mandarin/hsk3/780.mp3
+zh-hsk3-781,相关,xiāng guān,related; relevant; pertinent,HSK3,adult,,audio/mandarin/hsk3/781.mp3
+zh-hsk3-782,相互,xiāng hù,each other; mutual,HSK3,adult,,audio/mandarin/hsk3/782.mp3
+zh-hsk3-783,相似,xiāng sì,to resemble; similar; like,HSK3,adult,,audio/mandarin/hsk3/783.mp3
+zh-hsk3-784,香,xiāng,fragrant; sweet smelling; aromatic,HSK3,adult,,audio/mandarin/hsk3/784.mp3
+zh-hsk3-785,香蕉,xiāng jiāo,"banana; CL:枝[zhi1],根[gen1],個|个[ge4],把[ba3]",HSK3,adult,,audio/mandarin/hsk3/785.mp3
+zh-hsk3-786,消费,xiāo fèi,to consume; CL:個|个[ge4],HSK3,adult,,audio/mandarin/hsk3/786.mp3
+zh-hsk3-787,消失,xiāo shī,to disappear; to fade away,HSK3,adult,,audio/mandarin/hsk3/787.mp3
+zh-hsk3-788,消息,xiāo xi,news; information; CL:條|条[tiao2],HSK3,adult,,audio/mandarin/hsk3/788.mp3
+zh-hsk3-789,效果,xiào guǒ,result; effect; quality,HSK3,adult,,audio/mandarin/hsk3/789.mp3
+zh-hsk3-790,写作,xiě zuò,to write; to compose; writing,HSK3,adult,,audio/mandarin/hsk3/790.mp3
+zh-hsk3-791,血,xuè,"blood; colloquial pr. [xie3]; CL:滴[di1],片[pian4]",HSK3,adult,,audio/mandarin/hsk3/791.mp3
+zh-hsk3-792,心,xīn,heart; mind; intention,HSK3,adult,,audio/mandarin/hsk3/792.mp3
+zh-hsk3-793,信,xìn,letter; mail; CL:封[feng1],HSK3,adult,,audio/mandarin/hsk3/793.mp3
+zh-hsk3-794,信封,xìn fēng,envelope; CL:個|个[ge4],HSK3,adult,,audio/mandarin/hsk3/794.mp3
+zh-hsk3-795,信任,xìn rèn,to trust; to have confidence in,HSK3,adult,,audio/mandarin/hsk3/795.mp3
+zh-hsk3-796,行李,xíng li,luggage; CL:件[jian4],HSK3,adult,,audio/mandarin/hsk3/796.mp3
+zh-hsk3-797,形成,xíng chéng,to form; to take shape,HSK3,adult,,audio/mandarin/hsk3/797.mp3
+zh-hsk3-798,形式,xíng shì,outer appearance; form; shape,HSK3,adult,,audio/mandarin/hsk3/798.mp3
+zh-hsk3-799,形象,xíng xiàng,image; form; figure,HSK3,adult,,audio/mandarin/hsk3/799.mp3
+zh-hsk3-800,形状,xíng zhuàng,form; shape; CL:個|个[ge4],HSK3,adult,,audio/mandarin/hsk3/800.mp3
+zh-hsk3-801,幸福,xìng fú,happiness; happy; blessed,HSK3,adult,,audio/mandarin/hsk3/801.mp3
+zh-hsk3-802,幸运,xìng yùn,fortunate; lucky; fortune,HSK3,adult,,audio/mandarin/hsk3/802.mp3
+zh-hsk3-803,性,xìng,nature; character; property,HSK3,adult,,audio/mandarin/hsk3/803.mp3
+zh-hsk3-804,性别,xìng bié,gender; sex; distinguishing between the sexes,HSK3,adult,,audio/mandarin/hsk3/804.mp3
+zh-hsk3-805,性格,xìng gé,nature; disposition; temperament,HSK3,adult,,audio/mandarin/hsk3/805.mp3
+zh-hsk3-806,修,Xiū xiū,surname Xiu; to decorate; to embellish,HSK3,adult,,audio/mandarin/hsk3/806.mp3
+zh-hsk3-807,修改,xiū gǎi,to amend; to alter; to modify,HSK3,adult,,audio/mandarin/hsk3/807.mp3
+zh-hsk3-808,需求,xū qiú,requirement; to require; (economics) demand,HSK3,adult,,audio/mandarin/hsk3/808.mp3
+zh-hsk3-809,需要,xū yào,to need; to want; to demand,HSK3,adult,,audio/mandarin/hsk3/809.mp3
+zh-hsk3-810,宣布,xuān bù,to declare; to announce; to proclaim,HSK3,adult,,audio/mandarin/hsk3/810.mp3
+zh-hsk3-811,宣传,xuān chuán,to disseminate; to give publicity to; propaganda,HSK3,adult,,audio/mandarin/hsk3/811.mp3
+zh-hsk3-812,选手,xuǎn shǒu,athlete; contestant,HSK3,adult,,audio/mandarin/hsk3/812.mp3
+zh-hsk3-813,学费,xué fèi,tuition fee; tuition; CL:個|个[ge4],HSK3,adult,,audio/mandarin/hsk3/813.mp3
+zh-hsk3-814,训练,xùn liàn,to train; to drill; training,HSK3,adult,,audio/mandarin/hsk3/814.mp3
+zh-hsk3-815,压,yā yà,to press; to push down; to keep under (control),HSK3,adult,,audio/mandarin/hsk3/815.mp3
+zh-hsk3-816,压力,yā lì,pressure,HSK3,adult,,audio/mandarin/hsk3/816.mp3
+zh-hsk3-817,烟,yān,cigarette or pipe tobacco; CL:根[gen1]; smoke,HSK3,adult,,audio/mandarin/hsk3/817.mp3
+zh-hsk3-818,眼前,yǎn qián,before one's eyes; now; at present,HSK3,adult,,audio/mandarin/hsk3/818.mp3
+zh-hsk3-819,演,yǎn,to develop; to evolve; to practice,HSK3,adult,,audio/mandarin/hsk3/819.mp3
+zh-hsk3-820,演唱,yǎn chàng,sung performance; to sing for an audience,HSK3,adult,,audio/mandarin/hsk3/820.mp3
+zh-hsk3-821,演唱会,yǎn chàng huì,vocal recital or concert,HSK3,adult,,audio/mandarin/hsk3/821.mp3
+zh-hsk3-822,演出,yǎn chū,to act (in a play); to perform; to put on (a performance),HSK3,adult,,audio/mandarin/hsk3/822.mp3
+zh-hsk3-823,演员,yǎn yuán,"actor or actress; performer; CL:個|个[ge4],位[wei4],名[ming2]",HSK3,adult,,audio/mandarin/hsk3/823.mp3
+zh-hsk3-824,羊,Yáng yáng,surname Yang; sheep; goat,HSK3,adult,,audio/mandarin/hsk3/824.mp3
+zh-hsk3-825,阳光,yáng guāng,sunshine; CL:線|线[xian4]; transparent (open to public scrutiny),HSK3,adult,,audio/mandarin/hsk3/825.mp3
+zh-hsk3-826,要是,yào shi,if,HSK3,adult,,audio/mandarin/hsk3/826.mp3
+zh-hsk3-827,衣架,yī jià,clothes hanger; clothes rack,HSK3,adult,,audio/mandarin/hsk3/827.mp3
+zh-hsk3-828,一切,yī qiè,everything; every; all,HSK3,adult,,audio/mandarin/hsk3/828.mp3
+zh-hsk3-829,已,yǐ,already; to stop; then,HSK3,adult,,audio/mandarin/hsk3/829.mp3
+zh-hsk3-830,以来,yǐ lái,since (a previous event),HSK3,adult,,audio/mandarin/hsk3/830.mp3
+zh-hsk3-831,一方面,yī fāng miàn,on the one hand,HSK3,adult,,audio/mandarin/hsk3/831.mp3
+zh-hsk3-832,艺术,yì shù,art,HSK3,adult,,audio/mandarin/hsk3/832.mp3
+zh-hsk3-833,意外,yì wài,unexpected; accident; mishap,HSK3,adult,,audio/mandarin/hsk3/833.mp3
+zh-hsk3-834,意义,yì yì,sense; meaning; significance,HSK3,adult,,audio/mandarin/hsk3/834.mp3
+zh-hsk3-835,因此,yīn cǐ,thus; consequently; as a result,HSK3,adult,,audio/mandarin/hsk3/835.mp3
+zh-hsk3-836,银,yín,silver; silver-colored; relating to money or currency,HSK3,adult,,audio/mandarin/hsk3/836.mp3
+zh-hsk3-837,银牌,yín pái,silver medal; CL:枚[mei2],HSK3,adult,,audio/mandarin/hsk3/837.mp3
+zh-hsk3-838,印象,yìn xiàng,impression,HSK3,adult,,audio/mandarin/hsk3/838.mp3
+zh-hsk3-839,应当,yīng dāng,should; ought to,HSK3,adult,,audio/mandarin/hsk3/839.mp3
+zh-hsk3-840,迎接,yíng jiē,to meet; to welcome; to greet,HSK3,adult,,audio/mandarin/hsk3/840.mp3
+zh-hsk3-841,营养,yíng yǎng,nutrition; nourishment; CL:種|种[zhong3],HSK3,adult,,audio/mandarin/hsk3/841.mp3
+zh-hsk3-842,赢,yíng,to beat; to win; to profit,HSK3,adult,,audio/mandarin/hsk3/842.mp3
+zh-hsk3-843,影视,yǐng shì,movies and television,HSK3,adult,,audio/mandarin/hsk3/843.mp3
+zh-hsk3-844,应用,yìng yòng,to use; to apply; application,HSK3,adult,,audio/mandarin/hsk3/844.mp3
+zh-hsk3-845,优点,yōu diǎn,merit; benefit; strong point,HSK3,adult,,audio/mandarin/hsk3/845.mp3
+zh-hsk3-846,优势,yōu shì,superiority; dominance; advantage,HSK3,adult,,audio/mandarin/hsk3/846.mp3
+zh-hsk3-847,由,yóu,to follow; from; it is for...to,HSK3,adult,,audio/mandarin/hsk3/847.mp3
+zh-hsk3-848,由于,yóu yú,due to; as a result of; thanks to,HSK3,adult,,audio/mandarin/hsk3/848.mp3
+zh-hsk3-849,邮件,yóu jiàn,mail; post,HSK3,adult,,audio/mandarin/hsk3/849.mp3
+zh-hsk3-850,邮票,yóu piào,"(postage) stamp; CL:枚[mei2],張|张[zhang1]",HSK3,adult,,audio/mandarin/hsk3/850.mp3
+zh-hsk3-851,邮箱,yóu xiāng,mailbox; post office box,HSK3,adult,,audio/mandarin/hsk3/851.mp3
+zh-hsk3-852,游,Yóu yóu,surname You; to swim; variant of 遊|游[you2],HSK3,adult,,audio/mandarin/hsk3/852.mp3
+zh-hsk3-853,游戏,yóu xì,game; CL:場|场[chang3]; to play,HSK3,adult,,audio/mandarin/hsk3/853.mp3
+zh-hsk3-854,游泳,yóu yǒng,swimming; to swim,HSK3,adult,,audio/mandarin/hsk3/854.mp3
+zh-hsk3-855,有的是,yǒu de shì,have plenty of; there's no lack of,HSK3,adult,,audio/mandarin/hsk3/855.mp3
+zh-hsk3-856,有利,yǒu lì,advantageous; to have advantages; favorable,HSK3,adult,,audio/mandarin/hsk3/856.mp3
+zh-hsk3-857,有效,yǒu xiào,effective; in effect; valid,HSK3,adult,,audio/mandarin/hsk3/857.mp3
+zh-hsk3-858,预报,yù bào,forecast,HSK3,adult,,audio/mandarin/hsk3/858.mp3
+zh-hsk3-859,预防,yù fáng,to prevent; to take precautions against; to protect,HSK3,adult,,audio/mandarin/hsk3/859.mp3
+zh-hsk3-860,预计,yù jì,to forecast; to predict; to estimate,HSK3,adult,,audio/mandarin/hsk3/860.mp3
+zh-hsk3-861,预习,yù xí,to prepare a lesson,HSK3,adult,,audio/mandarin/hsk3/861.mp3
+zh-hsk3-862,员,yuán,person; employee; member,HSK3,adult,,audio/mandarin/hsk3/862.mp3
+zh-hsk3-863,员工,yuán gōng,staff; personnel; employee,HSK3,adult,,audio/mandarin/hsk3/863.mp3
+zh-hsk3-864,愿望,yuàn wàng,desire; wish,HSK3,adult,,audio/mandarin/hsk3/864.mp3
+zh-hsk3-865,约,yāo yuē,to weigh in a balance or on a scale; to make an appointment; to invite,HSK3,adult,,audio/mandarin/hsk3/865.mp3
+zh-hsk3-866,乐队,yuè duì,band; pop group; CL:支[zhi1],HSK3,adult,,audio/mandarin/hsk3/866.mp3
+zh-hsk3-867,运输,yùn shū,transport; haulage; transit,HSK3,adult,,audio/mandarin/hsk3/867.mp3
+zh-hsk3-868,杂志,zá zhì,"magazine; CL:本[ben3],份[fen4],期[qi1]",HSK3,adult,,audio/mandarin/hsk3/868.mp3
+zh-hsk3-869,早已,zǎo yǐ,long ago; for a long time,HSK3,adult,,audio/mandarin/hsk3/869.mp3
+zh-hsk3-870,造,zào,to make; to build; to manufacture,HSK3,adult,,audio/mandarin/hsk3/870.mp3
+zh-hsk3-871,造成,zào chéng,to bring about; to create; to cause,HSK3,adult,,audio/mandarin/hsk3/871.mp3
+zh-hsk3-872,责任,zé rèn,responsibility; blame; duty,HSK3,adult,,audio/mandarin/hsk3/872.mp3
+zh-hsk3-873,增加,zēng jiā,to raise; to increase,HSK3,adult,,audio/mandarin/hsk3/873.mp3
+zh-hsk3-874,增长,zēng zhǎng,to grow; to increase,HSK3,adult,,audio/mandarin/hsk3/874.mp3
+zh-hsk3-875,展开,zhǎn kāi,to unfold; to carry out; to be in full swing,HSK3,adult,,audio/mandarin/hsk3/875.mp3
+zh-hsk3-876,张,Zhāng zhāng,surname Zhang; to open up; to spread,HSK3,adult,,audio/mandarin/hsk3/876.mp3
+zh-hsk3-877,照,zhào,variant of 照[zhao4]; to shine; to illuminate,HSK3,adult,,audio/mandarin/hsk3/877.mp3
+zh-hsk3-878,者,zhě,(after a verb or adjective) one who (is) ...; (after a noun) person involved in ...; -er,HSK3,adult,,audio/mandarin/hsk3/878.mp3
+zh-hsk3-879,真实,zhēn shí,true; real,HSK3,adult,,audio/mandarin/hsk3/879.mp3
+zh-hsk3-880,争,zhēng,to strive for; to vie for; to argue or debate,HSK3,adult,,audio/mandarin/hsk3/880.mp3
+zh-hsk3-881,争取,zhēng qǔ,to fight for; to strive for; to win over,HSK3,adult,,audio/mandarin/hsk3/881.mp3
+zh-hsk3-882,整,zhěng,exactly; in good order; whole,HSK3,adult,,audio/mandarin/hsk3/882.mp3
+zh-hsk3-883,整个,zhěng gè,whole; entire; total,HSK3,adult,,audio/mandarin/hsk3/883.mp3
+zh-hsk3-884,整理,zhěng lǐ,to arrange; to tidy up; to sort out,HSK3,adult,,audio/mandarin/hsk3/884.mp3
+zh-hsk3-885,整齐,zhěng qí,orderly; neat; even,HSK3,adult,,audio/mandarin/hsk3/885.mp3
+zh-hsk3-886,整体,zhěng tǐ,whole entity; entire body; synthesis,HSK3,adult,,audio/mandarin/hsk3/886.mp3
+zh-hsk3-887,整天,zhěng tiān,all day long; whole day,HSK3,adult,,audio/mandarin/hsk3/887.mp3
+zh-hsk3-888,整整,zhěng zhěng,whole; full,HSK3,adult,,audio/mandarin/hsk3/888.mp3
+zh-hsk3-889,正,zhēng zhèng,first month of the lunar year; straight; upright,HSK3,adult,,audio/mandarin/hsk3/889.mp3
+zh-hsk3-890,正式,zhèng shì,formal; official,HSK3,adult,,audio/mandarin/hsk3/890.mp3
+zh-hsk3-891,证,zhèng,to admonish; variant of 證|证[zheng4]; certificate,HSK3,adult,,audio/mandarin/hsk3/891.mp3
+zh-hsk3-892,证件,zhèng jiàn,certificate; papers; credentials,HSK3,adult,,audio/mandarin/hsk3/892.mp3
+zh-hsk3-893,证据,zhèng jù,evidence; proof; testimony,HSK3,adult,,audio/mandarin/hsk3/893.mp3
+zh-hsk3-894,证明,zhèng míng,proof; certificate; identification,HSK3,adult,,audio/mandarin/hsk3/894.mp3
+zh-hsk3-895,支,Zhī zhī,surname Zhi; to support; to sustain,HSK3,adult,,audio/mandarin/hsk3/895.mp3
+zh-hsk3-896,支持,zhī chí,to be in favor of; to support; to back,HSK3,adult,,audio/mandarin/hsk3/896.mp3
+zh-hsk3-897,支付,zhī fù,to pay (money),HSK3,adult,,audio/mandarin/hsk3/897.mp3
+zh-hsk3-898,只,zhǐ zhī,only; merely; just,HSK3,adult,,audio/mandarin/hsk3/898.mp3
+zh-hsk3-899,直,Zhí zhí,"surname Zhi; Zhi (c. 2000 BC), fifth of the legendary Flame Emperors 炎帝[Yan2 di4] descended from Shennong 神農|神农[Shen2 nong2] Farmer God; straight",HSK3,adult,,audio/mandarin/hsk3/899.mp3
+zh-hsk3-900,直播,zhí bō,live broadcast (not recorded); direct Internet broadcasting; (agriculture) direct seeding,HSK3,adult,,audio/mandarin/hsk3/900.mp3
+zh-hsk3-901,直到,zhí dào,until,HSK3,adult,,audio/mandarin/hsk3/901.mp3
+zh-hsk3-902,值,zhí,value; (to be) worth; to happen to,HSK3,adult,,audio/mandarin/hsk3/902.mp3
+zh-hsk3-903,值得,zhí de,to be worth; to deserve,HSK3,adult,,audio/mandarin/hsk3/903.mp3
+zh-hsk3-904,职工,zhí gōng,workers; staff; CL:個|个[ge4],HSK3,adult,,audio/mandarin/hsk3/904.mp3
+zh-hsk3-905,职业,zhí yè,occupation; profession; vocation,HSK3,adult,,audio/mandarin/hsk3/905.mp3
+zh-hsk3-906,只好,zhǐ hǎo,without any better option; to have to; to be forced to,HSK3,adult,,audio/mandarin/hsk3/906.mp3
+zh-hsk3-907,只是,zhǐ shì,merely; simply; only,HSK3,adult,,audio/mandarin/hsk3/907.mp3
+zh-hsk3-908,只有,zhǐ yǒu,only,HSK3,adult,,audio/mandarin/hsk3/908.mp3
+zh-hsk3-909,指,zhǐ,finger; to point at or to; to indicate or refer to,HSK3,adult,,audio/mandarin/hsk3/909.mp3
+zh-hsk3-910,指出,zhǐ chū,to indicate; to point out,HSK3,adult,,audio/mandarin/hsk3/910.mp3
+zh-hsk3-911,指导,zhǐ dǎo,to guide; to give directions; to direct,HSK3,adult,,audio/mandarin/hsk3/911.mp3
+zh-hsk3-912,至今,zhì jīn,so far; to this day; until now,HSK3,adult,,audio/mandarin/hsk3/912.mp3
+zh-hsk3-913,至少,zhì shǎo,at least; (to say the) least,HSK3,adult,,audio/mandarin/hsk3/913.mp3
+zh-hsk3-914,志愿,zhì yuàn,aspiration; ambition; to volunteer,HSK3,adult,,audio/mandarin/hsk3/914.mp3
+zh-hsk3-915,志愿者,zhì yuàn zhě,volunteer,HSK3,adult,,audio/mandarin/hsk3/915.mp3
+zh-hsk3-916,制定,zhì dìng,to draw up; to formulate,HSK3,adult,,audio/mandarin/hsk3/916.mp3
+zh-hsk3-917,制度,zhì dù,"system (e.g. political, adminstrative etc); institution; CL:個|个[ge4]",HSK3,adult,,audio/mandarin/hsk3/917.mp3
+zh-hsk3-918,制造,zhì zào,to manufacture; to make,HSK3,adult,,audio/mandarin/hsk3/918.mp3
+zh-hsk3-919,制作,zhì zuò,to make; to manufacture,HSK3,adult,,audio/mandarin/hsk3/919.mp3
+zh-hsk3-920,中部,zhōng bù,middle part; central section,HSK3,adult,,audio/mandarin/hsk3/920.mp3
+zh-hsk3-921,中华民族,Zhōng huá mín zú,the Chinese people,HSK3,adult,,audio/mandarin/hsk3/921.mp3
+zh-hsk3-922,终于,zhōng yú,at last; in the end; finally,HSK3,adult,,audio/mandarin/hsk3/922.mp3
+zh-hsk3-923,钟,Zhōng zhōng,surname Zhong; handleless cup; goblet,HSK3,adult,,audio/mandarin/hsk3/923.mp3
+zh-hsk3-924,种,zhǒng zhòng,seed; species; kind,HSK3,adult,,audio/mandarin/hsk3/924.mp3
+zh-hsk3-925,种子,zhǒng zi,"seed; CL:顆|颗[ke1],粒[li4]",HSK3,adult,,audio/mandarin/hsk3/925.mp3
+zh-hsk3-926,重大,zhòng dà,great; important; major,HSK3,adult,,audio/mandarin/hsk3/926.mp3
+zh-hsk3-927,周围,zhōu wéi,surroundings; environment; to encompass,HSK3,adult,,audio/mandarin/hsk3/927.mp3
+zh-hsk3-928,猪,zhū,hog; pig; swine,HSK3,adult,,audio/mandarin/hsk3/928.mp3
+zh-hsk3-929,主持,zhǔ chí,to take charge of; to manage or direct; to preside over,HSK3,adult,,audio/mandarin/hsk3/929.mp3
+zh-hsk3-930,主动,zhǔ dòng,to take the initiative; to do sth of one's own accord; spontaneous,HSK3,adult,,audio/mandarin/hsk3/930.mp3
+zh-hsk3-931,主任,zhǔ rèn,director; head; CL:個|个[ge4],HSK3,adult,,audio/mandarin/hsk3/931.mp3
+zh-hsk3-932,主意,zhǔ yi,plan; idea; decision,HSK3,adult,,audio/mandarin/hsk3/932.mp3
+zh-hsk3-933,主张,zhǔ zhāng,to advocate; to stand for; view,HSK3,adult,,audio/mandarin/hsk3/933.mp3
+zh-hsk3-934,注意,zhù yì,to take note of; to pay attention to,HSK3,adult,,audio/mandarin/hsk3/934.mp3
+zh-hsk3-935,祝,Zhù zhù,surname Zhu; to wish; to express good wishes,HSK3,adult,,audio/mandarin/hsk3/935.mp3
+zh-hsk3-936,抓,zhuā,to grab; to catch; to arrest,HSK3,adult,,audio/mandarin/hsk3/936.mp3
+zh-hsk3-937,抓住,zhuā zhù,to grab; to capture,HSK3,adult,,audio/mandarin/hsk3/937.mp3
+zh-hsk3-938,专家,zhuān jiā,expert; specialist; CL:個|个[ge4],HSK3,adult,,audio/mandarin/hsk3/938.mp3
+zh-hsk3-939,专门,zhuān mén,specialist; specialized; customized,HSK3,adult,,audio/mandarin/hsk3/939.mp3
+zh-hsk3-940,专题,zhuān tí,special topic,HSK3,adult,,audio/mandarin/hsk3/940.mp3
+zh-hsk3-941,专业,zhuān yè,specialty; specialized field; main field of study (at university),HSK3,adult,,audio/mandarin/hsk3/941.mp3
+zh-hsk3-942,转,zhuǎi zhuǎn zhuàn,see 轉文|转文[zhuai3 wen2]; to turn; to change direction,HSK3,adult,,audio/mandarin/hsk3/942.mp3
+zh-hsk3-943,转变,zhuǎn biàn,to change; to transform; shift,HSK3,adult,,audio/mandarin/hsk3/943.mp3
+zh-hsk3-944,状况,zhuàng kuàng,condition; state; situation,HSK3,adult,,audio/mandarin/hsk3/944.mp3
+zh-hsk3-945,状态,zhuàng tài,state of affairs; state; mode,HSK3,adult,,audio/mandarin/hsk3/945.mp3
+zh-hsk3-946,追,duī zhuī,to sculpt; to carve; musical instrument (old),HSK3,adult,,audio/mandarin/hsk3/946.mp3
+zh-hsk3-947,准,zhǔn,to allow; to grant; in accordance with,HSK3,adult,,audio/mandarin/hsk3/947.mp3
+zh-hsk3-948,资格,zī gé,qualifications; seniority,HSK3,adult,,audio/mandarin/hsk3/948.mp3
+zh-hsk3-949,资金,zī jīn,funds; funding; capital,HSK3,adult,,audio/mandarin/hsk3/949.mp3
+zh-hsk3-950,子女,zǐ nǔ,children; sons and daughters,HSK3,adult,,audio/mandarin/hsk3/950.mp3
+zh-hsk3-951,自从,zì cóng,since (a time); ever since,HSK3,adult,,audio/mandarin/hsk3/951.mp3
+zh-hsk3-952,自动,zì dòng,automatic; voluntarily,HSK3,adult,,audio/mandarin/hsk3/952.mp3
+zh-hsk3-953,自觉,zì jué,conscious; aware; on one's own initiative,HSK3,adult,,audio/mandarin/hsk3/953.mp3
+zh-hsk3-954,自然,zì rán,nature; natural; naturally,HSK3,adult,,audio/mandarin/hsk3/954.mp3
+zh-hsk3-955,自身,zì shēn,itself; oneself; one's own,HSK3,adult,,audio/mandarin/hsk3/955.mp3
+zh-hsk3-956,自主,zì zhǔ,independent; to act for oneself; autonomous,HSK3,adult,,audio/mandarin/hsk3/956.mp3
+zh-hsk3-957,总,zǒng,always; to assemble; gather,HSK3,adult,,audio/mandarin/hsk3/957.mp3
+zh-hsk3-958,总结,zǒng jié,to sum up; to conclude; summary,HSK3,adult,,audio/mandarin/hsk3/958.mp3
+zh-hsk3-959,总是,zǒng shì,always,HSK3,adult,,audio/mandarin/hsk3/959.mp3
+zh-hsk3-960,足够,zú gòu,enough; sufficient,HSK3,adult,,audio/mandarin/hsk3/960.mp3
+zh-hsk3-961,足球,zú qiú,soccer ball; a football; CL:個|个[ge4],HSK3,adult,,audio/mandarin/hsk3/961.mp3
+zh-hsk3-962,组合,zǔ hé,to assemble; to combine; to compose,HSK3,adult,,audio/mandarin/hsk3/962.mp3
+zh-hsk3-963,左右,zuǒ yòu,left and right; nearby; approximately,HSK3,adult,,audio/mandarin/hsk3/963.mp3
+zh-hsk3-964,作品,zuò pǐn,"work (of art); opus; CL:部[bu4],篇[pian1]",HSK3,adult,,audio/mandarin/hsk3/964.mp3
+zh-hsk3-965,作者,zuò zhě,author; writer; CL:個|个[ge4],HSK3,adult,,audio/mandarin/hsk3/965.mp3
+zh-hsk3-966,做客,zuò kè,to be a guest or visitor,HSK3,adult,,audio/mandarin/hsk3/966.mp3

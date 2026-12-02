@@ -1,0 +1,16 @@
+id,word,phonetic,translation,level,category,icon,audio_file
+nl-bak-peuters-001,mama,ˈmaːmaː,mother,Peuters (2-4 jaar),toddler,👩,audio/dutch_bak/peuters/001.mp3
+nl-bak-peuters-002,papa,ˈpaːpaː,father,Peuters (2-4 jaar),toddler,👨,audio/dutch_bak/peuters/002.mp3
+nl-bak-peuters-003,huis,ɦœys,house,Peuters (2-4 jaar),toddler,🏠,audio/dutch_bak/peuters/003.mp3
+nl-bak-peuters-004,water,ˈʋaːtər,water,Peuters (2-4 jaar),toddler,💧,audio/dutch_bak/peuters/004.mp3
+nl-bak-peuters-005,melk,mɛlk,milk,Peuters (2-4 jaar),toddler,🥛,audio/dutch_bak/peuters/005.mp3
+nl-bak-peuters-006,appel,ˈɑpəl,apple,Peuters (2-4 jaar),toddler,🍎,audio/dutch_bak/peuters/006.mp3
+nl-bak-peuters-007,bal,bɑl,ball,Peuters (2-4 jaar),toddler,⚽,audio/dutch_bak/peuters/007.mp3
+nl-bak-peuters-008,boek,buk,book,Peuters (2-4 jaar),toddler,📘,audio/dutch_bak/peuters/008.mp3
+nl-bak-peuters-009,bed,bɛt,bed,Peuters (2-4 jaar),toddler,🛏️,audio/dutch_bak/peuters/009.mp3
+nl-bak-peuters-010,kat,kɑt,cat,Peuters (2-4 jaar),toddler,🐱,audio/dutch_bak/peuters/010.mp3
+nl-bak-peuters-011,hond,ɦɔnt,dog,Peuters (2-4 jaar),toddler,🐶,audio/dutch_bak/peuters/011.mp3
+nl-bak-peuters-012,neus,nøːs,nose,Peuters (2-4 jaar),toddler,👃,audio/dutch_bak/peuters/012.mp3
+nl-bak-peuters-013,hand,ɦɑnt,hand,Peuters (2-4 jaar),toddler,✋,audio/dutch_bak/peuters/013.mp3
+nl-bak-peuters-014,auto,ˈʌutoː,car,Peuters (2-4 jaar),toddler,🚗,audio/dutch_bak/peuters/014.mp3
+nl-bak-peuters-015,dag,dɑx,day,Peuters (2-4 jaar),toddler,☀️,audio/dutch_bak/peuters/015.mp3
