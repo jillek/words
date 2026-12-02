@@ -1,0 +1,11 @@
+id,track,level,word,phonetic,translation,example,icon,audio_file
+001,hsk,1,水,shuǐ,water,我想喝水。,droplet,audio/zh/001_水.mp3
+002,hsk,1,苹果,píngguǒ,apple,这是一个红苹果。,apple,audio/zh/002_苹果.mp3
+003,hsk,1,猫,māo,cat,小猫在睡觉。,cat,audio/zh/003_猫.mp3
+004,hsk,1,狗,gǒu,dog,那只狗很可爱。,dog,audio/zh/004_狗.mp3
+005,hsk,1,人,rén,person/people,学校里有很多学生和人。,user,audio/zh/005_人.mp3
+006,hsk,1,大,dà,big,这个房子很大。,maximize-2,audio/zh/006_大.mp3
+007,hsk,1,小,xiǎo,small,这是一只小鸟。,minimize-2,audio/zh/007_小.mp3
+008,hsk,1,吃,chī,to eat,我们一起吃饭吧。,utensils,audio/zh/008_吃.mp3
+009,hsk,1,喝,hē,to drink,请喝茶。,coffee,audio/zh/009_喝.mp3
+010,hsk,1,谢谢,xièxie,thank you,非常谢谢你的帮助。,heart,audio/zh/010_谢谢.mp3

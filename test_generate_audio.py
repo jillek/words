@@ -4,6 +4,7 @@ from pathlib import Path
 from unittest.mock import patch
 
 from generate_audio import append_standalone_sentences, build_arg_parser, build_audio_variants, generate_audio, load_csv_rows, parse_markdown_vocabulary, save_csv_rows
+from generate_audio_multilang import process_track_csv
 
 
 class AudioVariantsTests(unittest.TestCase):
@@ -75,6 +76,22 @@ class AudioVariantsTests(unittest.TestCase):
             with patch("generate_audio.__file__", str(project / "generate_audio.py")), patch("generate_audio.setup_logging"), patch("generate_audio.get_credentials", return_value=("key", "voice")), patch("generate_audio.request_tts_audio", return_value=b"new"):
                 self.assertEqual(generate_audio(args), 0)
             self.assertEqual(load_csv_rows(project / "vocabulary.csv")[0]["status"], "failed")
+
+    def test_multilang_dry_run_uses_repo_root_and_needs_no_credentials(self):
+        with tempfile.TemporaryDirectory() as directory:
+            project = Path(directory)
+            csv_path = project / "public" / "tracks" / "hsk1_starter.csv"
+            csv_path.parent.mkdir(parents=True)
+            csv_path.write_text(
+                "id,track,level,word,phonetic,translation,example,icon,audio_file\n"
+                "001,hsk,1,水,shuǐ,water,我想喝水。,droplet,audio/zh/001_水.mp3\n",
+                encoding="utf-8",
+            )
+            with patch("generate_audio_multilang.__file__", str(project / "generate_audio_multilang.py")), \
+                 patch("generate_audio_multilang.get_voice_id_for_lang", side_effect=AssertionError("dry run read credentials")):
+                process_track_csv(Path("public/tracks/hsk1_starter.csv"), "zh", dry_run=True)
+
+            self.assertFalse((project / "audio" / "zh" / "001_水.mp3").exists())
 
 
 if __name__ == "__main__":

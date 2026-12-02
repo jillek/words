@@ -1,0 +1,11 @@
+id,track,level,word,phonetic,translation,example,icon,audio_file
+001,amsterdam_school,groep_1_2,appel,ah-puhl,apple,Ik eet een rode appel.,apple,audio/nl/001_appel.mp3
+002,amsterdam_school,groep_1_2,water,wah-tur,water,Mag ik een glas water?,droplet,audio/nl/002_water.mp3
+003,amsterdam_school,groep_1_2,hond,hont,dog,De hond rent in de tuin.,dog,audio/nl/003_hond.mp3
+004,amsterdam_school,groep_1_2,kat,kaht,cat,De kat slaapt op de stoel.,cat,audio/nl/004_kat.mp3
+005,amsterdam_school,groep_1_2,bal,bahl,ball,Schop de bal naar mij.,circle,audio/nl/005_bal.mp3
+006,amsterdam_school,groep_1_2,huis,hows,house,Dit is een groot huis.,home,audio/nl/006_huis.mp3
+007,amsterdam_school,groep_1_2,boom,bohm,tree,Er zit een vogel in de boom.,tree,audio/nl/007_boom.mp3
+008,amsterdam_school,groep_1_2,auto,ow-toh,car,De rode auto rijdt snel.,car,audio/nl/008_auto.mp3
+009,amsterdam_school,groep_1_2,zon,zohn,sun,De zon schijnt warm.,sun,audio/nl/009_zon.mp3
+010,amsterdam_school,groep_1_2,vis,fihs,fish,De vis zwemt in het water.,fish,audio/nl/010_vis.mp3
