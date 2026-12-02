@@ -1,9 +1,10 @@
 import { useEffect, useRef, useState } from 'react'
 import { Mic, Pause, Play, Square } from 'lucide-react'
 import type { VocabularyItem } from './vocabulary'
+import type { Language } from './types/curriculum'
 import PitchComparison from './PitchComparison'
 
-export default function AudioPractice({ item }: { item: VocabularyItem }) {
+export default function AudioPractice({ item, lang = 'zh-CN' }: { item: VocabularyItem; lang?: Language }) {
   const [available, setAvailable] = useState<boolean | null>(null)
   const [playing, setPlaying] = useState(false)
   const [recording, setRecording] = useState(false)
@@ -139,7 +140,7 @@ export default function AudioPractice({ item }: { item: VocabularyItem }) {
         {item.example && <button className={mode === 'word' ? 'active' : ''} aria-pressed={mode === 'word'} disabled={recording} onClick={() => changeMode('word')}>Word</button>}
         <button className={mode === 'sentence' ? 'active' : ''} aria-pressed={mode === 'sentence'} disabled={recording} onClick={() => changeMode('sentence')}>Sentence</button>
       </div>
-      <p className="practice-prompt" lang="zh-Hans">{mode === 'word' ? item.word : (item.example || item.word)}</p>
+      <p className="practice-prompt" lang={lang}>{mode === 'word' ? item.word : (item.example || item.word)}</p>
       <audio ref={referenceRef} src={referenceUrl} onPlay={() => setReferencePlaying(true)} onPause={() => setReferencePlaying(false)} onEnded={() => setReferencePlaying(false)} onError={() => setReferenceAvailable(false)} />
       <div className="audio-actions">
         <button className="reference-button" onClick={toggleReference} disabled={referenceAvailable !== true}>
