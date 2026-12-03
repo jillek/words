@@ -852,6 +852,33 @@ def write_track_csv(path: Path, rows: list[dict[str, str]]) -> None:
         writer.writerows(rows)
 
 
+def inspect_unified_dutch_bak_csv(path: Path) -> tuple[dict[str, int], int]:
+    with path.open("r", encoding="utf-8-sig", newline="") as source:
+        reader = csv.DictReader(source)
+        required_fields = {"id", "word", "level", "icon", "audio_file"}
+        if not reader.fieldnames or not required_fields.issubset(reader.fieldnames):
+            raise ValueError(
+                f"{path} must contain columns: {', '.join(sorted(required_fields))}"
+            )
+        level_keys = {title: key for key, title, _slug, _count in KENNISNET_LISTS}
+        counts = {key: 0 for key in level_keys.values()}
+        icon_count = 0
+        for line_number, row in enumerate(reader, 2):
+            level = (row.get("level") or "").strip()
+            if level not in level_keys:
+                raise ValueError(f"{path} line {line_number} has unknown BAK level {level!r}")
+            if not all((row.get(field) or "").strip() for field in ("id", "word", "audio_file")):
+                raise ValueError(f"{path} line {line_number} is missing required values")
+            counts[level_keys[level]] += 1
+            icon_count += bool((row.get("icon") or "").strip())
+    missing_levels = [
+        title for _key, title, _slug, _count in KENNISNET_LISTS if not counts[level_keys[title]]
+    ]
+    if missing_levels:
+        raise ValueError(f"{path} has no entries for levels: {', '.join(missing_levels)}")
+    return counts, icon_count
+
+
 def load_hsk_sources(download: bool) -> tuple[dict[str, list[tuple[str, str, str]]], list[str]]:
     if not download:
         return {}, []
@@ -929,7 +956,16 @@ def build_tracks(
     download: bool = True,
 ) -> dict[str, object]:
     hsk_sources, hsk_errors = load_hsk_sources(download)
-    dutch_sources, dutch_themes, dutch_errors = load_dutch_bak_sources(download)
+    unified_dutch_file = output_dir / "dutch_bak" / "peuters_kleuters.csv"
+    if unified_dutch_file.exists():
+        dutch_word_counts, dutch_themed_word_count = inspect_unified_dutch_bak_csv(
+            unified_dutch_file
+        )
+        dutch_sources, dutch_themes, dutch_errors = {}, {}, []
+    else:
+        dutch_sources, dutch_themes, dutch_errors = load_dutch_bak_sources(download)
+        dutch_word_counts = {}
+        dutch_themed_word_count = 0
     cedict: dict[str, tuple[str, str]] = {}
     if download:
         try:
@@ -1001,14 +1037,19 @@ def build_tracks(
     )
 
     dutch_levels: list[dict[str, str]] = []
-    dutch_word_counts: dict[str, int] = {}
-    dutch_themed_word_count = 0
     for key, title, _slug, _expected_count in KENNISNET_LISTS:
-        if dutch_sources:
+        if unified_dutch_file.exists():
+            relative_file = "dutch_bak/peuters_kleuters.csv"
+            source_label = "unified CSV"
+        elif dutch_sources:
             rows, themed_count = _kennisnet_rows(
                 dutch_sources[key], dutch_themes, key, title
             )
             dutch_themed_word_count += themed_count
+            relative_file = f"dutch_bak/{key}.csv"
+            source_label = "Kennisnet"
+            write_track_csv(output_dir / relative_file, rows)
+            dutch_word_counts[key] = len(rows)
         else:
             rows = _fallback_track_rows(
                 DUTCH_BAK_FALLBACKS[key],
@@ -1017,14 +1058,15 @@ def build_tracks(
                 "toddler",
                 f"dutch_bak/{key}",
             )
-        relative_file = f"dutch_bak/{key}.csv"
-        write_track_csv(output_dir / relative_file, rows)
-        dutch_word_counts[key] = len(rows)
+            relative_file = f"dutch_bak/{key}.csv"
+            source_label = "starter fallback"
+            write_track_csv(output_dir / relative_file, rows)
+            dutch_word_counts[key] = len(rows)
         dutch_levels.append(
             {"id": key, "title": title, "file": relative_file, "code": title}
         )
-        source_label = "Kennisnet" if dutch_sources else "starter fallback"
-        print(f"Wrote {len(rows)} Dutch BAK entries ({source_label}) to {relative_file}")
+        count = dutch_word_counts[key]
+        print(f"Registered {count} Dutch BAK entries ({source_label}) from {relative_file}")
     manifest_tracks.append(
         {
             "id": "dutch-bak",
@@ -1114,12 +1156,15 @@ def build_tracks(
             "hskDownloadWarnings": hsk_errors,
             "ccCedictLoaded": bool(cedict),
             "cantoneseUsesOriginalStarterLists": True,
-            "dutchUsesOriginalStarterLists": not bool(dutch_sources),
+            "dutchUsesOriginalStarterLists": (
+                not bool(dutch_sources) and not unified_dutch_file.exists()
+            ),
+            "dutchUsesUnifiedCsv": unified_dutch_file.exists(),
             "dutchDownloadWarnings": dutch_errors,
             "dutchWordCounts": dutch_word_counts,
             "dutchThemeIconCoverage": (
                 round(dutch_themed_word_count / sum(dutch_word_counts.values()) * 100, 2)
-                if dutch_sources
+                if dutch_sources or unified_dutch_file.exists()
                 else 0
             ),
             "businessEntriesSegmented": segmented_business_entries,

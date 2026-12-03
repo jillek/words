@@ -184,7 +184,9 @@ function parseManifestTrack(value: unknown): TrackMeta {
 }
 
 export async function loadAvailableTracks(): Promise<TrackMeta[]> {
-  const response = await fetch(`${import.meta.env.BASE_URL}tracks/manifest.json`)
+  const response = await fetch(`${import.meta.env.BASE_URL}tracks/manifest.json`, {
+    cache: 'no-cache',
+  })
   if (!response.ok) {
     throw new Error(`Could not load track manifest (${response.status} ${response.statusText})`)
   }
@@ -202,7 +204,9 @@ export async function loadAvailableTracks(): Promise<TrackMeta[]> {
 }
 
 async function loadTrackCsv(path: string, title: string): Promise<string> {
-  const response = await fetch(`${import.meta.env.BASE_URL}${path.replace(/^\/+/, '')}`)
+  const response = await fetch(`${import.meta.env.BASE_URL}${path.replace(/^\/+/, '')}`, {
+    cache: 'no-cache',
+  })
   if (!response.ok) {
     throw new Error(`Could not load "${title}" CSV (${response.status} ${response.statusText})`)
   }
@@ -211,13 +215,37 @@ async function loadTrackCsv(path: string, title: string): Promise<string> {
 
 export async function loadTrackWords(trackMeta: TrackMeta): Promise<WordItem[]> {
   if (trackMeta.levels?.length) {
+    const csvRequests = new Map<string, Promise<string>>()
     const csvFiles = await Promise.all(
-      trackMeta.levels.map(async (level) => ({
-        level,
-        csv: await loadTrackCsv(`tracks/${level.file}`, `${trackMeta.title}: ${level.title}`),
-      })),
+      trackMeta.levels.map((level) => {
+        let csvRequest = csvRequests.get(level.file)
+        if (!csvRequest) {
+          csvRequest = loadTrackCsv(
+            `tracks/${level.file}`,
+            `${trackMeta.title}: ${level.title}`,
+          )
+          csvRequests.set(level.file, csvRequest)
+        }
+        return csvRequest.then((csv) => ({ level, csv }))
+      }),
     )
-    return csvFiles.flatMap(({ csv }) => parseCsv(csv, trackMeta.id))
+    const parsedFiles = new Map<string, WordItem[]>()
+    return csvFiles.flatMap(({ level, csv }) => {
+      let words = parsedFiles.get(level.file)
+      if (!words) {
+        words = parseCsv(csv, trackMeta.id)
+        parsedFiles.set(level.file, words)
+      }
+      if (level.code === undefined) return words
+
+      const levelWords = words.filter((word) => word.level === level.code)
+      if (!levelWords.length) {
+        throw new Error(
+          `CSV "${level.file}" contains no entries for level "${level.code}"`,
+        )
+      }
+      return levelWords
+    })
   }
 
   if (!trackMeta.csvPath) {

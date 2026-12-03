@@ -106,6 +106,46 @@ class CurriculumBuilderTests(unittest.TestCase):
         self.assertTrue(warnings)
         self.assertIn("using starter lists", warnings[0])
 
+    def test_build_uses_unified_dutch_csv_without_rewriting_it(self):
+        root = Path(__file__).resolve().parent
+        with tempfile.TemporaryDirectory() as temporary_directory:
+            output = Path(temporary_directory)
+            combined_path = output / "dutch_bak" / "peuters_kleuters.csv"
+            combined_path.parent.mkdir(parents=True)
+            with combined_path.open("w", encoding="utf-8", newline="") as target:
+                writer = csv.DictWriter(target, fieldnames=CSV_FIELDS)
+                writer.writeheader()
+                for index, (key, title, _slug, _count) in enumerate(KENNISNET_LISTS):
+                    writer.writerow({
+                        "id": f"nl-{key}-001",
+                        "word": f"word-{index}",
+                        "phonetic": "",
+                        "translation": "meaning",
+                        "example": "Example sentence.",
+                        "level": title,
+                        "category": "toddler",
+                        "icon": "🌳" if index % 2 == 0 else "",
+                        "audio_file": f"audio/dutch_bak/{key}/001.mp3",
+                    })
+            original_content = combined_path.read_bytes()
+
+            manifest = build_tracks(output, root / "vocabulary.csv", download=False)
+
+            dutch_track = next(
+                track for track in manifest["tracks"] if track["id"] == "dutch-bak"
+            )
+            self.assertEqual(
+                {level["file"] for level in dutch_track["levels"]},
+                {"dutch_bak/peuters_kleuters.csv"},
+            )
+            self.assertEqual(combined_path.read_bytes(), original_content)
+            self.assertTrue(manifest["build"]["dutchUsesUnifiedCsv"])
+            self.assertFalse(manifest["build"]["dutchUsesOriginalStarterLists"])
+            self.assertEqual(
+                manifest["build"]["dutchWordCounts"],
+                {key: 1 for key, _title, _slug, _count in KENNISNET_LISTS},
+            )
+
     def test_offline_build_writes_all_fallback_levels_and_exact_headers(self):
         root = Path(__file__).resolve().parent
         with tempfile.TemporaryDirectory() as temporary_directory:
@@ -151,17 +191,17 @@ class CurriculumBuilderTests(unittest.TestCase):
                         rows = list(csv.DictReader(source))
                     self.assertTrue(all(row["example"] for row in rows), path)
             dutch_track = next(
-                    track for track in manifest["tracks"] if track["id"] == "dutch-bak"
+                        track for track in manifest["tracks"] if track["id"] == "dutch-bak"
             )
             self.assertEqual(
-                    [level["id"] for level in dutch_track["levels"]],
-                    [key for key, _title, _slug, _count in KENNISNET_LISTS],
+                        [level["id"] for level in dutch_track["levels"]],
+                        [key for key, _title, _slug, _count in KENNISNET_LISTS],
             )
             self.assertTrue(manifest["build"]["dutchUsesOriginalStarterLists"])
             for key, _title, _slug, _count in KENNISNET_LISTS:
-                    dutch_path = output / "dutch_bak" / f"{key}.csv"
-                    with dutch_path.open(encoding="utf-8", newline="") as source:
-                        self.assertEqual(len(list(csv.DictReader(source))), 15)
+                        dutch_path = output / "dutch_bak" / f"{key}.csv"
+                        with dutch_path.open(encoding="utf-8", newline="") as source:
+                            self.assertEqual(len(list(csv.DictReader(source))), 15)
             self.assertEqual(
                 manifest["tracks"][-1]["title"],
                 "Mandarin Project, Engineering & Grooming Vocabulary",

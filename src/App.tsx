@@ -5,6 +5,7 @@ import TrackSelector from './components/TrackSelector'
 import WordCard from './components/WordCard'
 import type { TrackMeta, WordItem } from './types/curriculum'
 import { loadTrackWords } from './utils/trackLoader'
+import { stripDisplayQualifier } from './utils/wordDisplay'
 import type { VocabularyItem } from './vocabulary'
 
 interface ProgressState {
@@ -118,7 +119,7 @@ function App() {
   const practiceItem: VocabularyItem | undefined = item
     ? {
         id: item.id,
-        word: item.word,
+        word: stripDisplayQualifier(item.word),
         example: item.example,
         category: item.level,
         audio_file: item.audioFile,
@@ -203,7 +204,7 @@ function App() {
                 return (
                   <button key={key} className={`word-row ${item?.id === word.id ? 'selected' : ''}`} onClick={() => selectItem(word.id)}>
                     <span className="row-index">{word.id}</span>
-                    <span className="row-content"><strong>{word.word}</strong><small>{word.translation || word.phonetic}</small></span>
+                    <span className="row-content"><strong>{stripDisplayQualifier(word.word)}</strong><small>{word.translation || word.phonetic}</small></span>
                     {progress.favorites.includes(key) && <Heart size={14} className="row-heart" fill="currentColor" />}
                     {progress.practiced.includes(key) && <Check size={15} className="row-check" />}
                   </button>

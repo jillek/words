@@ -1,6 +1,8 @@
 import { useEffect, useRef, useState } from 'react'
 import { Pause, Play, Volume2 } from 'lucide-react'
 import type { Language, TrackId, WordItem } from '../types/curriculum'
+import { stripDisplayQualifier } from '../utils/wordDisplay'
+import ToddlerIllustration from './ToddlerIllustration'
 import './WordCard.css'
 
 const trackLanguages: Record<TrackId, Language> = {
@@ -15,28 +17,6 @@ const trackLanguages: Record<TrackId, Language> = {
   'mandarin-business': 'zh-CN',
 }
 
-const iconMap: Record<string, string> = {
-  apple: '🍎',
-  ball: '⚽',
-  bus: '🚌',
-  car: '🚗',
-  cat: '🐱',
-  circle: '🔵',
-  coffee: '☕',
-  dog: '🐶',
-  droplet: '💧',
-  fish: '🐟',
-  heart: '❤️',
-  home: '🏠',
-  house: '🏠',
-  'maximize-2': '🔍',
-  'minimize-2': '🔎',
-  sun: '☀️',
-  tree: '🌳',
-  utensils: '🍴',
-  user: '👤',
-}
-
 interface WordCardProps {
   word: WordItem
   category: 'toddler' | 'adult'
@@ -47,9 +27,8 @@ export default function WordCard({ word, category }: WordCardProps) {
   const [isPlaying, setIsPlaying] = useState(false)
   const [playbackRate, setPlaybackRate] = useState(1)
   const [audioError, setAudioError] = useState('')
-  const iconKey = word.icon?.trim().toLowerCase()
-  const illustration = iconKey ? iconMap[iconKey] ?? word.icon ?? '✨' : '✨'
-  const isIllustrated = category === 'toddler' || Boolean(word.icon)
+  const isToddler = category === 'toddler'
+  const displayWord = stripDisplayQualifier(word.word)
   const audioSrc = `/${word.audioFile.replace(/^\/+/, '').split('/').map(encodeURIComponent).join('/')}`
   const language = trackLanguages[word.trackId]
 
@@ -90,34 +69,34 @@ export default function WordCard({ word, category }: WordCardProps) {
 
   return (
     <article
-      className={`word-card ${isIllustrated ? 'word-card--illustrated' : 'word-card--adult'} ${category === 'toddler' ? 'word-card--toddler' : ''}`}
+      className={`word-card ${isToddler ? 'word-card--toddler' : 'word-card--adult'}`}
     >
-      {isIllustrated && (
-        <div className="word-card-art">
-          <span className="word-card-illustration" role="img" aria-label={`${word.word} illustration`}>
-            {illustration}
-          </span>
-        </div>
+      {isToddler && (
+        <ToddlerIllustration
+          word={word.word}
+          translation={word.translation}
+          language={language}
+        />
       )}
 
       <div className="word-card-content">
         {category === 'adult' && <span className="word-card-level">{word.level}</span>}
         <h2 className="word-card-word" lang={language}>
-          {word.word}
+          {displayWord}
         </h2>
-        <p className="word-card-phonetic">{word.phonetic}</p>
+        {word.phonetic && <p className="word-card-phonetic" lang={language}>{word.phonetic}</p>}
         {word.translation && <p className="word-card-translation">{word.translation}</p>}
 
-        <div className={`word-card-controls ${category === 'toddler' ? 'word-card-controls--toddler' : ''}`}>
+        <div className={`word-card-controls ${isToddler ? 'word-card-controls--toddler' : ''}`}>
           <button
             type="button"
-            className={category === 'toddler' ? 'word-card-listen word-card-listen--large' : 'word-card-listen'}
+            className={isToddler ? 'word-card-listen word-card-listen--large' : 'word-card-listen'}
             onClick={() => playAtRate(1)}
             aria-label={isPlaying && playbackRate === 1 ? 'Pause reference audio' : 'Play reference audio'}
             aria-pressed={isPlaying && playbackRate === 1}
           >
             {isPlaying && playbackRate === 1 ? <Pause aria-hidden="true" /> : <Volume2 aria-hidden="true" />}
-            <span>{category === 'toddler' ? 'Listen' : 'Play audio'}</span>
+            <span>{isToddler ? 'Listen' : 'Play audio'}</span>
           </button>
           {category === 'adult' && (
             <button
@@ -133,7 +112,14 @@ export default function WordCard({ word, category }: WordCardProps) {
           )}
         </div>
 
-        {word.example && (
+        {word.example && isToddler && (
+          <div className="word-card-example word-card-example--toddler">
+            <span>Example</span>
+            <p lang={language}>{word.example}</p>
+          </div>
+        )}
+
+        {word.example && !isToddler && (
           <details className="word-card-example" aria-label="Example sentence">
             <summary>Example sentence</summary>
             <p lang={language}>{word.example}</p>

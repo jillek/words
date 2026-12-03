@@ -151,25 +151,25 @@
         {
           "id": "groep1_basis",
           "title": "Groep 1 Basis",
-          "file": "dutch_bak/groep1_basis.csv",
+          "file": "dutch_bak/peuters_kleuters.csv",
           "code": "Groep 1 Basis"
         },
         {
           "id": "groep1_uitbreiding",
           "title": "Groep 1 Uitbreiding",
-          "file": "dutch_bak/groep1_uitbreiding.csv",
+          "file": "dutch_bak/peuters_kleuters.csv",
           "code": "Groep 1 Uitbreiding"
         },
         {
           "id": "groep2_basis",
           "title": "Groep 2 Basis",
-          "file": "dutch_bak/groep2_basis.csv",
+          "file": "dutch_bak/peuters_kleuters.csv",
           "code": "Groep 2 Basis"
         },
         {
           "id": "groep2_uitbreiding",
           "title": "Groep 2 Uitbreiding",
-          "file": "dutch_bak/groep2_uitbreiding.csv",
+          "file": "dutch_bak/peuters_kleuters.csv",
           "code": "Groep 2 Uitbreiding"
         }
       ]
@@ -196,6 +196,7 @@
     "ccCedictLoaded": true,
     "cantoneseUsesOriginalStarterLists": true,
     "dutchUsesOriginalStarterLists": false,
+    "dutchUsesUnifiedCsv": true,
     "dutchDownloadWarnings": [],
     "dutchWordCounts": {
       "groep1_basis": 1003,

@@ -18,3 +18,207 @@
     animation: none;
   }
 }
+
+.word-card.word-card--adult {
+  background: #fff;
+  border-color: #e4e9e3;
+}
+
+.word-card--adult .word-card-content {
+  width: min(100%, 560px);
+  margin: 0 auto;
+}
+
+.word-card--adult .word-card-word {
+  font-family: 'Noto Serif SC', 'DM Serif Display', serif;
+  font-weight: 500;
+  color: #263d32;
+}
+
+.word-card.word-card--toddler {
+  background: #fffaf2;
+  border-color: #eedfd1;
+  box-shadow: 0 14px 36px #563d2512;
+}
+
+.word-card--toddler .word-card-content {
+  width: min(100%, 560px);
+  margin: 0 auto;
+}
+
+.word-card--toddler .word-card-word {
+  color: #283b31;
+  font-family: 'DM Sans', sans-serif;
+  font-size: clamp(40px, 8vw, 64px);
+  font-weight: 800;
+  letter-spacing: -0.035em;
+}
+
+.toddler-illustration {
+  width: clamp(170px, 34vw, 220px);
+  aspect-ratio: 1;
+  margin: 0 auto;
+  border: 1px solid #ffffffb8;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  color: #395c4a;
+  box-shadow: 0 12px 24px #54432b18, inset 0 1px 0 #ffffffd9;
+}
+
+.toddler-illustration--pastel-0 {
+  background: #fff8ee;
+}
+
+.toddler-illustration--pastel-1 {
+  background: #ebf5ee;
+}
+
+.toddler-illustration--pastel-2 {
+  background: #fbece9;
+}
+
+.toddler-illustration--pastel-3 {
+  background: #edf3fa;
+}
+
+.toddler-illustration--concrete svg {
+  width: clamp(76px, 17vw, 110px);
+  height: clamp(76px, 17vw, 110px);
+  stroke-width: 1.55;
+  filter: drop-shadow(0 5px 5px #31433216);
+}
+
+.toddler-illustration--abstract {
+  align-content: center;
+  gap: 12px;
+  padding: 18px;
+}
+
+.toddler-category-pill {
+  border-radius: 999px;
+  background: #ffffffbd;
+  color: #55725f;
+  padding: 6px 13px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+}
+
+.toddler-abstract-word {
+  max-width: 100%;
+  color: #34493b;
+  font-family: 'DM Sans', sans-serif;
+  font-size: clamp(21px, 5vw, 30px);
+  font-weight: 700;
+  line-height: 1.2;
+  text-align: center;
+  overflow-wrap: anywhere;
+}
+
+.toddler-syllable-dots {
+  display: flex;
+  justify-content: center;
+  gap: 9px;
+}
+
+.toddler-syllable-dot {
+  width: 15px;
+  height: 15px;
+  padding: 0;
+  border: 2px solid #6b9278;
+  border-radius: 50%;
+  background: #ffffffb8;
+  transition: background-color 140ms ease, transform 140ms ease;
+}
+
+.toddler-syllable-dot:hover,
+.toddler-syllable-dot.is-tapped {
+  background: #83aa8a;
+  transform: scale(1.16);
+}
+
+.word-card.word-card--toddler .word-card-listen--large {
+  width: auto;
+  min-width: 154px;
+  height: 58px;
+  min-height: 58px;
+  padding: 0 25px;
+  border: 0;
+  border-radius: 999px;
+  background: #285e4a;
+  color: white;
+  box-shadow: 0 7px 0 #1e4939, 0 11px 18px #285e4a28;
+  font-size: 15px;
+  transition: transform 140ms ease, box-shadow 140ms ease, background 140ms ease;
+}
+
+.word-card.word-card--toddler .word-card-listen--large svg {
+  width: 22px;
+  height: 22px;
+}
+
+.word-card.word-card--toddler .word-card-listen--large span {
+  position: static;
+  width: auto;
+  height: auto;
+  margin: 0;
+  overflow: visible;
+  clip: auto;
+  white-space: normal;
+}
+
+.word-card--toddler .word-card-listen--large:hover {
+  background: #214f3e;
+  transform: translateY(-2px);
+}
+
+.word-card--toddler .word-card-listen--large:active,
+.toddler-syllable-dot:active {
+  animation: toddler-tap-bounce 320ms ease-out;
+}
+
+.word-card-example--toddler {
+  margin-top: 12px;
+  padding: 15px 18px;
+  border: 1px solid #e7e9d8;
+  border-radius: 14px;
+  background: #ffffffa8;
+  text-align: center;
+}
+
+.word-card-example--toddler > span {
+  color: #8d755a;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.word-card-example--toddler > p {
+  padding: 7px 0 0;
+  color: #405b48;
+  font-size: 16px;
+  line-height: 1.65;
+}
+
+@keyframes toddler-tap-bounce {
+  35% {
+    transform: scale(0.94);
+  }
+  70% {
+    transform: scale(1.04);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .word-card--toddler .word-card-listen--large,
+  .toddler-syllable-dot {
+    transition: none;
+  }
+
+  .word-card--toddler .word-card-listen--large:active,
+  .toddler-syllable-dot:active {
+    animation: none;
+  }
+}
