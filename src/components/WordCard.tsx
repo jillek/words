@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import type { PointerEvent as ReactPointerEvent, SyntheticEvent } from 'react'
 import { Pause, Play, Volume2 } from 'lucide-react'
-import type { Language, LearnerLanguage, TrackId, WordItem } from '../types/curriculum'
+import type { Language, LearnerLanguage, PracticeMode, TrackId, WordItem } from '../types/curriculum'
 import { stripDisplayQualifier } from '../utils/wordDisplay'
 import ToddlerIllustration from './ToddlerIllustration'
 import './WordCard.css'
@@ -22,6 +22,7 @@ interface WordCardProps {
   word: WordItem
   category: 'toddler' | 'adult'
   learnerLanguage: LearnerLanguage
+  onPracticeTargetChange: (mode: PracticeMode) => void
 }
 
 const learnerLanguageTags: Record<LearnerLanguage, string> = {
@@ -49,7 +50,7 @@ function activeTokenAtProgress(tokens: string[], progress: number): number | nul
   return tokens.length - 1
 }
 
-export default function WordCard({ word, category, learnerLanguage }: WordCardProps) {
+export default function WordCard({ word, category, learnerLanguage, onPracticeTargetChange }: WordCardProps) {
   const audioRef = useRef<HTMLAudioElement>(null)
   const sentenceAudioRef = useRef<HTMLAudioElement>(null)
   const pressTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null)
@@ -60,6 +61,7 @@ export default function WordCard({ word, category, learnerLanguage }: WordCardPr
     interactive: boolean
     moved: boolean
     longPressed: boolean
+    target: PracticeMode
   } | null>(null)
   const [isPlaying, setIsPlaying] = useState(false)
   const [isSentencePlaying, setIsSentencePlaying] = useState(false)
@@ -102,9 +104,11 @@ export default function WordCard({ word, category, learnerLanguage }: WordCardPr
     const audio = audioRef.current
     if (!audio) return
 
+    onPracticeTargetChange('word')
     setAudioError('')
     sentenceAudioRef.current?.pause()
     setIsSentencePlaying(false)
+    setActiveSentenceToken(null)
     if (!audio.paused && audio.playbackRate === rate) {
       audio.pause()
       return
@@ -124,6 +128,7 @@ export default function WordCard({ word, category, learnerLanguage }: WordCardPr
   }
 
   async function playSentence() {
+    onPracticeTargetChange('sentence')
     const audio = sentenceAudioRef.current
     if (!audio) return
 
@@ -156,8 +161,8 @@ export default function WordCard({ word, category, learnerLanguage }: WordCardPr
   function handlePointerDown(event: ReactPointerEvent<HTMLElement>) {
     if (event.button !== 0) return
     const target = event.target
-    const interactive = target instanceof Element &&
-      Boolean(target.closest('button, a, summary, input, select, audio'))
+    const element = target instanceof Element ? target : null
+    const interactive = Boolean(element?.closest('button, a, summary, input, select, audio'))
     const press = {
       pointerId: event.pointerId,
       x: event.clientX,
@@ -165,6 +170,7 @@ export default function WordCard({ word, category, learnerLanguage }: WordCardPr
       interactive,
       moved: false,
       longPressed: false,
+      target: element?.closest('.word-card-example') ? 'sentence' as const : 'word' as const,
     }
     pressStateRef.current = press
     if (interactive) return
@@ -172,7 +178,8 @@ export default function WordCard({ word, category, learnerLanguage }: WordCardPr
     pressTimerRef.current = setTimeout(() => {
       if (pressStateRef.current !== press || press.moved) return
       press.longPressed = true
-      void playAtRate(0.75)
+      if (press.target === 'sentence') void playSentence()
+      else void playAtRate(0.75)
       try {
         if ('vibrate' in navigator) navigator.vibrate(15)
       } catch {
@@ -196,7 +203,8 @@ export default function WordCard({ word, category, learnerLanguage }: WordCardPr
     clearPressTimer()
     pressStateRef.current = null
     if (press.interactive || press.moved || press.longPressed) return
-    void playAtRate(1)
+    if (press.target === 'sentence') void playSentence()
+    else void playAtRate(1)
   }
 
   function cancelPointerPress() {
@@ -225,6 +233,7 @@ export default function WordCard({ word, category, learnerLanguage }: WordCardPr
           word={word.word}
           translation={word.translation}
           language={language}
+          onPlayWord={() => void playAtRate(1)}
         />
       )}
 
@@ -291,7 +300,7 @@ export default function WordCard({ word, category, learnerLanguage }: WordCardPr
 
         {word.example && !isToddler && (
           <details className="word-card-example" aria-label="Example sentence">
-            <summary>Example sentence</summary>
+            <summary onClick={() => void playSentence()}>Example sentence</summary>
             {hasSentenceAudio && (
               <button
                 type="button"

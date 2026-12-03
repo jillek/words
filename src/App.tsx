@@ -6,7 +6,7 @@ import DailyRewardModal from './components/DailyRewardModal'
 import DailyStreakIndicator from './components/DailyStreakIndicator'
 import TrackSelector from './components/TrackSelector'
 import WordCard from './components/WordCard'
-import type { LearnerLanguage, TrackMeta, WordItem } from './types/curriculum'
+import type { LearnerLanguage, PracticeMode, TrackMeta, WordItem } from './types/curriculum'
 import { loadTrackWords } from './utils/trackLoader'
 import {
   getStreakStats,
@@ -115,6 +115,7 @@ function App() {
   const [trackLoadVersion, setTrackLoadVersion] = useState(0)
   const [words, setWords] = useState<WordItem[]>([])
   const [selectedId, setSelectedId] = useState('')
+  const [practiceMode, setPracticeMode] = useState<PracticeMode>('word')
   const [loading, setLoading] = useState(false)
   const [loadError, setLoadError] = useState('')
   const [query, setQuery] = useState('')
@@ -149,6 +150,7 @@ function App() {
     setTrackLoadVersion((version) => version + 1)
     setWords([])
     setSelectedId('')
+    setPracticeMode('word')
     setQuery('')
     setLevel('All levels')
     setLoadError('')
@@ -285,6 +287,7 @@ function App() {
 
   function selectItem(id: string) {
     setSelectedId(id)
+    setPracticeMode('word')
     setListOpen(false)
   }
 
@@ -530,12 +533,18 @@ function App() {
                   </button>
                 </div>
                 <div key={`${track.id}:${item.id}`} className={`mobile-word-transition ${swipeDirection ? `slide-${swipeDirection}` : ''}`}>
-                  {localizedItem && <WordCard word={localizedItem} category={item.category ?? track.category} learnerLanguage={learnerLanguage} />}
+                  {localizedItem && <WordCard
+                    word={localizedItem}
+                    category={item.category ?? track.category}
+                    learnerLanguage={learnerLanguage}
+                    onPracticeTargetChange={setPracticeMode}
+                  />}
                 </div>
                 <div className={`mobile-audio-tools ${mobileAudioToolsOpen ? 'is-open' : ''}`}>
                   {practiceItem && <AudioPractice
                     key={`audio:${track.id}:${item.id}`}
                     item={practiceItem}
+                    mode={practiceMode}
                     lang={activeSourceLanguage ?? track.language}
                     category={item.category ?? track.category}
                     onPronunciationScore={handlePronunciationScore}

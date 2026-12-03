@@ -11,6 +11,7 @@ export type TrackId =
 
 export type Language = 'zh-CN' | 'zh-HK' | 'nl-NL' | 'en-US'
 export type LearnerLanguage = 'en' | 'nl' | 'yue'
+export type PracticeMode = 'word' | 'sentence'
 
 export interface WordItem {
   id: string

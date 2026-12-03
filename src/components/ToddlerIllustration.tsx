@@ -36,6 +36,7 @@ interface ToddlerIllustrationProps {
   word: string
   translation: string
   language: Language
+  onPlayWord: () => void
 }
 
 const concreteIcons: { terms: string[]; icon: LucideIcon }[] = [
@@ -156,6 +157,7 @@ export default function ToddlerIllustration({
   word,
   translation,
   language,
+  onPlayWord,
 }: ToddlerIllustrationProps) {
   const [activeBeat, setActiveBeat] = useState<number | null>(null)
   const displayWord = stripDisplayQualifier(word)
@@ -195,7 +197,10 @@ export default function ToddlerIllustration({
             type="button"
             className={`toddler-syllable-dot ${activeBeat === index ? 'is-tapped' : ''}`}
             aria-label={`Tap syllable ${index + 1} of ${beats}`}
-            onClick={() => setActiveBeat(index)}
+            onClick={() => {
+              setActiveBeat(index)
+              onPlayWord()
+            }}
           />
         ))}
       </div>
