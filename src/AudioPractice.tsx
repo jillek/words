@@ -3,13 +3,23 @@ import { Mic, Pause, Play, Square } from 'lucide-react'
 import type { VocabularyItem } from './vocabulary'
 import type { Language } from './types/curriculum'
 import PitchComparison from './PitchComparison'
+import { startSpeechScoring, type SpeechScoreResult, type SpeechScoringSession } from './utils/speechScorer'
 
-export default function AudioPractice({ item, lang = 'zh-CN' }: { item: VocabularyItem; lang?: Language }) {
+type AudioPracticeProps = {
+  item: VocabularyItem
+  lang?: Language
+  category?: 'toddler' | 'adult'
+  onPronunciationScore?: ((score: number) => void) | undefined
+}
+
+export default function AudioPractice({ item, lang = 'zh-CN', category = 'adult', onPronunciationScore }: AudioPracticeProps) {
   const [available, setAvailable] = useState<boolean | null>(null)
   const [playing, setPlaying] = useState(false)
   const [recording, setRecording] = useState(false)
   const [recordingUrl, setRecordingUrl] = useState('')
   const [recordedBlob, setRecordedBlob] = useState<Blob | null>(null)
+  const [speechScore, setSpeechScore] = useState<SpeechScoreResult | null>(null)
+  const [speechReady, setSpeechReady] = useState(false)
   const [mode, setMode] = useState<'word' | 'sentence'>(item.example ? 'word' : 'sentence')
   const [referenceAvailable, setReferenceAvailable] = useState<boolean | null>(null)
   const [referencePlaying, setReferencePlaying] = useState(false)
@@ -17,6 +27,7 @@ export default function AudioPractice({ item, lang = 'zh-CN' }: { item: Vocabula
   const audioRef = useRef<HTMLAudioElement | null>(null)
   const referenceRef = useRef<HTMLAudioElement | null>(null)
   const recorderRef = useRef<MediaRecorder | null>(null)
+  const speechSessionRef = useRef<SpeechScoringSession | null>(null)
   const streamRef = useRef<MediaStream | null>(null)
   const chunksRef = useRef<Blob[]>([])
   const recordingUrlRef = useRef('')
@@ -30,6 +41,7 @@ export default function AudioPractice({ item, lang = 'zh-CN' }: { item: Vocabula
     return () => {
       mountedRef.current = false
       if (recorderRef.current?.state === 'recording') recorderRef.current.stop()
+      speechSessionRef.current?.stop()
       streamRef.current?.getTracks().forEach((track) => track.stop())
       if (recordingUrlRef.current) URL.revokeObjectURL(recordingUrlRef.current)
     }
@@ -86,6 +98,8 @@ export default function AudioPractice({ item, lang = 'zh-CN' }: { item: Vocabula
     recordingUrlRef.current = ''
     setRecordingUrl('')
     setRecordedBlob(null)
+    setSpeechScore(null)
+    setSpeechReady(false)
     setMessage('')
     setMode(nextMode)
   }
@@ -110,6 +124,7 @@ export default function AudioPractice({ item, lang = 'zh-CN' }: { item: Vocabula
       recorder.onstop = () => {
         stream.getTracks().forEach((track) => track.stop())
         streamRef.current = null
+        speechSessionRef.current?.stop()
         if (!mountedRef.current) return
         if (recordingUrlRef.current) URL.revokeObjectURL(recordingUrlRef.current)
         const blob = new Blob(chunksRef.current, { type: recorder.mimeType || 'audio/webm' })
@@ -120,6 +135,15 @@ export default function AudioPractice({ item, lang = 'zh-CN' }: { item: Vocabula
         setRecording(false)
       }
       recorder.start()
+      setSpeechScore(null)
+      setSpeechReady(false)
+      const speechSession = startSpeechScoring(mode === 'word' ? item.word : (item.example || item.word), lang)
+      speechSessionRef.current = speechSession
+      void speechSession.result.then((score) => {
+        if (!mountedRef.current) return
+        setSpeechScore(score)
+        setSpeechReady(true)
+      })
       setRecording(true)
     } catch {
       streamRef.current?.getTracks().forEach((track) => track.stop())
@@ -154,7 +178,14 @@ export default function AudioPractice({ item, lang = 'zh-CN' }: { item: Vocabula
       {recording && <p className="audio-note recording-note"><span /> Recording on this device</p>}
       {recordingUrl && <div className="recorded-audio"><span>Your recording</span><audio controls src={recordingUrl} /></div>}
       {message && <p className="audio-note error-note" role="status">{message}</p>}
-      <PitchComparison referenceUrl={referenceUrl} recording={recordedBlob} />
+      <PitchComparison
+        referenceUrl={referenceUrl}
+        recording={recordedBlob}
+        speechScore={speechScore}
+        speechReady={speechReady}
+        category={category}
+        onScore={onPronunciationScore}
+      />
     </div>
   )
 }

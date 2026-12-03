@@ -13,6 +13,20 @@ test('detects a clear tone and normalizes its pitch', () => {
   assert.ok(points.every((point) => Math.abs(point.semitones) < 0.1))
 })
 
+test('keeps partial pitch points when there is not enough audio for a reliable score', () => {
+  const samples = Float32Array.from({ length: 2500 }, (_, index) => 0.3 * Math.sin(2 * Math.PI * 220 * index / sampleRate))
+  const result = extractPitch(samples, sampleRate)
+  assert.equal(result.reliable, false)
+  assert.ok(result.points.some((point) => point !== null))
+})
+
+test('accepts higher-pitched voices within the supported analysis range', () => {
+  const samples = Float32Array.from({ length: sampleRate }, (_, index) => 0.3 * Math.sin(2 * Math.PI * 700 * index / sampleRate))
+  const result = extractPitch(samples, sampleRate)
+  assert.equal(result.reliable, true)
+  assert.ok(result.points.some((point) => point !== null))
+})
+
 test('rejects silence', () => {
   assert.equal(extractPitch(new Float32Array(sampleRate), sampleRate).reliable, false)
 })

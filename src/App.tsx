@@ -1,10 +1,18 @@
 import { useCallback, useEffect, useState } from 'react'
 import { BookOpen, Check, ChevronDown, ChevronLeft, ChevronRight, Ear, Headphones, Heart, Search, X } from 'lucide-react'
 import AudioPractice from './AudioPractice'
+import DailyRewardModal from './components/DailyRewardModal'
+import DailyStreakIndicator from './components/DailyStreakIndicator'
 import TrackSelector from './components/TrackSelector'
 import WordCard from './components/WordCard'
 import type { TrackMeta, WordItem } from './types/curriculum'
 import { loadTrackWords } from './utils/trackLoader'
+import {
+  getStreakStats,
+  recordPronunciationScore,
+  recordWordPracticed,
+  type StreakStats,
+} from './utils/streak'
 import { stripDisplayQualifier } from './utils/wordDisplay'
 import type { VocabularyItem } from './vocabulary'
 
@@ -44,6 +52,9 @@ function App() {
   const [unpracticedOnly, setUnpracticedOnly] = useState(false)
   const [listOpen, setListOpen] = useState(false)
   const [progress, setProgress] = useState<ProgressState>(readProgress)
+  const [streakStats, setStreakStats] = useState<StreakStats>(getStreakStats)
+  const [rewardOpen, setRewardOpen] = useState(false)
+  const [rewardCategory, setRewardCategory] = useState<'toddler' | 'adult'>('adult')
 
   useEffect(() => {
     try {
@@ -86,6 +97,12 @@ function App() {
       active = false
     }
   }, [track, trackLoadVersion])
+
+  useEffect(() => {
+    const refreshStreak = () => setStreakStats(getStreakStats())
+    const timer = window.setInterval(refreshStreak, 60_000)
+    return () => window.clearInterval(timer)
+  }, [])
 
   const levels = Array.from(new Set(words.map((word) => word.level)))
   const levelTitles = new Map(
@@ -141,6 +158,22 @@ function App() {
     }))
   }
 
+  function markWordPracticed(key: string) {
+    const result = recordWordPracticed(key)
+    setStreakStats(result.stats)
+    setProgress((previous) => previous.practiced.includes(key)
+      ? previous
+      : { ...previous, practiced: [...previous.practiced, key] })
+    if (result.goalJustCompleted) {
+      setRewardCategory(item?.category ?? track?.category ?? 'adult')
+      setRewardOpen(true)
+    }
+  }
+
+  const handlePronunciationScore = useCallback((score: number) => {
+    setStreakStats(recordPronunciationScore(score))
+  }, [])
+
   return (
     <div className="app-shell">
       <header className="topbar">
@@ -150,6 +183,7 @@ function App() {
         </div>
         <div className="topbar-right">
           <TrackSelector onTrackChange={handleTrackChange} />
+          <DailyStreakIndicator stats={streakStats} />
           <span className="topbar-divider" />
           <span className="personal-label">YOUR PRACTICE SPACE</span>
         </div>
@@ -242,11 +276,17 @@ function App() {
                   </button>
                 </div>
                 <WordCard key={`${track.id}:${item.id}`} word={item} category={item.category ?? track.category} />
-                {practiceItem && <AudioPractice key={`audio:${track.id}:${item.id}`} item={practiceItem} lang={track.language} />}
+                {practiceItem && <AudioPractice
+                  key={`audio:${track.id}:${item.id}`}
+                  item={practiceItem}
+                  lang={track.language}
+                  category={item.category ?? track.category}
+                  onPronunciationScore={handlePronunciationScore}
+                />}
                 <div className="card-footer">
                   <span className="track-language-label">{track.language} · {activeCategory}</span>
-                  <button className={`mark-button ${isPracticed ? 'marked' : ''}`} onClick={() => toggleProgress('practiced', itemKey)}>
-                    <Check size={16} /> {isPracticed ? 'Practiced' : 'Mark practiced'}
+                  <button className={`mark-button ${isPracticed ? 'marked' : ''}`} onClick={() => markWordPracticed(itemKey)}>
+                    <Check size={16} /> {isPracticed ? 'Practice again' : 'Mark practiced'}
                   </button>
                 </div>
               </div>
@@ -282,6 +322,12 @@ function App() {
 
         <footer className="app-footer"><span>MADE FOR THE LITTLE MOMENTS</span><span>Progress saved on this device <span className="footer-dot">●</span></span></footer>
       </main>
+      <DailyRewardModal
+        open={rewardOpen}
+        category={rewardCategory}
+        stats={streakStats}
+        onClose={() => setRewardOpen(false)}
+      />
     </div>
   )
 }

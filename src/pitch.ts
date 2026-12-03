@@ -7,6 +7,9 @@ export type PitchContour = {
   reliable: boolean
 }
 
+const MIN_PITCH_HZ = 60
+const MAX_PITCH_HZ = 1000
+
 export function extractPitch(samples: Float32Array, sampleRate: number): PitchContour {
   const frameSize = 2048
   const hop = 512
@@ -26,7 +29,7 @@ export function extractPitch(samples: Float32Array, sampleRate: number): PitchCo
     }
     audibleFrames += 1
     const [pitch, clarity] = detector.findPitch(frame, sampleRate)
-    if (clarity < 0.85 || pitch < 60 || pitch > 600) {
+    if (clarity < 0.85 || pitch < MIN_PITCH_HZ || pitch > MAX_PITCH_HZ) {
       frames.push(null)
       continue
     }
@@ -35,8 +38,8 @@ export function extractPitch(samples: Float32Array, sampleRate: number): PitchCo
   }
 
   const reliable = clearFrames >= 4 && clearFrames / Math.max(audibleFrames, 1) >= 0.45
-  if (!reliable) return { points: [], reliable: false }
   const voiced = frames.filter((frame): frame is { time: number; pitch: number } => frame !== null)
+  if (voiced.length === 0) return { points: frames.map(() => null), reliable: false }
   const sorted = voiced.map((frame) => frame.pitch).sort((a, b) => a - b)
   const median = sorted[Math.floor(sorted.length / 2)]!
   const start = voiced[0]!.time
@@ -45,7 +48,7 @@ export function extractPitch(samples: Float32Array, sampleRate: number): PitchCo
     time: (frame.time - start) / duration,
     semitones: 12 * Math.log2(frame.pitch / median),
   } : null)
-  return { points, reliable: true }
+  return { points, reliable }
 }
 
 export async function decodePitch(data: ArrayBuffer): Promise<PitchContour> {
