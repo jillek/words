@@ -7,7 +7,7 @@ function readTrack(path: string): string {
   return readFileSync(new URL(`../../public/tracks/${path}`, import.meta.url), 'utf8')
 }
 
-test('parses the unified Dutch BAK dataset without changing row order or empty audio_example values', () => {
+test('parses the unified Dutch BAK dataset with its word and example audio paths', () => {
   const words = parseTrackCsv(readTrack('dutch_bak/peuters_kleuters_multilang.csv'), 'dutch-bak')
 
   assert.equal(words.length, 3019)
@@ -15,7 +15,8 @@ test('parses the unified Dutch BAK dataset without changing row order or empty a
   assert.equal(words[0]?.translations?.en, 'to pet / stroke')
   assert.equal(words[0]?.translations?.yue, '摸 / 撫摸')
   assert.equal(words[0]?.sourceLang, 'nl-NL')
-  assert.equal(words[0]?.audioExample, '')
+  assert.equal(words[0]?.audioFile, 'audio/dutch_bak/groep1_basis/0001.mp3')
+  assert.equal(words[0]?.audioExample, 'audio/dutch_bak/groep1_basis/0001_example.mp3')
 })
 
 test('parses unified HSK and grooming datasets with localized text and row-specific source languages', () => {
