@@ -35,6 +35,24 @@ VOICE_ENV_VARS = {
     "en": "ELEVENLABS_VOICE_ID_ENGLISH",
 }
 
+
+def ensure_trailing_punctuation(text: str, lang: str) -> str:
+    cleaned = text.strip()
+    if not cleaned or cleaned.endswith(("。", "！", "？", ".", "!", "?")):
+        return cleaned
+    punctuation = "。" if lang.lower() in {"zh", "yue"} else "."
+    return f"{cleaned}{punctuation}"
+
+
+def build_tts_text(word: str, example: str, lang: str) -> str:
+    punctuated_word = ensure_trailing_punctuation(word, lang)
+    segments = [punctuated_word, punctuated_word]
+    punctuated_example = ensure_trailing_punctuation(example, lang)
+    if punctuated_example:
+        segments.append(punctuated_example)
+    return "\n".join(segments)
+
+
 class ElevenLabsError(Exception):
     pass
 
@@ -121,6 +139,7 @@ def process_track_csv(csv_path: Path, lang: str, dry_run: bool = False, force: b
 
     for row in reader:
         word = (row.get("word") or "").strip()
+        example = (row.get("example") or "").strip()
         audio_rel_path = (row.get("audio_file") or f"audio/{lang}/{row['id']}_{word}.mp3").strip()
         dest_file = root / audio_rel_path
 
@@ -134,7 +153,12 @@ def process_track_csv(csv_path: Path, lang: str, dry_run: bool = False, force: b
 
         dest_file.parent.mkdir(parents=True, exist_ok=True)
         try:
-            audio_bytes = request_tts_audio(api_key, voice_id, word, lang)
+            audio_bytes = request_tts_audio(
+                api_key,
+                voice_id,
+                build_tts_text(word, example, lang),
+                lang,
+            )
             with open(dest_file, "wb") as af:
                 af.write(audio_bytes)
             generated_count += 1

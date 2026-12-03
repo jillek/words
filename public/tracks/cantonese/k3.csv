@@ -1,16 +1,16 @@
-id,word,phonetic,translation,level,category,icon,audio_file
-yue-k3-001,早晨,zou2 san4,morning,K3,toddler,🌅,audio/cantonese/k3/001.mp3
-yue-k3-002,夜晚,je6 maan5,night,K3,toddler,🌙,audio/cantonese/k3/002.mp3
-yue-k3-003,星期,sing1 kei4,week,K3,toddler,📅,audio/cantonese/k3/003.mp3
-yue-k3-004,今日,gam1 jat6,today,K3,toddler,📆,audio/cantonese/k3/004.mp3
-yue-k3-005,聽日,ting1 jat6,tomorrow,K3,toddler,📆,audio/cantonese/k3/005.mp3
-yue-k3-006,昨天,zok3 tin1,yesterday,K3,toddler,📆,audio/cantonese/k3/006.mp3
-yue-k3-007,開心,hoi1 sam1,happy,K3,toddler,😊,audio/cantonese/k3/007.mp3
-yue-k3-008,傷心,soeng1 sam1,sad,K3,toddler,😢,audio/cantonese/k3/008.mp3
-yue-k3-009,生氣,saang1 hei3,angry,K3,toddler,😠,audio/cantonese/k3/009.mp3
-yue-k3-010,跑步,paau2 bou6,to run,K3,toddler,🏃,audio/cantonese/k3/010.mp3
-yue-k3-011,跳舞,tiu3 mou5,to dance,K3,toddler,💃,audio/cantonese/k3/011.mp3
-yue-k3-012,唱歌,coeng3 go1,to sing,K3,toddler,🎤,audio/cantonese/k3/012.mp3
-yue-k3-013,畫畫,waak6 waa2,to draw,K3,toddler,🎨,audio/cantonese/k3/013.mp3
-yue-k3-014,洗手,sai2 sau2,to wash hands,K3,toddler,🧼,audio/cantonese/k3/014.mp3
-yue-k3-015,刷牙,caat3 ngaa4,to brush teeth,K3,toddler,🪥,audio/cantonese/k3/015.mp3
+id,word,phonetic,translation,example,level,category,icon,audio_file
+yue-k3-001,早晨,zou2 san4,morning,早晨，我哋一齊返學啦。,K3,toddler,🌅,audio/cantonese/k3/001.mp3
+yue-k3-002,夜晚,je6 maan5,night,夜晚我同屋企人睇故事書。,K3,toddler,🌙,audio/cantonese/k3/002.mp3
+yue-k3-003,星期,sing1 kei4,week,一個星期有七日。,K3,toddler,📅,audio/cantonese/k3/003.mp3
+yue-k3-004,今日,gam1 jat6,today,今日我哋去公園玩。,K3,toddler,📆,audio/cantonese/k3/004.mp3
+yue-k3-005,聽日,ting1 jat6,tomorrow,聽日我會帶本書返學。,K3,toddler,📆,audio/cantonese/k3/005.mp3
+yue-k3-006,昨天,zok3 tin1,yesterday,昨天我同家人去海邊。,K3,toddler,📆,audio/cantonese/k3/006.mp3
+yue-k3-007,開心,hoi1 sam1,happy,收到朋友嘅卡，我好開心。,K3,toddler,😊,audio/cantonese/k3/007.mp3
+yue-k3-008,傷心,soeng1 sam1,sad,隻小狗走失咗，我有啲傷心。,K3,toddler,😢,audio/cantonese/k3/008.mp3
+yue-k3-009,生氣,saang1 hei3,angry,玩具壞咗，我有啲生氣。,K3,toddler,😠,audio/cantonese/k3/009.mp3
+yue-k3-010,跑步,paau2 bou6,to run,我同哥哥喺操場跑步。,K3,toddler,🏃,audio/cantonese/k3/010.mp3
+yue-k3-011,跳舞,tiu3 mou5,to dance,我哋跟住音樂跳舞。,K3,toddler,💃,audio/cantonese/k3/011.mp3
+yue-k3-012,唱歌,coeng3 go1,to sing,小朋友一齊唱歌。,K3,toddler,🎤,audio/cantonese/k3/012.mp3
+yue-k3-013,畫畫,waak6 waa2,to draw,我用蠟筆畫畫。,K3,toddler,🎨,audio/cantonese/k3/013.mp3
+yue-k3-014,洗手,sai2 sau2,to wash hands,食飯之前要洗手。,K3,toddler,🧼,audio/cantonese/k3/014.mp3
+yue-k3-015,刷牙,caat3 ngaa4,to brush teeth,我每日早晚都刷牙。,K3,toddler,🪥,audio/cantonese/k3/015.mp3

@@ -1,16 +1,16 @@
-id,word,phonetic,translation,level,category,icon,audio_file
-nl-bak-kleuters_groep2-001,vriend,vrint,friend,Kleuters Groep 2,toddler,🧒,audio/dutch_bak/kleuters_groep2/001.mp3
-nl-bak-kleuters_groep2-002,familie,faːˈmili,family,Kleuters Groep 2,toddler,👨‍👩‍👧,audio/dutch_bak/kleuters_groep2/002.mp3
-nl-bak-kleuters_groep2-003,ziekenhuis,ˈzikə(n)ɦœys,hospital,Kleuters Groep 2,toddler,🏥,audio/dutch_bak/kleuters_groep2/003.mp3
-nl-bak-kleuters_groep2-004,apotheek,aːpoːˈteːk,pharmacy,Kleuters Groep 2,toddler,💊,audio/dutch_bak/kleuters_groep2/004.mp3
-nl-bak-kleuters_groep2-005,winkel,ˈʋɪŋkəl,shop,Kleuters Groep 2,toddler,🏬,audio/dutch_bak/kleuters_groep2/005.mp3
-nl-bak-kleuters_groep2-006,boerderij,buˈfɛidəˌrɛi,farm,Kleuters Groep 2,toddler,🚜,audio/dutch_bak/kleuters_groep2/006.mp3
-nl-bak-kleuters_groep2-007,konijn,koːˈnɛin,rabbit,Kleuters Groep 2,toddler,🐰,audio/dutch_bak/kleuters_groep2/007.mp3
-nl-bak-kleuters_groep2-008,vlinder,ˈvlɪndər,butterfly,Kleuters Groep 2,toddler,🦋,audio/dutch_bak/kleuters_groep2/008.mp3
-nl-bak-kleuters_groep2-009,slapen,ˈslaːpə(n),to sleep,Kleuters Groep 2,toddler,😴,audio/dutch_bak/kleuters_groep2/009.mp3
-nl-bak-kleuters_groep2-010,wassen,ˈʋɑsə(n),to wash,Kleuters Groep 2,toddler,🧼,audio/dutch_bak/kleuters_groep2/010.mp3
-nl-bak-kleuters_groep2-011,vandaag,vɑnˈdaːx,today,Kleuters Groep 2,toddler,📆,audio/dutch_bak/kleuters_groep2/011.mp3
-nl-bak-kleuters_groep2-012,morgen,ˈmɔrxə(n),tomorrow,Kleuters Groep 2,toddler,📆,audio/dutch_bak/kleuters_groep2/012.mp3
-nl-bak-kleuters_groep2-013,gisteren,ˈɣɪstərə(n),yesterday,Kleuters Groep 2,toddler,📆,audio/dutch_bak/kleuters_groep2/013.mp3
-nl-bak-kleuters_groep2-014,verkeer,vərˈkeːr,traffic,Kleuters Groep 2,toddler,🚦,audio/dutch_bak/kleuters_groep2/014.mp3
-nl-bak-kleuters_groep2-015,verkeerlicht,vərˈkeːrˌlɪxt,traffic light,Kleuters Groep 2,toddler,🚦,audio/dutch_bak/kleuters_groep2/015.mp3
+id,word,phonetic,translation,example,level,category,icon,audio_file
+nl-bak-kleuters_groep2-001,vriend,vrint,friend,Mijn vriend speelt met mij.,Kleuters Groep 2,toddler,🧒,audio/dutch_bak/kleuters_groep2/001.mp3
+nl-bak-kleuters_groep2-002,familie,faːˈmili,family,Ik eet samen met mijn familie.,Kleuters Groep 2,toddler,👨‍👩‍👧,audio/dutch_bak/kleuters_groep2/002.mp3
+nl-bak-kleuters_groep2-003,ziekenhuis,ˈzikə(n)ɦœys,hospital,De dokter werkt in het ziekenhuis.,Kleuters Groep 2,toddler,🏥,audio/dutch_bak/kleuters_groep2/003.mp3
+nl-bak-kleuters_groep2-004,apotheek,aːpoːˈteːk,pharmacy,Mama haalt medicijnen bij de apotheek.,Kleuters Groep 2,toddler,💊,audio/dutch_bak/kleuters_groep2/004.mp3
+nl-bak-kleuters_groep2-005,winkel,ˈʋɪŋkəl,shop,We kopen appels in de winkel.,Kleuters Groep 2,toddler,🏬,audio/dutch_bak/kleuters_groep2/005.mp3
+nl-bak-kleuters_groep2-006,boerderij,buˈfɛidəˌrɛi,farm,De koe woont op de boerderij.,Kleuters Groep 2,toddler,🚜,audio/dutch_bak/kleuters_groep2/006.mp3
+nl-bak-kleuters_groep2-007,konijn,koːˈnɛin,rabbit,Het konijn knabbelt aan een wortel.,Kleuters Groep 2,toddler,🐰,audio/dutch_bak/kleuters_groep2/007.mp3
+nl-bak-kleuters_groep2-008,vlinder,ˈvlɪndər,butterfly,De vlinder vliegt naar een bloem.,Kleuters Groep 2,toddler,🦋,audio/dutch_bak/kleuters_groep2/008.mp3
+nl-bak-kleuters_groep2-009,slapen,ˈslaːpə(n),to sleep,Ik ga om acht uur slapen.,Kleuters Groep 2,toddler,😴,audio/dutch_bak/kleuters_groep2/009.mp3
+nl-bak-kleuters_groep2-010,wassen,ˈʋɑsə(n),to wash,Ik ga mijn handen wassen.,Kleuters Groep 2,toddler,🧼,audio/dutch_bak/kleuters_groep2/010.mp3
+nl-bak-kleuters_groep2-011,vandaag,vɑnˈdaːx,today,Vandaag spelen we buiten.,Kleuters Groep 2,toddler,📆,audio/dutch_bak/kleuters_groep2/011.mp3
+nl-bak-kleuters_groep2-012,morgen,ˈmɔrxə(n),tomorrow,Morgen gaan we naar oma.,Kleuters Groep 2,toddler,📆,audio/dutch_bak/kleuters_groep2/012.mp3
+nl-bak-kleuters_groep2-013,gisteren,ˈɣɪstərə(n),yesterday,Gisteren las ik een boek.,Kleuters Groep 2,toddler,📆,audio/dutch_bak/kleuters_groep2/013.mp3
+nl-bak-kleuters_groep2-014,verkeer,vərˈkeːr,traffic,We kijken goed uit in het verkeer.,Kleuters Groep 2,toddler,🚦,audio/dutch_bak/kleuters_groep2/014.mp3
+nl-bak-kleuters_groep2-015,verkeerslicht,vərˈkeːrˌlɪxt,traffic light,We wachten tot het verkeerslicht groen is.,Kleuters Groep 2,toddler,🚦,audio/dutch_bak/kleuters_groep2/015.mp3

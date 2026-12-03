@@ -1,16 +1,16 @@
-id,word,phonetic,translation,level,category,icon,audio_file
-yue-pn-001,我,ngo5,"I, me",PN,toddler,👶,audio/cantonese/pn/001.mp3
-yue-pn-002,你,nei5,you,PN,toddler,👶,audio/cantonese/pn/002.mp3
-yue-pn-003,爸爸,baa4 baa1,father,PN,toddler,👨,audio/cantonese/pn/003.mp3
-yue-pn-004,媽媽,maa4 maa1,mother,PN,toddler,👩,audio/cantonese/pn/004.mp3
-yue-pn-005,屋企,uk1 kei2,home,PN,toddler,🏠,audio/cantonese/pn/005.mp3
-yue-pn-006,水,seoi2,water,PN,toddler,💧,audio/cantonese/pn/006.mp3
-yue-pn-007,食,sik6,to eat,PN,toddler,🍚,audio/cantonese/pn/007.mp3
-yue-pn-008,飲,jam2,to drink,PN,toddler,🥤,audio/cantonese/pn/008.mp3
-yue-pn-009,手,sau2,hand,PN,toddler,✋,audio/cantonese/pn/009.mp3
-yue-pn-010,眼,ngaan5,eye,PN,toddler,👁️,audio/cantonese/pn/010.mp3
-yue-pn-011,耳仔,ji5 zai2,ear,PN,toddler,👂,audio/cantonese/pn/011.mp3
-yue-pn-012,口,hau2,mouth,PN,toddler,👄,audio/cantonese/pn/012.mp3
-yue-pn-013,車,ce1,car,PN,toddler,🚗,audio/cantonese/pn/013.mp3
-yue-pn-014,球,kau4,ball,PN,toddler,⚽,audio/cantonese/pn/014.mp3
-yue-pn-015,拜拜,baai3 baai3,bye-bye,PN,toddler,👋,audio/cantonese/pn/015.mp3
+id,word,phonetic,translation,example,level,category,icon,audio_file
+yue-pn-001,我,ngo5,"I, me",我叫小明。,PN,toddler,👶,audio/cantonese/pn/001.mp3
+yue-pn-002,你,nei5,you,你同我一齊玩。,PN,toddler,👶,audio/cantonese/pn/002.mp3
+yue-pn-003,爸爸,baa4 baa1,father,爸爸陪我去公園。,PN,toddler,👨,audio/cantonese/pn/003.mp3
+yue-pn-004,媽媽,maa4 maa1,mother,媽媽煮咗好味嘅飯。,PN,toddler,👩,audio/cantonese/pn/004.mp3
+yue-pn-005,屋企,uk1 kei2,home,我哋返屋企啦。,PN,toddler,🏠,audio/cantonese/pn/005.mp3
+yue-pn-006,水,seoi2,water,我口渴，要飲水。,PN,toddler,💧,audio/cantonese/pn/006.mp3
+yue-pn-007,食,sik6,to eat,我食咗一個蘋果。,PN,toddler,🍚,audio/cantonese/pn/007.mp3
+yue-pn-008,飲,jam2,to drink,小朋友飲水。,PN,toddler,🥤,audio/cantonese/pn/008.mp3
+yue-pn-009,手,sau2,hand,我用手揸住個球。,PN,toddler,✋,audio/cantonese/pn/009.mp3
+yue-pn-010,眼,ngaan5,eye,我用眼睛睇圖畫。,PN,toddler,👁️,audio/cantonese/pn/010.mp3
+yue-pn-011,耳仔,ji5 zai2,ear,我用耳仔聽歌。,PN,toddler,👂,audio/cantonese/pn/011.mp3
+yue-pn-012,口,hau2,mouth,我用口講早晨。,PN,toddler,👄,audio/cantonese/pn/012.mp3
+yue-pn-013,車,ce1,car,爸爸揸車送我返學。,PN,toddler,🚗,audio/cantonese/pn/013.mp3
+yue-pn-014,球,kau4,ball,我同朋友踢波。,PN,toddler,⚽,audio/cantonese/pn/014.mp3
+yue-pn-015,拜拜,baai3 baai3,bye-bye,我同老師講拜拜。,PN,toddler,👋,audio/cantonese/pn/015.mp3

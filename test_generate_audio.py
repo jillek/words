@@ -6,6 +6,7 @@ from unittest.mock import patch
 from generate_audio import append_standalone_sentences, build_arg_parser, build_audio_variants, generate_audio, load_csv_rows, parse_markdown_vocabulary, save_csv_rows
 from generate_audio_multilang import (
     DEFAULT_MODEL_ID,
+    build_tts_text,
     get_voice_id_for_lang,
     process_track_csv,
     request_tts_audio,
@@ -116,6 +117,19 @@ class AudioVariantsTests(unittest.TestCase):
         self.assertEqual(post.call_args.kwargs["json"]["model_id"], "eleven_v4")
         self.assertEqual(post.call_args.kwargs["json"]["language_code"], "yue")
 
+    def test_multilang_prompt_repeats_word_then_speaks_example(self):
+        self.assertEqual(
+            build_tts_text("boom", "De vogel zit in de boom.", "nl"),
+            "boom.\nboom.\nDe vogel zit in de boom.",
+        )
+        self.assertEqual(
+            build_tts_text("需要", "我们需要更多数据。", "zh"),
+            "需要。\n需要。\n我们需要更多数据。",
+        )
+
+    def test_multilang_prompt_without_example_repeats_word_only(self):
+        self.assertEqual(build_tts_text("boom", "", "nl"), "boom.\nboom.")
+
     def test_multilang_requires_language_specific_voice_id(self):
         with patch("generate_audio_multilang.load_dotenv"), patch.dict(
             "generate_audio_multilang.os.environ",
@@ -148,17 +162,24 @@ class AudioVariantsTests(unittest.TestCase):
             project = Path(directory)
             csv_path = project / "sample.csv"
             csv_path.write_text(
-                "id,word,audio_file\n001,appel,audio/dutch/sample.mp3\n",
+                "id,word,example,audio_file\n"
+                "001,appel,Ik eet een appel.,audio/dutch/sample.mp3\n",
                 encoding="utf-8",
             )
+            destination = project / "audio/dutch/sample.mp3"
+            destination.parent.mkdir(parents=True)
+            destination.write_bytes(b"old audio")
             with patch("generate_audio_multilang.__file__", str(project / "generator.py")), \
                  patch("generate_audio_multilang.setup_logging"), \
                  patch("generate_audio_multilang.get_voice_id_for_lang", return_value=("key", "voice")), \
                  patch("generate_audio_multilang.request_tts_audio", return_value=b"mp3") as request, \
                  patch("generate_audio_multilang.time.sleep"):
-                process_track_csv(csv_path, "nl")
+                process_track_csv(csv_path, "nl", force=True)
 
-            self.assertEqual(request.call_args.args, ("key", "voice", "appel", "nl"))
+            self.assertEqual(
+                request.call_args.args,
+                ("key", "voice", "appel.\nappel.\nIk eet een appel.", "nl"),
+            )
             self.assertEqual((project / "audio/dutch/sample.mp3").read_bytes(), b"mp3")
 
 

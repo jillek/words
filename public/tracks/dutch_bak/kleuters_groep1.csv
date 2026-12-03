@@ -1,16 +1,16 @@
-id,word,phonetic,translation,level,category,icon,audio_file
-nl-bak-kleuters_groep1-001,school,sxoːl,school,Kleuters Groep 1,toddler,🏫,audio/dutch_bak/kleuters_groep1/001.mp3
-nl-bak-kleuters_groep1-002,klas,klɑs,classroom,Kleuters Groep 1,toddler,🏫,audio/dutch_bak/kleuters_groep1/002.mp3
-nl-bak-kleuters_groep1-003,juf,jʏf,teacher,Kleuters Groep 1,toddler,👩‍🏫,audio/dutch_bak/kleuters_groep1/003.mp3
-nl-bak-kleuters_groep1-004,stoel,stul,chair,Kleuters Groep 1,toddler,🪑,audio/dutch_bak/kleuters_groep1/004.mp3
-nl-bak-kleuters_groep1-005,tafel,ˈtaːfəl,table,Kleuters Groep 1,toddler,🪑,audio/dutch_bak/kleuters_groep1/005.mp3
-nl-bak-kleuters_groep1-006,raam,raːm,window,Kleuters Groep 1,toddler,🪟,audio/dutch_bak/kleuters_groep1/006.mp3
-nl-bak-kleuters_groep1-007,deur,døːr,door,Kleuters Groep 1,toddler,🚪,audio/dutch_bak/kleuters_groep1/007.mp3
-nl-bak-kleuters_groep1-008,boom,boːm,tree,Kleuters Groep 1,toddler,🌳,audio/dutch_bak/kleuters_groep1/008.mp3
-nl-bak-kleuters_groep1-009,bloem,blum,flower,Kleuters Groep 1,toddler,🌼,audio/dutch_bak/kleuters_groep1/009.mp3
-nl-bak-kleuters_groep1-010,vogel,ˈvoːɣəl,bird,Kleuters Groep 1,toddler,🐦,audio/dutch_bak/kleuters_groep1/010.mp3
-nl-bak-kleuters_groep1-011,fiets,fits,bicycle,Kleuters Groep 1,toddler,🚲,audio/dutch_bak/kleuters_groep1/011.mp3
-nl-bak-kleuters_groep1-012,brood,broːt,bread,Kleuters Groep 1,toddler,🍞,audio/dutch_bak/kleuters_groep1/012.mp3
-nl-bak-kleuters_groep1-013,kaas,kaːs,cheese,Kleuters Groep 1,toddler,🧀,audio/dutch_bak/kleuters_groep1/013.mp3
-nl-bak-kleuters_groep1-014,regen,ˈreːɣən,rain,Kleuters Groep 1,toddler,🌧️,audio/dutch_bak/kleuters_groep1/014.mp3
-nl-bak-kleuters_groep1-015,zon,zɔn,sun,Kleuters Groep 1,toddler,☀️,audio/dutch_bak/kleuters_groep1/015.mp3
+id,word,phonetic,translation,example,level,category,icon,audio_file
+nl-bak-kleuters_groep1-001,school,sxoːl,school,Ik ga met mijn vriend naar school.,Kleuters Groep 1,toddler,🏫,audio/dutch_bak/kleuters_groep1/001.mp3
+nl-bak-kleuters_groep1-002,klas,klɑs,classroom,We zitten samen in de klas.,Kleuters Groep 1,toddler,🏫,audio/dutch_bak/kleuters_groep1/002.mp3
+nl-bak-kleuters_groep1-003,juf,jʏf,teacher,De juf leest een verhaal voor.,Kleuters Groep 1,toddler,👩‍🏫,audio/dutch_bak/kleuters_groep1/003.mp3
+nl-bak-kleuters_groep1-004,stoel,stul,chair,Ik zet de stoel bij de tafel.,Kleuters Groep 1,toddler,🪑,audio/dutch_bak/kleuters_groep1/004.mp3
+nl-bak-kleuters_groep1-005,tafel,ˈtaːfəl,table,We tekenen aan de tafel.,Kleuters Groep 1,toddler,🪑,audio/dutch_bak/kleuters_groep1/005.mp3
+nl-bak-kleuters_groep1-006,raam,raːm,window,Ik kijk door het raam naar buiten.,Kleuters Groep 1,toddler,🪟,audio/dutch_bak/kleuters_groep1/006.mp3
+nl-bak-kleuters_groep1-007,deur,døːr,door,Doe de deur zachtjes dicht.,Kleuters Groep 1,toddler,🚪,audio/dutch_bak/kleuters_groep1/007.mp3
+nl-bak-kleuters_groep1-008,boom,boːm,tree,De vogel zit in de boom.,Kleuters Groep 1,toddler,🌳,audio/dutch_bak/kleuters_groep1/008.mp3
+nl-bak-kleuters_groep1-009,bloem,blum,flower,De bloem ruikt lekker.,Kleuters Groep 1,toddler,🌼,audio/dutch_bak/kleuters_groep1/009.mp3
+nl-bak-kleuters_groep1-010,vogel,ˈvoːɣəl,bird,De vogel fluit in de tuin.,Kleuters Groep 1,toddler,🐦,audio/dutch_bak/kleuters_groep1/010.mp3
+nl-bak-kleuters_groep1-011,fiets,fits,bicycle,Ik fiets met mijn papa naar school.,Kleuters Groep 1,toddler,🚲,audio/dutch_bak/kleuters_groep1/011.mp3
+nl-bak-kleuters_groep1-012,brood,broːt,bread,Ik eet brood bij het ontbijt.,Kleuters Groep 1,toddler,🍞,audio/dutch_bak/kleuters_groep1/012.mp3
+nl-bak-kleuters_groep1-013,kaas,kaːs,cheese,Ik doe kaas op mijn boterham.,Kleuters Groep 1,toddler,🧀,audio/dutch_bak/kleuters_groep1/013.mp3
+nl-bak-kleuters_groep1-014,regen,ˈreːɣən,rain,De regen tikt op het raam.,Kleuters Groep 1,toddler,🌧️,audio/dutch_bak/kleuters_groep1/014.mp3
+nl-bak-kleuters_groep1-015,zon,zɔn,sun,De zon schijnt vandaag.,Kleuters Groep 1,toddler,☀️,audio/dutch_bak/kleuters_groep1/015.mp3

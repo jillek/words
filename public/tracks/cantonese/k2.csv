@@ -1,16 +1,16 @@
-id,word,phonetic,translation,level,category,icon,audio_file
-yue-k2-001,公園,gung1 jyun4,park,K2,toddler,🌳,audio/cantonese/k2/001.mp3
-yue-k2-002,學校,hok6 haau6,school,K2,toddler,🏫,audio/cantonese/k2/002.mp3
-yue-k2-003,老師,lou5 si1,teacher,K2,toddler,👩‍🏫,audio/cantonese/k2/003.mp3
-yue-k2-004,同學,tung4 hok6,classmate,K2,toddler,🧒,audio/cantonese/k2/004.mp3
-yue-k2-005,早餐,zou2 caan1,breakfast,K2,toddler,🍞,audio/cantonese/k2/005.mp3
-yue-k2-006,牛奶,ngau4 naai5,milk,K2,toddler,🥛,audio/cantonese/k2/006.mp3
-yue-k2-007,雞蛋,gai1 daan2,egg,K2,toddler,🥚,audio/cantonese/k2/007.mp3
-yue-k2-008,衣服,ji1 fuk6,clothes,K2,toddler,👕,audio/cantonese/k2/008.mp3
-yue-k2-009,帽,mou2,hat,K2,toddler,🧢,audio/cantonese/k2/009.mp3
-yue-k2-010,雨傘,jyu5 saan3,umbrella,K2,toddler,☂️,audio/cantonese/k2/010.mp3
-yue-k2-011,屋,uk1,house,K2,toddler,🏠,audio/cantonese/k2/011.mp3
-yue-k2-012,窗,coeng1,window,K2,toddler,🪟,audio/cantonese/k2/012.mp3
-yue-k2-013,門,mun4,door,K2,toddler,🚪,audio/cantonese/k2/013.mp3
-yue-k2-014,高,gou1,"tall, high",K2,toddler,⬆️,audio/cantonese/k2/014.mp3
-yue-k2-015,快,faai3,fast,K2,toddler,⚡,audio/cantonese/k2/015.mp3
+id,word,phonetic,translation,example,level,category,icon,audio_file
+yue-k2-001,公園,gung1 jyun4,park,我哋喺公園玩滑梯。,K2,toddler,🌳,audio/cantonese/k2/001.mp3
+yue-k2-002,學校,hok6 haau6,school,我每日同朋友返學校。,K2,toddler,🏫,audio/cantonese/k2/002.mp3
+yue-k2-003,老師,lou5 si1,teacher,老師教我哋唱歌。,K2,toddler,👩‍🏫,audio/cantonese/k2/003.mp3
+yue-k2-004,同學,tung4 hok6,classmate,我同同學一齊畫畫。,K2,toddler,🧒,audio/cantonese/k2/004.mp3
+yue-k2-005,早餐,zou2 caan1,breakfast,我早餐食多士同雞蛋。,K2,toddler,🍞,audio/cantonese/k2/005.mp3
+yue-k2-006,牛奶,ngau4 naai5,milk,我早餐飲一杯牛奶。,K2,toddler,🥛,audio/cantonese/k2/006.mp3
+yue-k2-007,雞蛋,gai1 daan2,egg,我哋用雞蛋整早餐。,K2,toddler,🥚,audio/cantonese/k2/007.mp3
+yue-k2-008,衣服,ji1 fuk6,clothes,我自己揀今日嘅衣服。,K2,toddler,👕,audio/cantonese/k2/008.mp3
+yue-k2-009,帽,mou2,hat,出太陽喇，我戴帽出街。,K2,toddler,🧢,audio/cantonese/k2/009.mp3
+yue-k2-010,雨傘,jyu5 saan3,umbrella,落雨嗰陣記得帶雨傘。,K2,toddler,☂️,audio/cantonese/k2/010.mp3
+yue-k2-011,屋,uk1,house,我哋住喺一間細屋。,K2,toddler,🏠,audio/cantonese/k2/011.mp3
+yue-k2-012,窗,coeng1,window,我打開窗睇吓天氣。,K2,toddler,🪟,audio/cantonese/k2/012.mp3
+yue-k2-013,門,mun4,door,請你輕輕閂門。,K2,toddler,🚪,audio/cantonese/k2/013.mp3
+yue-k2-014,高,gou1,"tall, high",嗰棵樹好高。,K2,toddler,⬆️,audio/cantonese/k2/014.mp3
+yue-k2-015,快,faai3,fast,隻兔仔跑得好快。,K2,toddler,⚡,audio/cantonese/k2/015.mp3

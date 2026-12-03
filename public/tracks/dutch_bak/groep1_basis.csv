@@ -1,0 +1,1004 @@
+id,word,phonetic,translation,example,level,category,icon,audio_file
+nl-bak-groep1_basis-0001,aaien,,,"Kijk, dit is aaien.",Groep 1 Basis,toddler,🐾,audio/dutch_bak/groep1_basis/0001.mp3
+nl-bak-groep1_basis-0002,aan,,,"Kijk, dit is aan.",Groep 1 Basis,toddler,🤝,audio/dutch_bak/groep1_basis/0002.mp3
+nl-bak-groep1_basis-0003,aan de beurt,,,"Kijk, dit is aan de beurt.",Groep 1 Basis,toddler,🤝,audio/dutch_bak/groep1_basis/0003.mp3
+nl-bak-groep1_basis-0004,aan de hand,,,"Kijk, dit is aan de hand.",Groep 1 Basis,toddler,🤝,audio/dutch_bak/groep1_basis/0004.mp3
+nl-bak-groep1_basis-0005,aandoen,,,"Kijk, dit is aandoen.",Groep 1 Basis,toddler,👕,audio/dutch_bak/groep1_basis/0005.mp3
+nl-bak-groep1_basis-0006,aankijken,,,"Kijk, dit is aankijken.",Groep 1 Basis,toddler,🤝,audio/dutch_bak/groep1_basis/0006.mp3
+nl-bak-groep1_basis-0007,aankleden (zich),,,"Kijk, dit is aankleden.",Groep 1 Basis,toddler,👕,audio/dutch_bak/groep1_basis/0007.mp3
+nl-bak-groep1_basis-0008,aankomen (aanraken),,,"Kijk, dit is aankomen.",Groep 1 Basis,toddler,🧸,audio/dutch_bak/groep1_basis/0008.mp3
+nl-bak-groep1_basis-0009,aantrekken,,,"Kijk, dit is aantrekken.",Groep 1 Basis,toddler,👕,audio/dutch_bak/groep1_basis/0009.mp3
+nl-bak-groep1_basis-0010,aanwijzen,,,"Kijk, dit is aanwijzen.",Groep 1 Basis,toddler,🏃,audio/dutch_bak/groep1_basis/0010.mp3
+nl-bak-groep1_basis-0011,aap,,,"Kijk, dit is aap.",Groep 1 Basis,toddler,🦁,audio/dutch_bak/groep1_basis/0011.mp3
+nl-bak-groep1_basis-0012,aardappel,,,"Kijk, dit is aardappel.",Groep 1 Basis,toddler,🍽️,audio/dutch_bak/groep1_basis/0012.mp3
+nl-bak-groep1_basis-0013,acht,,,"Kijk, dit is acht.",Groep 1 Basis,toddler,🔢,audio/dutch_bak/groep1_basis/0013.mp3
+nl-bak-groep1_basis-0014,achter (na),,,"Kijk, dit is achter.",Groep 1 Basis,toddler,🏠,audio/dutch_bak/groep1_basis/0014.mp3
+nl-bak-groep1_basis-0015,achteruit,,,"Kijk, dit is achteruit.",Groep 1 Basis,toddler,🌌,audio/dutch_bak/groep1_basis/0015.mp3
+nl-bak-groep1_basis-0016,af (klaar),,,"Kijk, dit is af.",Groep 1 Basis,toddler,🧸,audio/dutch_bak/groep1_basis/0016.mp3
+nl-bak-groep1_basis-0017,af (plaats),,,"Kijk, dit is af.",Groep 1 Basis,toddler,🧸,audio/dutch_bak/groep1_basis/0017.mp3
+nl-bak-groep1_basis-0018,afgelopen,,,"Kijk, dit is afgelopen.",Groep 1 Basis,toddler,,audio/dutch_bak/groep1_basis/0018.mp3
+nl-bak-groep1_basis-0019,afmaken,,,"Kijk, dit is afmaken.",Groep 1 Basis,toddler,🧸,audio/dutch_bak/groep1_basis/0019.mp3
+nl-bak-groep1_basis-0020,afspreken,,,"Kijk, dit is afspreken.",Groep 1 Basis,toddler,🧸,audio/dutch_bak/groep1_basis/0020.mp3
+nl-bak-groep1_basis-0021,al,,,"Kijk, dit is al.",Groep 1 Basis,toddler,🕒,audio/dutch_bak/groep1_basis/0021.mp3
+nl-bak-groep1_basis-0022,alle,,,"Kijk, dit is alle.",Groep 1 Basis,toddler,,audio/dutch_bak/groep1_basis/0022.mp3
+nl-bak-groep1_basis-0023,allebei,,,"Kijk, dit is allebei.",Groep 1 Basis,toddler,🤝,audio/dutch_bak/groep1_basis/0023.mp3
+nl-bak-groep1_basis-0024,alleen,,,"Kijk, dit is alleen.",Groep 1 Basis,toddler,❤️,audio/dutch_bak/groep1_basis/0024.mp3
+nl-bak-groep1_basis-0025,allemaal,,,"Kijk, dit is allemaal.",Groep 1 Basis,toddler,🤝,audio/dutch_bak/groep1_basis/0025.mp3
+nl-bak-groep1_basis-0026,alles,,,"Kijk, dit is alles.",Groep 1 Basis,toddler,🔢,audio/dutch_bak/groep1_basis/0026.mp3
+nl-bak-groep1_basis-0027,als (indien),,,"Kijk, dit is als.",Groep 1 Basis,toddler,🔤,audio/dutch_bak/groep1_basis/0027.mp3
+nl-bak-groep1_basis-0028,als (zoals),,,"Kijk, dit is als.",Groep 1 Basis,toddler,🔤,audio/dutch_bak/groep1_basis/0028.mp3
+nl-bak-groep1_basis-0029,alsjeblieft / alstublieft,,,"Kijk, dit is alsjeblieft / alstublieft.",Groep 1 Basis,toddler,🤝,audio/dutch_bak/groep1_basis/0029.mp3
+nl-bak-groep1_basis-0030,altijd,,,"Kijk, dit is altijd.",Groep 1 Basis,toddler,🕒,audio/dutch_bak/groep1_basis/0030.mp3
+nl-bak-groep1_basis-0031,ander(e),,,"Kijk, dit is ander.",Groep 1 Basis,toddler,,audio/dutch_bak/groep1_basis/0031.mp3
+nl-bak-groep1_basis-0032,anders (verschillend),,,"Kijk, dit is anders.",Groep 1 Basis,toddler,⚖️,audio/dutch_bak/groep1_basis/0032.mp3
+nl-bak-groep1_basis-0033,andersom,,,"Kijk, dit is andersom.",Groep 1 Basis,toddler,🌌,audio/dutch_bak/groep1_basis/0033.mp3
+nl-bak-groep1_basis-0034,appel,,,"Kijk, dit is appel.",Groep 1 Basis,toddler,🍎,audio/dutch_bak/groep1_basis/0034.mp3
+nl-bak-groep1_basis-0035,arm (lichaamsdeel),,,"Kijk, dit is arm.",Groep 1 Basis,toddler,❤️,audio/dutch_bak/groep1_basis/0035.mp3
+nl-bak-groep1_basis-0036,auto,,,"Kijk, dit is auto.",Groep 1 Basis,toddler,🧸,audio/dutch_bak/groep1_basis/0036.mp3
+nl-bak-groep1_basis-0037,au,,,"Kijk, dit is au.",Groep 1 Basis,toddler,🤝,audio/dutch_bak/groep1_basis/0037.mp3
+nl-bak-groep1_basis-0038,avond,,,"Kijk, dit is avond.",Groep 1 Basis,toddler,🕒,audio/dutch_bak/groep1_basis/0038.mp3
+nl-bak-groep1_basis-0039,baard,,,"Kijk, dit is baard.",Groep 1 Basis,toddler,👕,audio/dutch_bak/groep1_basis/0039.mp3
+nl-bak-groep1_basis-0040,baby,,,"Kijk, dit is baby.",Groep 1 Basis,toddler,👨‍👩‍👧‍👦,audio/dutch_bak/groep1_basis/0040.mp3
+nl-bak-groep1_basis-0041,bad,,,"Kijk, dit is bad.",Groep 1 Basis,toddler,🧼,audio/dutch_bak/groep1_basis/0041.mp3
+nl-bak-groep1_basis-0042,bak,,,"Kijk, dit is bak.",Groep 1 Basis,toddler,🧸,audio/dutch_bak/groep1_basis/0042.mp3
+nl-bak-groep1_basis-0043,bal,,,"Kijk, dit is bal.",Groep 1 Basis,toddler,⚽,audio/dutch_bak/groep1_basis/0043.mp3
+nl-bak-groep1_basis-0044,ballon,,,"Kijk, dit is ballon.",Groep 1 Basis,toddler,🎂,audio/dutch_bak/groep1_basis/0044.mp3
+nl-bak-groep1_basis-0045,banaan,,,"Kijk, dit is banaan.",Groep 1 Basis,toddler,🍎,audio/dutch_bak/groep1_basis/0045.mp3
+nl-bak-groep1_basis-0046,bang,,,"Kijk, dit is bang.",Groep 1 Basis,toddler,❤️,audio/dutch_bak/groep1_basis/0046.mp3
+nl-bak-groep1_basis-0047,bank,,,"Kijk, dit is bank.",Groep 1 Basis,toddler,🏠,audio/dutch_bak/groep1_basis/0047.mp3
+nl-bak-groep1_basis-0048,bed,,,"Kijk, dit is bed.",Groep 1 Basis,toddler,🏠,audio/dutch_bak/groep1_basis/0048.mp3
+nl-bak-groep1_basis-0049,bedenken,,,"Kijk, dit is bedenken.",Groep 1 Basis,toddler,💭,audio/dutch_bak/groep1_basis/0049.mp3
+nl-bak-groep1_basis-0050,bedoelen,,,"Kijk, dit is bedoelen.",Groep 1 Basis,toddler,💭,audio/dutch_bak/groep1_basis/0050.mp3
+nl-bak-groep1_basis-0051,been (lichaamsdeel),,,"Kijk, dit is been.",Groep 1 Basis,toddler,🧍,audio/dutch_bak/groep1_basis/0051.mp3
+nl-bak-groep1_basis-0052,beer,,,"Kijk, dit is beer.",Groep 1 Basis,toddler,🧸,audio/dutch_bak/groep1_basis/0052.mp3
+nl-bak-groep1_basis-0053,beest,,,"Kijk, dit is beest.",Groep 1 Basis,toddler,,audio/dutch_bak/groep1_basis/0053.mp3
+nl-bak-groep1_basis-0054,beetje,,,"Kijk, dit is beetje.",Groep 1 Basis,toddler,,audio/dutch_bak/groep1_basis/0054.mp3
+nl-bak-groep1_basis-0055,beginnen,,,"Kijk, dit is beginnen.",Groep 1 Basis,toddler,🧸,audio/dutch_bak/groep1_basis/0055.mp3
+nl-bak-groep1_basis-0056,begrijpen,,,"Kijk, dit is begrijpen.",Groep 1 Basis,toddler,💭,audio/dutch_bak/groep1_basis/0056.mp3
+nl-bak-groep1_basis-0057,bek,,,"Kijk, dit is bek.",Groep 1 Basis,toddler,🐾,audio/dutch_bak/groep1_basis/0057.mp3
+nl-bak-groep1_basis-0058,beker,,,"Kijk, dit is beker.",Groep 1 Basis,toddler,🥤,audio/dutch_bak/groep1_basis/0058.mp3
+nl-bak-groep1_basis-0059,bel,,,"Kijk, dit is bel.",Groep 1 Basis,toddler,🏫,audio/dutch_bak/groep1_basis/0059.mp3
+nl-bak-groep1_basis-0060,bellen (opbellen),,,"Kijk, dit is bellen.",Groep 1 Basis,toddler,🏠,audio/dutch_bak/groep1_basis/0060.mp3
+nl-bak-groep1_basis-0061,beneden,,,"Kijk, dit is beneden.",Groep 1 Basis,toddler,⚽,audio/dutch_bak/groep1_basis/0061.mp3
+nl-bak-groep1_basis-0062,berg,,,"Kijk, dit is berg.",Groep 1 Basis,toddler,🔢,audio/dutch_bak/groep1_basis/0062.mp3
+nl-bak-groep1_basis-0063,bewaren,,,"Kijk, dit is bewaren.",Groep 1 Basis,toddler,🏫,audio/dutch_bak/groep1_basis/0063.mp3
+nl-bak-groep1_basis-0064,bewegen,,,"Kijk, dit is bewegen.",Groep 1 Basis,toddler,,audio/dutch_bak/groep1_basis/0064.mp3
+nl-bak-groep1_basis-0065,bezig,,,"Kijk, dit is bezig.",Groep 1 Basis,toddler,🧸,audio/dutch_bak/groep1_basis/0065.mp3
+nl-bak-groep1_basis-0066,bij (voorz.),,,"Kijk, dit is bij.",Groep 1 Basis,toddler,🐾,audio/dutch_bak/groep1_basis/0066.mp3
+nl-bak-groep1_basis-0067,bijna,,,"Kijk, dit is bijna.",Groep 1 Basis,toddler,🕒,audio/dutch_bak/groep1_basis/0067.mp3
+nl-bak-groep1_basis-0068,bijten,,,"Kijk, dit is bijten.",Groep 1 Basis,toddler,🤝,audio/dutch_bak/groep1_basis/0068.mp3
+nl-bak-groep1_basis-0069,bijvoorbeeld,,,"Kijk, dit is bijvoorbeeld.",Groep 1 Basis,toddler,🏃,audio/dutch_bak/groep1_basis/0069.mp3
+nl-bak-groep1_basis-0070,bil(len),,,"Kijk, dit is bil.",Groep 1 Basis,toddler,🧍,audio/dutch_bak/groep1_basis/0070.mp3
+nl-bak-groep1_basis-0071,binnen,,,"Kijk, dit is binnen.",Groep 1 Basis,toddler,🏫,audio/dutch_bak/groep1_basis/0071.mp3
+nl-bak-groep1_basis-0072,blad / blaadje (boom),,,"Kijk, dit is blad / blaadje.",Groep 1 Basis,toddler,✍️,audio/dutch_bak/groep1_basis/0072.mp3
+nl-bak-groep1_basis-0073,blad / blaadje (papier),,,"Kijk, dit is blad / blaadje.",Groep 1 Basis,toddler,✍️,audio/dutch_bak/groep1_basis/0073.mp3
+nl-bak-groep1_basis-0074,blaffen,,,"Kijk, dit is blaffen.",Groep 1 Basis,toddler,🐾,audio/dutch_bak/groep1_basis/0074.mp3
+nl-bak-groep1_basis-0075,blauw,,,"Kijk, dit is blauw.",Groep 1 Basis,toddler,🎨,audio/dutch_bak/groep1_basis/0075.mp3
+nl-bak-groep1_basis-0076,blazen,,,"Kijk, dit is blazen.",Groep 1 Basis,toddler,🎂,audio/dutch_bak/groep1_basis/0076.mp3
+nl-bak-groep1_basis-0077,blij,,,"Kijk, dit is blij.",Groep 1 Basis,toddler,❤️,audio/dutch_bak/groep1_basis/0077.mp3
+nl-bak-groep1_basis-0078,blijven,,,"Kijk, dit is blijven.",Groep 1 Basis,toddler,🏃,audio/dutch_bak/groep1_basis/0078.mp3
+nl-bak-groep1_basis-0079,bloed,,,"Kijk, dit is bloed.",Groep 1 Basis,toddler,🤒,audio/dutch_bak/groep1_basis/0079.mp3
+nl-bak-groep1_basis-0080,bloem,,,"Kijk, dit is bloem.",Groep 1 Basis,toddler,🌦️,audio/dutch_bak/groep1_basis/0080.mp3
+nl-bak-groep1_basis-0081,blok,,,"Kijk, dit is blok.",Groep 1 Basis,toddler,🧸,audio/dutch_bak/groep1_basis/0081.mp3
+nl-bak-groep1_basis-0082,bloot,,,"Kijk, dit is bloot.",Groep 1 Basis,toddler,👕,audio/dutch_bak/groep1_basis/0082.mp3
+nl-bak-groep1_basis-0083,boek,,,"Kijk, dit is boek.",Groep 1 Basis,toddler,🧸,audio/dutch_bak/groep1_basis/0083.mp3
+nl-bak-groep1_basis-0084,boef,,,"Kijk, dit is boef.",Groep 1 Basis,toddler,🧚,audio/dutch_bak/groep1_basis/0084.mp3
+nl-bak-groep1_basis-0085,boer,,,"Kijk, dit is boer.",Groep 1 Basis,toddler,🚜,audio/dutch_bak/groep1_basis/0085.mp3
+nl-bak-groep1_basis-0086,boerderij,,,"Kijk, dit is boerderij.",Groep 1 Basis,toddler,🚜,audio/dutch_bak/groep1_basis/0086.mp3
+nl-bak-groep1_basis-0087,bol (rond),,,"Kijk, dit is bol.",Groep 1 Basis,toddler,📐,audio/dutch_bak/groep1_basis/0087.mp3
+nl-bak-groep1_basis-0088,boodschappen,,,"Kijk, dit is boodschappen.",Groep 1 Basis,toddler,,audio/dutch_bak/groep1_basis/0088.mp3
+nl-bak-groep1_basis-0089,boom,,,"Kijk, dit is boom.",Groep 1 Basis,toddler,🌱,audio/dutch_bak/groep1_basis/0089.mp3
+nl-bak-groep1_basis-0090,boos,,,"Kijk, dit is boos.",Groep 1 Basis,toddler,❤️,audio/dutch_bak/groep1_basis/0090.mp3
+nl-bak-groep1_basis-0091,boot,,,"Kijk, dit is boot.",Groep 1 Basis,toddler,✈️,audio/dutch_bak/groep1_basis/0091.mp3
+nl-bak-groep1_basis-0092,bord (eten) / bordje,,,"Kijk, dit is bord / bordje.",Groep 1 Basis,toddler,🍽️,audio/dutch_bak/groep1_basis/0092.mp3
+nl-bak-groep1_basis-0093,bord (school / keuze),,,"Kijk, dit is bord.",Groep 1 Basis,toddler,🏫,audio/dutch_bak/groep1_basis/0093.mp3
+nl-bak-groep1_basis-0094,bos (bomen),,,"Kijk, dit is bos.",Groep 1 Basis,toddler,🚜,audio/dutch_bak/groep1_basis/0094.mp3
+nl-bak-groep1_basis-0095,boter,,,"Kijk, dit is boter.",Groep 1 Basis,toddler,🍽️,audio/dutch_bak/groep1_basis/0095.mp3
+nl-bak-groep1_basis-0096,boterham,,,"Kijk, dit is boterham.",Groep 1 Basis,toddler,🍽️,audio/dutch_bak/groep1_basis/0096.mp3
+nl-bak-groep1_basis-0097,botsen,,,"Kijk, dit is botsen.",Groep 1 Basis,toddler,⚽,audio/dutch_bak/groep1_basis/0097.mp3
+nl-bak-groep1_basis-0098,bouwen,,,"Kijk, dit is bouwen.",Groep 1 Basis,toddler,🧸,audio/dutch_bak/groep1_basis/0098.mp3
+nl-bak-groep1_basis-0099,bouwhoek,,,"Kijk, dit is bouwhoek.",Groep 1 Basis,toddler,🧸,audio/dutch_bak/groep1_basis/0099.mp3
+nl-bak-groep1_basis-0100,boven,,,"Kijk, dit is boven.",Groep 1 Basis,toddler,⚽,audio/dutch_bak/groep1_basis/0100.mp3
+nl-bak-groep1_basis-0101,bovenop,,,"Kijk, dit is bovenop.",Groep 1 Basis,toddler,⚽,audio/dutch_bak/groep1_basis/0101.mp3
+nl-bak-groep1_basis-0102,brand,,,"Kijk, dit is brand.",Groep 1 Basis,toddler,🔥,audio/dutch_bak/groep1_basis/0102.mp3
+nl-bak-groep1_basis-0103,breken,,,"Kijk, dit is breken.",Groep 1 Basis,toddler,🧸,audio/dutch_bak/groep1_basis/0103.mp3
+nl-bak-groep1_basis-0104,brengen,,,"Kijk, dit is brengen.",Groep 1 Basis,toddler,👋,audio/dutch_bak/groep1_basis/0104.mp3
+nl-bak-groep1_basis-0105,brief,,,"Kijk, dit is brief.",Groep 1 Basis,toddler,✍️,audio/dutch_bak/groep1_basis/0105.mp3
+nl-bak-groep1_basis-0106,bril,,,"Kijk, dit is bril.",Groep 1 Basis,toddler,👕,audio/dutch_bak/groep1_basis/0106.mp3
+nl-bak-groep1_basis-0107,broek,,,"Kijk, dit is broek.",Groep 1 Basis,toddler,👕,audio/dutch_bak/groep1_basis/0107.mp3
+nl-bak-groep1_basis-0108,broer,,,"Kijk, dit is broer.",Groep 1 Basis,toddler,👨‍👩‍👧‍👦,audio/dutch_bak/groep1_basis/0108.mp3
+nl-bak-groep1_basis-0109,brood / broodje,,,"Kijk, dit is brood / broodje.",Groep 1 Basis,toddler,,audio/dutch_bak/groep1_basis/0109.mp3
+nl-bak-groep1_basis-0110,bruin,,,"Kijk, dit is bruin.",Groep 1 Basis,toddler,🎨,audio/dutch_bak/groep1_basis/0110.mp3
+nl-bak-groep1_basis-0111,buik,,,"Kijk, dit is buik.",Groep 1 Basis,toddler,🧍,audio/dutch_bak/groep1_basis/0111.mp3
+nl-bak-groep1_basis-0112,buikpijn,,,"Kijk, dit is buikpijn.",Groep 1 Basis,toddler,🤒,audio/dutch_bak/groep1_basis/0112.mp3
+nl-bak-groep1_basis-0113,buiten,,,"Kijk, dit is buiten.",Groep 1 Basis,toddler,⚽,audio/dutch_bak/groep1_basis/0113.mp3
+nl-bak-groep1_basis-0114,bus (vervoer),,,"Kijk, dit is bus.",Groep 1 Basis,toddler,🚦,audio/dutch_bak/groep1_basis/0114.mp3
+nl-bak-groep1_basis-0115,cadeau / cadeautje,,,"Kijk, dit is cadeau / cadeautje.",Groep 1 Basis,toddler,,audio/dutch_bak/groep1_basis/0115.mp3
+nl-bak-groep1_basis-0116,cent,,,"Kijk, dit is cent.",Groep 1 Basis,toddler,🛒,audio/dutch_bak/groep1_basis/0116.mp3
+nl-bak-groep1_basis-0117,chips,,,"Kijk, dit is chips.",Groep 1 Basis,toddler,🍽️,audio/dutch_bak/groep1_basis/0117.mp3
+nl-bak-groep1_basis-0118,chocola(de),,,"Kijk, dit is chocola.",Groep 1 Basis,toddler,,audio/dutch_bak/groep1_basis/0118.mp3
+nl-bak-groep1_basis-0119,chocomel / chocomelk/ chocolademelk,,,"Kijk, dit is chocomel / chocomelk/ chocolademelk.",Groep 1 Basis,toddler,,audio/dutch_bak/groep1_basis/0119.mp3
+nl-bak-groep1_basis-0120,clown,,,"Kijk, dit is clown.",Groep 1 Basis,toddler,🎡,audio/dutch_bak/groep1_basis/0120.mp3
+nl-bak-groep1_basis-0121,computer,,,"Kijk, dit is computer.",Groep 1 Basis,toddler,✍️,audio/dutch_bak/groep1_basis/0121.mp3
+nl-bak-groep1_basis-0122,circus,,,"Kijk, dit is circus.",Groep 1 Basis,toddler,🎡,audio/dutch_bak/groep1_basis/0122.mp3
+nl-bak-groep1_basis-0123,cirkel,,,"Kijk, dit is cirkel.",Groep 1 Basis,toddler,⭕,audio/dutch_bak/groep1_basis/0123.mp3
+nl-bak-groep1_basis-0124,daar,,,"Kijk, dit is daar.",Groep 1 Basis,toddler,🌌,audio/dutch_bak/groep1_basis/0124.mp3
+nl-bak-groep1_basis-0125,daarna,,,"Kijk, dit is daarna.",Groep 1 Basis,toddler,🕒,audio/dutch_bak/groep1_basis/0125.mp3
+nl-bak-groep1_basis-0126,daarom,,,"Kijk, dit is daarom.",Groep 1 Basis,toddler,,audio/dutch_bak/groep1_basis/0126.mp3
+nl-bak-groep1_basis-0127,dadelijk,,,"Kijk, dit is dadelijk.",Groep 1 Basis,toddler,🕒,audio/dutch_bak/groep1_basis/0127.mp3
+nl-bak-groep1_basis-0128,dag (etmaal),,,"Kijk, dit is dag.",Groep 1 Basis,toddler,⭕,audio/dutch_bak/groep1_basis/0128.mp3
+nl-bak-groep1_basis-0129,dag (groet),,,"Kijk, dit is dag.",Groep 1 Basis,toddler,👋,audio/dutch_bak/groep1_basis/0129.mp3
+nl-bak-groep1_basis-0130,dak,,,"Kijk, dit is dak.",Groep 1 Basis,toddler,🏠,audio/dutch_bak/groep1_basis/0130.mp3
+nl-bak-groep1_basis-0131,dan (tijd),,,"Kijk, dit is dan.",Groep 1 Basis,toddler,⚖️,audio/dutch_bak/groep1_basis/0131.mp3
+nl-bak-groep1_basis-0132,dan (daarna),,,"Kijk, dit is dan.",Groep 1 Basis,toddler,⚖️,audio/dutch_bak/groep1_basis/0132.mp3
+nl-bak-groep1_basis-0133,dan (vergelijking),,,"Kijk, dit is dan.",Groep 1 Basis,toddler,⚖️,audio/dutch_bak/groep1_basis/0133.mp3
+nl-bak-groep1_basis-0134,dank je (wel),,,"Kijk, dit is dank je.",Groep 1 Basis,toddler,,audio/dutch_bak/groep1_basis/0134.mp3
+nl-bak-groep1_basis-0135,dansen,,,"Kijk, dit is dansen.",Groep 1 Basis,toddler,🎡,audio/dutch_bak/groep1_basis/0135.mp3
+nl-bak-groep1_basis-0136,das (sjaal),,,"Kijk, dit is das.",Groep 1 Basis,toddler,👕,audio/dutch_bak/groep1_basis/0136.mp3
+nl-bak-groep1_basis-0137,dat / dit,,,"Kijk, dit is dat / dit.",Groep 1 Basis,toddler,,audio/dutch_bak/groep1_basis/0137.mp3
+nl-bak-groep1_basis-0138,dat (voegwoord),,,"Kijk, dit is dat.",Groep 1 Basis,toddler,🏃,audio/dutch_bak/groep1_basis/0138.mp3
+nl-bak-groep1_basis-0139,deken,,,"Kijk, dit is deken.",Groep 1 Basis,toddler,🏠,audio/dutch_bak/groep1_basis/0139.mp3
+nl-bak-groep1_basis-0140,deksel,,,"Kijk, dit is deksel.",Groep 1 Basis,toddler,✂️,audio/dutch_bak/groep1_basis/0140.mp3
+nl-bak-groep1_basis-0141,denken (aan),,,"Kijk, dit is denken.",Groep 1 Basis,toddler,💭,audio/dutch_bak/groep1_basis/0141.mp3
+nl-bak-groep1_basis-0142,deur,,,"Kijk, dit is deur.",Groep 1 Basis,toddler,🏠,audio/dutch_bak/groep1_basis/0142.mp3
+nl-bak-groep1_basis-0143,deze,,,"Kijk, dit is deze.",Groep 1 Basis,toddler,🏃,audio/dutch_bak/groep1_basis/0143.mp3
+nl-bak-groep1_basis-0144,dezelfde,,,"Kijk, dit is dezelfde.",Groep 1 Basis,toddler,,audio/dutch_bak/groep1_basis/0144.mp3
+nl-bak-groep1_basis-0145,dicht,,,"Kijk, dit is dicht.",Groep 1 Basis,toddler,,audio/dutch_bak/groep1_basis/0145.mp3
+nl-bak-groep1_basis-0146,dichtbij,,,"Kijk, dit is dichtbij.",Groep 1 Basis,toddler,,audio/dutch_bak/groep1_basis/0146.mp3
+nl-bak-groep1_basis-0147,die,,,"Kijk, dit is die.",Groep 1 Basis,toddler,🏃,audio/dutch_bak/groep1_basis/0147.mp3
+nl-bak-groep1_basis-0148,diep,,,"Kijk, dit is diep.",Groep 1 Basis,toddler,⚽,audio/dutch_bak/groep1_basis/0148.mp3
+nl-bak-groep1_basis-0149,dier,,,"Kijk, dit is dier.",Groep 1 Basis,toddler,,audio/dutch_bak/groep1_basis/0149.mp3
+nl-bak-groep1_basis-0150,dierentuin,,,"Kijk, dit is dierentuin.",Groep 1 Basis,toddler,,audio/dutch_bak/groep1_basis/0150.mp3
+nl-bak-groep1_basis-0151,dik,,,"Kijk, dit is dik.",Groep 1 Basis,toddler,,audio/dutch_bak/groep1_basis/0151.mp3
+nl-bak-groep1_basis-0152,ding,,,"Kijk, dit is ding.",Groep 1 Basis,toddler,🏃,audio/dutch_bak/groep1_basis/0152.mp3
+nl-bak-groep1_basis-0153,doei / doeg,,,"Kijk, dit is doei / doeg.",Groep 1 Basis,toddler,,audio/dutch_bak/groep1_basis/0153.mp3
+nl-bak-groep1_basis-0154,doek / doekje,,,"Kijk, dit is doek / doekje.",Groep 1 Basis,toddler,🧹,audio/dutch_bak/groep1_basis/0154.mp3
+nl-bak-groep1_basis-0155,doen,,,"Kijk, dit is doen.",Groep 1 Basis,toddler,⭕,audio/dutch_bak/groep1_basis/0155.mp3
+nl-bak-groep1_basis-0156,dokter,,,"Kijk, dit is dokter.",Groep 1 Basis,toddler,🤒,audio/dutch_bak/groep1_basis/0156.mp3
+nl-bak-groep1_basis-0157,donker - donkerder - donkerst,,,"Kijk, dit is donker - donkerder - donkerst.",Groep 1 Basis,toddler,,audio/dutch_bak/groep1_basis/0157.mp3
+nl-bak-groep1_basis-0158,dood,,,"Kijk, dit is dood.",Groep 1 Basis,toddler,🤒,audio/dutch_bak/groep1_basis/0158.mp3
+nl-bak-groep1_basis-0159,door,,,"Kijk, dit is door.",Groep 1 Basis,toddler,📐,audio/dutch_bak/groep1_basis/0159.mp3
+nl-bak-groep1_basis-0160,door,,,"Kijk, dit is door.",Groep 1 Basis,toddler,📐,audio/dutch_bak/groep1_basis/0160.mp3
+nl-bak-groep1_basis-0161,gaan,,,"Kijk, dit is gaan.",Groep 1 Basis,toddler,👋,audio/dutch_bak/groep1_basis/0161.mp3
+nl-bak-groep1_basis-0162,doorheen,,,"Kijk, dit is doorheen.",Groep 1 Basis,toddler,⚽,audio/dutch_bak/groep1_basis/0162.mp3
+nl-bak-groep1_basis-0163,doorspoelen,,,"Kijk, dit is doorspoelen.",Groep 1 Basis,toddler,🧼,audio/dutch_bak/groep1_basis/0163.mp3
+nl-bak-groep1_basis-0164,doos,,,"Kijk, dit is doos.",Groep 1 Basis,toddler,✂️,audio/dutch_bak/groep1_basis/0164.mp3
+nl-bak-groep1_basis-0165,dop,,,"Kijk, dit is dop.",Groep 1 Basis,toddler,🎵,audio/dutch_bak/groep1_basis/0165.mp3
+nl-bak-groep1_basis-0166,dorst,,,"Kijk, dit is dorst.",Groep 1 Basis,toddler,🥤,audio/dutch_bak/groep1_basis/0166.mp3
+nl-bak-groep1_basis-0167,douche,,,"Kijk, dit is douche.",Groep 1 Basis,toddler,🧼,audio/dutch_bak/groep1_basis/0167.mp3
+nl-bak-groep1_basis-0168,draad / draadje,,,"Kijk, dit is draad / draadje.",Groep 1 Basis,toddler,✂️,audio/dutch_bak/groep1_basis/0168.mp3
+nl-bak-groep1_basis-0169,draaien,,,"Kijk, dit is draaien.",Groep 1 Basis,toddler,⚽,audio/dutch_bak/groep1_basis/0169.mp3
+nl-bak-groep1_basis-0170,dragen,,,"Kijk, dit is dragen.",Groep 1 Basis,toddler,👕,audio/dutch_bak/groep1_basis/0170.mp3
+nl-bak-groep1_basis-0171,drie,,,"Kijk, dit is drie.",Groep 1 Basis,toddler,🔢,audio/dutch_bak/groep1_basis/0171.mp3
+nl-bak-groep1_basis-0172,driehoek,,,"Kijk, dit is driehoek.",Groep 1 Basis,toddler,🔺,audio/dutch_bak/groep1_basis/0172.mp3
+nl-bak-groep1_basis-0173,drinken,,,"Kijk, dit is drinken.",Groep 1 Basis,toddler,🥤,audio/dutch_bak/groep1_basis/0173.mp3
+nl-bak-groep1_basis-0174,drogen,,,"Kijk, dit is drogen.",Groep 1 Basis,toddler,,audio/dutch_bak/groep1_basis/0174.mp3
+nl-bak-groep1_basis-0175,dromen,,,"Kijk, dit is dromen.",Groep 1 Basis,toddler,🕒,audio/dutch_bak/groep1_basis/0175.mp3
+nl-bak-groep1_basis-0176,droog,,,"Kijk, dit is droog.",Groep 1 Basis,toddler,🧼,audio/dutch_bak/groep1_basis/0176.mp3
+nl-bak-groep1_basis-0177,drop / dropje,,,"Kijk, dit is drop / dropje.",Groep 1 Basis,toddler,,audio/dutch_bak/groep1_basis/0177.mp3
+nl-bak-groep1_basis-0178,druk (niet rustig),,,"Kijk, dit is druk.",Groep 1 Basis,toddler,🚦,audio/dutch_bak/groep1_basis/0178.mp3
+nl-bak-groep1_basis-0179,drukken,,,"Kijk, dit is drukken.",Groep 1 Basis,toddler,🏫,audio/dutch_bak/groep1_basis/0179.mp3
+nl-bak-groep1_basis-0180,duidelijk,,,"Kijk, dit is duidelijk.",Groep 1 Basis,toddler,,audio/dutch_bak/groep1_basis/0180.mp3
+nl-bak-groep1_basis-0181,duim,,,"Kijk, dit is duim.",Groep 1 Basis,toddler,🧍,audio/dutch_bak/groep1_basis/0181.mp3
+nl-bak-groep1_basis-0182,dun,,,"Kijk, dit is dun.",Groep 1 Basis,toddler,,audio/dutch_bak/groep1_basis/0182.mp3
+nl-bak-groep1_basis-0183,duren,,,"Kijk, dit is duren.",Groep 1 Basis,toddler,🕒,audio/dutch_bak/groep1_basis/0183.mp3
+nl-bak-groep1_basis-0184,durven,,,"Kijk, dit is durven.",Groep 1 Basis,toddler,⚽,audio/dutch_bak/groep1_basis/0184.mp3
+nl-bak-groep1_basis-0185,dus,,,"Kijk, dit is dus.",Groep 1 Basis,toddler,🔤,audio/dutch_bak/groep1_basis/0185.mp3
+nl-bak-groep1_basis-0186,duur,,,"Kijk, dit is duur.",Groep 1 Basis,toddler,🛒,audio/dutch_bak/groep1_basis/0186.mp3
+nl-bak-groep1_basis-0187,duwen,,,"Kijk, dit is duwen.",Groep 1 Basis,toddler,🤝,audio/dutch_bak/groep1_basis/0187.mp3
+nl-bak-groep1_basis-0188,echt (heus),,,"Kijk, dit is echt.",Groep 1 Basis,toddler,💬,audio/dutch_bak/groep1_basis/0188.mp3
+nl-bak-groep1_basis-0189,één,,,"Kijk, dit is één.",Groep 1 Basis,toddler,🔢,audio/dutch_bak/groep1_basis/0189.mp3
+nl-bak-groep1_basis-0190,eend,,,"Kijk, dit is eend.",Groep 1 Basis,toddler,🌳,audio/dutch_bak/groep1_basis/0190.mp3
+nl-bak-groep1_basis-0191,eens,,,"Kijk, dit is eens.",Groep 1 Basis,toddler,🤝,audio/dutch_bak/groep1_basis/0191.mp3
+nl-bak-groep1_basis-0192,eerste,,,"Kijk, dit is eerste.",Groep 1 Basis,toddler,⚖️,audio/dutch_bak/groep1_basis/0192.mp3
+nl-bak-groep1_basis-0193,eerst,,,"Kijk, dit is eerst.",Groep 1 Basis,toddler,,audio/dutch_bak/groep1_basis/0193.mp3
+nl-bak-groep1_basis-0194,ei,,,"Kijk, dit is ei.",Groep 1 Basis,toddler,🍽️,audio/dutch_bak/groep1_basis/0194.mp3
+nl-bak-groep1_basis-0195,eigen,,,"Kijk, dit is eigen.",Groep 1 Basis,toddler,🤝,audio/dutch_bak/groep1_basis/0195.mp3
+nl-bak-groep1_basis-0196,eigenlijk,,,"Kijk, dit is eigenlijk.",Groep 1 Basis,toddler,💭,audio/dutch_bak/groep1_basis/0196.mp3
+nl-bak-groep1_basis-0197,eindelijk,,,"Kijk, dit is eindelijk.",Groep 1 Basis,toddler,🕒,audio/dutch_bak/groep1_basis/0197.mp3
+nl-bak-groep1_basis-0198,elastiek,,,"Kijk, dit is elastiek.",Groep 1 Basis,toddler,👕,audio/dutch_bak/groep1_basis/0198.mp3
+nl-bak-groep1_basis-0199,elk,,,"Kijk, dit is elk.",Groep 1 Basis,toddler,🔢,audio/dutch_bak/groep1_basis/0199.mp3
+nl-bak-groep1_basis-0200,elkaar,,,"Kijk, dit is elkaar.",Groep 1 Basis,toddler,🤝,audio/dutch_bak/groep1_basis/0200.mp3
+nl-bak-groep1_basis-0201,emmer,,,"Kijk, dit is emmer.",Groep 1 Basis,toddler,🧹,audio/dutch_bak/groep1_basis/0201.mp3
+nl-bak-groep1_basis-0202,en,,,"Kijk, dit is en.",Groep 1 Basis,toddler,💬,audio/dutch_bak/groep1_basis/0202.mp3
+nl-bak-groep1_basis-0203,eng,,,"Kijk, dit is eng.",Groep 1 Basis,toddler,❤️,audio/dutch_bak/groep1_basis/0203.mp3
+nl-bak-groep1_basis-0204,er,,,"Kijk, dit is er.",Groep 1 Basis,toddler,⚽,audio/dutch_bak/groep1_basis/0204.mp3
+nl-bak-groep1_basis-0205,eruitzien,,,"Kijk, dit is eruitzien.",Groep 1 Basis,toddler,,audio/dutch_bak/groep1_basis/0205.mp3
+nl-bak-groep1_basis-0206,eraan,,,"Kijk, dit is eraan.",Groep 1 Basis,toddler,🌌,audio/dutch_bak/groep1_basis/0206.mp3
+nl-bak-groep1_basis-0207,erbij,,,"Kijk, dit is erbij.",Groep 1 Basis,toddler,🔢,audio/dutch_bak/groep1_basis/0207.mp3
+nl-bak-groep1_basis-0208,erg (heel),,,"Kijk, dit is erg.",Groep 1 Basis,toddler,❤️,audio/dutch_bak/groep1_basis/0208.mp3
+nl-bak-groep1_basis-0209,erg (vervelend),,,"Kijk, dit is erg.",Groep 1 Basis,toddler,❤️,audio/dutch_bak/groep1_basis/0209.mp3
+nl-bak-groep1_basis-0210,ergens,,,"Kijk, dit is ergens.",Groep 1 Basis,toddler,🌌,audio/dutch_bak/groep1_basis/0210.mp3
+nl-bak-groep1_basis-0211,erin,,,"Kijk, dit is erin.",Groep 1 Basis,toddler,⚽,audio/dutch_bak/groep1_basis/0211.mp3
+nl-bak-groep1_basis-0212,erop,,,"Kijk, dit is erop.",Groep 1 Basis,toddler,,audio/dutch_bak/groep1_basis/0212.mp3
+nl-bak-groep1_basis-0213,eruit,,,"Kijk, dit is eruit.",Groep 1 Basis,toddler,,audio/dutch_bak/groep1_basis/0213.mp3
+nl-bak-groep1_basis-0214,ervan,,,"Kijk, dit is ervan.",Groep 1 Basis,toddler,,audio/dutch_bak/groep1_basis/0214.mp3
+nl-bak-groep1_basis-0215,eten,,,"Kijk, dit is eten.",Groep 1 Basis,toddler,🍽️,audio/dutch_bak/groep1_basis/0215.mp3
+nl-bak-groep1_basis-0216,even (tijd),,,"Kijk, dit is even.",Groep 1 Basis,toddler,🕒,audio/dutch_bak/groep1_basis/0216.mp3
+nl-bak-groep1_basis-0217,even groot,,,"Kijk, dit is even groot.",Groep 1 Basis,toddler,⚖️,audio/dutch_bak/groep1_basis/0217.mp3
+nl-bak-groep1_basis-0218,even klein,,,"Kijk, dit is even klein.",Groep 1 Basis,toddler,⚖️,audio/dutch_bak/groep1_basis/0218.mp3
+nl-bak-groep1_basis-0219,even veel,,,"Kijk, dit is even veel.",Groep 1 Basis,toddler,,audio/dutch_bak/groep1_basis/0219.mp3
+nl-bak-groep1_basis-0220,feest,,,"Kijk, dit is feest.",Groep 1 Basis,toddler,,audio/dutch_bak/groep1_basis/0220.mp3
+nl-bak-groep1_basis-0221,fiets,,,"Kijk, dit is fiets.",Groep 1 Basis,toddler,⚽,audio/dutch_bak/groep1_basis/0221.mp3
+nl-bak-groep1_basis-0222,fietsen,,,"Kijk, dit is fietsen.",Groep 1 Basis,toddler,⚽,audio/dutch_bak/groep1_basis/0222.mp3
+nl-bak-groep1_basis-0223,fijn,,,"Kijk, dit is fijn.",Groep 1 Basis,toddler,❤️,audio/dutch_bak/groep1_basis/0223.mp3
+nl-bak-groep1_basis-0224,film,,,"Kijk, dit is film.",Groep 1 Basis,toddler,🎡,audio/dutch_bak/groep1_basis/0224.mp3
+nl-bak-groep1_basis-0225,fles,,,"Kijk, dit is fles.",Groep 1 Basis,toddler,🥤,audio/dutch_bak/groep1_basis/0225.mp3
+nl-bak-groep1_basis-0226,fluisteren,,,"Kijk, dit is fluisteren.",Groep 1 Basis,toddler,,audio/dutch_bak/groep1_basis/0226.mp3
+nl-bak-groep1_basis-0227,fluit,,,"Kijk, dit is fluit.",Groep 1 Basis,toddler,🎵,audio/dutch_bak/groep1_basis/0227.mp3
+nl-bak-groep1_basis-0228,fluiten,,,"Kijk, dit is fluiten.",Groep 1 Basis,toddler,🎵,audio/dutch_bak/groep1_basis/0228.mp3
+nl-bak-groep1_basis-0229,foto,,,"Kijk, dit is foto.",Groep 1 Basis,toddler,👨‍👩‍👧‍👦,audio/dutch_bak/groep1_basis/0229.mp3
+nl-bak-groep1_basis-0230,fout,,,"Kijk, dit is fout.",Groep 1 Basis,toddler,🧸,audio/dutch_bak/groep1_basis/0230.mp3
+nl-bak-groep1_basis-0231,friet / frietjes,,,"Kijk, dit is friet / frietjes.",Groep 1 Basis,toddler,,audio/dutch_bak/groep1_basis/0231.mp3
+nl-bak-groep1_basis-0232,gaan (naar),,,"Kijk, dit is gaan.",Groep 1 Basis,toddler,👋,audio/dutch_bak/groep1_basis/0232.mp3
+nl-bak-groep1_basis-0233,gang,,,"Kijk, dit is gang.",Groep 1 Basis,toddler,🏫,audio/dutch_bak/groep1_basis/0233.mp3
+nl-bak-groep1_basis-0234,garage,,,"Kijk, dit is garage.",Groep 1 Basis,toddler,🏠,audio/dutch_bak/groep1_basis/0234.mp3
+nl-bak-groep1_basis-0235,gat,,,"Kijk, dit is gat.",Groep 1 Basis,toddler,,audio/dutch_bak/groep1_basis/0235.mp3
+nl-bak-groep1_basis-0236,gauw,,,"Kijk, dit is gauw.",Groep 1 Basis,toddler,🕒,audio/dutch_bak/groep1_basis/0236.mp3
+nl-bak-groep1_basis-0237,gebeuren,,,"Kijk, dit is gebeuren.",Groep 1 Basis,toddler,,audio/dutch_bak/groep1_basis/0237.mp3
+nl-bak-groep1_basis-0238,gebruiken,,,"Kijk, dit is gebruiken.",Groep 1 Basis,toddler,🏃,audio/dutch_bak/groep1_basis/0238.mp3
+nl-bak-groep1_basis-0239,geel,,,"Kijk, dit is geel.",Groep 1 Basis,toddler,🎨,audio/dutch_bak/groep1_basis/0239.mp3
+nl-bak-groep1_basis-0240,geen,,,"Kijk, dit is geen.",Groep 1 Basis,toddler,🔢,audio/dutch_bak/groep1_basis/0240.mp3
+nl-bak-groep1_basis-0241,geit,,,"Kijk, dit is geit.",Groep 1 Basis,toddler,🚜,audio/dutch_bak/groep1_basis/0241.mp3
+nl-bak-groep1_basis-0242,gek,,,"Kijk, dit is gek.",Groep 1 Basis,toddler,❤️,audio/dutch_bak/groep1_basis/0242.mp3
+nl-bak-groep1_basis-0243,geld,,,"Kijk, dit is geld.",Groep 1 Basis,toddler,🛒,audio/dutch_bak/groep1_basis/0243.mp3
+nl-bak-groep1_basis-0244,geloven (aannemen),,,"Kijk, dit is geloven.",Groep 1 Basis,toddler,💭,audio/dutch_bak/groep1_basis/0244.mp3
+nl-bak-groep1_basis-0245,geluid,,,"Kijk, dit is geluid.",Groep 1 Basis,toddler,🎵,audio/dutch_bak/groep1_basis/0245.mp3
+nl-bak-groep1_basis-0246,gelukkig,,,"Kijk, dit is gelukkig.",Groep 1 Basis,toddler,❤️,audio/dutch_bak/groep1_basis/0246.mp3
+nl-bak-groep1_basis-0247,(ge)makkelijk,,,"Kijk, dit is makkelijk.",Groep 1 Basis,toddler,💭,audio/dutch_bak/groep1_basis/0247.mp3
+nl-bak-groep1_basis-0248,genoeg,,,"Kijk, dit is genoeg.",Groep 1 Basis,toddler,,audio/dutch_bak/groep1_basis/0248.mp3
+nl-bak-groep1_basis-0249,gevaarlijk,,,"Kijk, dit is gevaarlijk.",Groep 1 Basis,toddler,⚽,audio/dutch_bak/groep1_basis/0249.mp3
+nl-bak-groep1_basis-0250,geven,,,"Kijk, dit is geven.",Groep 1 Basis,toddler,🤝,audio/dutch_bak/groep1_basis/0250.mp3
+nl-bak-groep1_basis-0251,gewoon,,,"Kijk, dit is gewoon.",Groep 1 Basis,toddler,❤️,audio/dutch_bak/groep1_basis/0251.mp3
+nl-bak-groep1_basis-0252,gezellig,,,"Kijk, dit is gezellig.",Groep 1 Basis,toddler,🤝,audio/dutch_bak/groep1_basis/0252.mp3
+nl-bak-groep1_basis-0253,gezicht (hoofd),,,"Kijk, dit is gezicht.",Groep 1 Basis,toddler,⚖️,audio/dutch_bak/groep1_basis/0253.mp3
+nl-bak-groep1_basis-0254,gieter,,,"Kijk, dit is gieter.",Groep 1 Basis,toddler,🏫,audio/dutch_bak/groep1_basis/0254.mp3
+nl-bak-groep1_basis-0255,giraf,,,"Kijk, dit is giraf.",Groep 1 Basis,toddler,🦁,audio/dutch_bak/groep1_basis/0255.mp3
+nl-bak-groep1_basis-0256,gisteren,,,"Kijk, dit is gisteren.",Groep 1 Basis,toddler,⭕,audio/dutch_bak/groep1_basis/0256.mp3
+nl-bak-groep1_basis-0257,glas (drinkglas),,,"Kijk, dit is glas.",Groep 1 Basis,toddler,🥤,audio/dutch_bak/groep1_basis/0257.mp3
+nl-bak-groep1_basis-0258,glijbaan,,,"Kijk, dit is glijbaan.",Groep 1 Basis,toddler,,audio/dutch_bak/groep1_basis/0258.mp3
+nl-bak-groep1_basis-0259,glijden,,,"Kijk, dit is glijden.",Groep 1 Basis,toddler,🌦️,audio/dutch_bak/groep1_basis/0259.mp3
+nl-bak-groep1_basis-0260,goed - beter - best,,,"Kijk, dit is goed - beter - best.",Groep 1 Basis,toddler,,audio/dutch_bak/groep1_basis/0260.mp3
+nl-bak-groep1_basis-0261,goedkoop,,,"Kijk, dit is goedkoop.",Groep 1 Basis,toddler,🛒,audio/dutch_bak/groep1_basis/0261.mp3
+nl-bak-groep1_basis-0262,goed zo!,,,"Kijk, dit is goed zo!.",Groep 1 Basis,toddler,🧸,audio/dutch_bak/groep1_basis/0262.mp3
+nl-bak-groep1_basis-0263,gooien,,,"Kijk, dit is gooien.",Groep 1 Basis,toddler,⚽,audio/dutch_bak/groep1_basis/0263.mp3
+nl-bak-groep1_basis-0264,gordijn,,,"Kijk, dit is gordijn.",Groep 1 Basis,toddler,🏠,audio/dutch_bak/groep1_basis/0264.mp3
+nl-bak-groep1_basis-0265,goud,,,"Kijk, dit is goud.",Groep 1 Basis,toddler,🎨,audio/dutch_bak/groep1_basis/0265.mp3
+nl-bak-groep1_basis-0266,graag - liever - liefst,,,"Kijk, dit is graag - liever - liefst.",Groep 1 Basis,toddler,,audio/dutch_bak/groep1_basis/0266.mp3
+nl-bak-groep1_basis-0267,grap,,,"Kijk, dit is grap.",Groep 1 Basis,toddler,🤝,audio/dutch_bak/groep1_basis/0267.mp3
+nl-bak-groep1_basis-0268,gras,,,"Kijk, dit is gras.",Groep 1 Basis,toddler,🌦️,audio/dutch_bak/groep1_basis/0268.mp3
+nl-bak-groep1_basis-0269,grijs,,,"Kijk, dit is grijs.",Groep 1 Basis,toddler,🎨,audio/dutch_bak/groep1_basis/0269.mp3
+nl-bak-groep1_basis-0270,groeien,,,"Kijk, dit is groeien.",Groep 1 Basis,toddler,🌦️,audio/dutch_bak/groep1_basis/0270.mp3
+nl-bak-groep1_basis-0271,groen,,,"Kijk, dit is groen.",Groep 1 Basis,toddler,🎨,audio/dutch_bak/groep1_basis/0271.mp3
+nl-bak-groep1_basis-0272,groep,,,"Kijk, dit is groep.",Groep 1 Basis,toddler,🏫,audio/dutch_bak/groep1_basis/0272.mp3
+nl-bak-groep1_basis-0273,grond (bodem),,,"Kijk, dit is grond.",Groep 1 Basis,toddler,⚽,audio/dutch_bak/groep1_basis/0273.mp3
+nl-bak-groep1_basis-0274,groot,,,"Kijk, dit is groot.",Groep 1 Basis,toddler,,audio/dutch_bak/groep1_basis/0274.mp3
+nl-bak-groep1_basis-0275,haakje,,,"Kijk, dit is haakje.",Groep 1 Basis,toddler,🏫,audio/dutch_bak/groep1_basis/0275.mp3
+nl-bak-groep1_basis-0276,haan,,,"Kijk, dit is haan.",Groep 1 Basis,toddler,🚜,audio/dutch_bak/groep1_basis/0276.mp3
+nl-bak-groep1_basis-0277,haar (bez.vnw),,,"Kijk, dit is haar.",Groep 1 Basis,toddler,🤝,audio/dutch_bak/groep1_basis/0277.mp3
+nl-bak-groep1_basis-0278,haar (pers.vnw),,,"Kijk, dit is haar.",Groep 1 Basis,toddler,🤝,audio/dutch_bak/groep1_basis/0278.mp3
+nl-bak-groep1_basis-0279,haar / haren,,,"Kijk, dit is haar / haren.",Groep 1 Basis,toddler,👕,audio/dutch_bak/groep1_basis/0279.mp3
+nl-bak-groep1_basis-0280,hai / hoi,,,"Kijk, dit is hai / hoi.",Groep 1 Basis,toddler,,audio/dutch_bak/groep1_basis/0280.mp3
+nl-bak-groep1_basis-0281,halen,,,"Kijk, dit is halen.",Groep 1 Basis,toddler,🤝,audio/dutch_bak/groep1_basis/0281.mp3
+nl-bak-groep1_basis-0282,half,,,"Kijk, dit is half.",Groep 1 Basis,toddler,🔢,audio/dutch_bak/groep1_basis/0282.mp3
+nl-bak-groep1_basis-0283,hallo,,,"Kijk, dit is hallo.",Groep 1 Basis,toddler,👋,audio/dutch_bak/groep1_basis/0283.mp3
+nl-bak-groep1_basis-0284,hand,,,"Kijk, dit is hand.",Groep 1 Basis,toddler,🧍,audio/dutch_bak/groep1_basis/0284.mp3
+nl-bak-groep1_basis-0285,handdoek,,,"Kijk, dit is handdoek.",Groep 1 Basis,toddler,🧼,audio/dutch_bak/groep1_basis/0285.mp3
+nl-bak-groep1_basis-0286,hangen (ergens aan),,,"Kijk, dit is hangen.",Groep 1 Basis,toddler,🙏,audio/dutch_bak/groep1_basis/0286.mp3
+nl-bak-groep1_basis-0287,hap / hapje,,,"Kijk, dit is hap / hapje.",Groep 1 Basis,toddler,🍽️,audio/dutch_bak/groep1_basis/0287.mp3
+nl-bak-groep1_basis-0288,happen,,,"Kijk, dit is happen.",Groep 1 Basis,toddler,🍽️,audio/dutch_bak/groep1_basis/0288.mp3
+nl-bak-groep1_basis-0289,hard (voelen),,,"Kijk, dit is hard.",Groep 1 Basis,toddler,👀,audio/dutch_bak/groep1_basis/0289.mp3
+nl-bak-groep1_basis-0290,hard (roepen - slaan),,,"Kijk, dit is hard.",Groep 1 Basis,toddler,👀,audio/dutch_bak/groep1_basis/0290.mp3
+nl-bak-groep1_basis-0291,hard (snel),,,"Kijk, dit is hard.",Groep 1 Basis,toddler,🕒,audio/dutch_bak/groep1_basis/0291.mp3
+nl-bak-groep1_basis-0292,hebben,,,"Kijk, dit is hebben.",Groep 1 Basis,toddler,🤝,audio/dutch_bak/groep1_basis/0292.mp3
+nl-bak-groep1_basis-0293,helpen (bijstaan),,,"Kijk, dit is helpen.",Groep 1 Basis,toddler,🙏,audio/dutch_bak/groep1_basis/0293.mp3
+nl-bak-groep1_basis-0294,heel (erg),,,"Kijk, dit is heel.",Groep 1 Basis,toddler,⚖️,audio/dutch_bak/groep1_basis/0294.mp3
+nl-bak-groep1_basis-0295,heel (volledig),,,"Kijk, dit is heel.",Groep 1 Basis,toddler,🔢,audio/dutch_bak/groep1_basis/0295.mp3
+nl-bak-groep1_basis-0296,heen,,,"Kijk, dit is heen.",Groep 1 Basis,toddler,🧭,audio/dutch_bak/groep1_basis/0296.mp3
+nl-bak-groep1_basis-0297,heen en weer,,,"Kijk, dit is heen en weer.",Groep 1 Basis,toddler,⚽,audio/dutch_bak/groep1_basis/0297.mp3
+nl-bak-groep1_basis-0298,heerlijk,,,"Kijk, dit is heerlijk.",Groep 1 Basis,toddler,❤️,audio/dutch_bak/groep1_basis/0298.mp3
+nl-bak-groep1_basis-0299,heet,,,"Kijk, dit is heet.",Groep 1 Basis,toddler,🧼,audio/dutch_bak/groep1_basis/0299.mp3
+nl-bak-groep1_basis-0300,hek,,,"Kijk, dit is hek.",Groep 1 Basis,toddler,🏠,audio/dutch_bak/groep1_basis/0300.mp3
+nl-bak-groep1_basis-0301,heleboel,,,"Kijk, dit is heleboel.",Groep 1 Basis,toddler,🔢,audio/dutch_bak/groep1_basis/0301.mp3
+nl-bak-groep1_basis-0302,helemaal,,,"Kijk, dit is helemaal.",Groep 1 Basis,toddler,🔢,audio/dutch_bak/groep1_basis/0302.mp3
+nl-bak-groep1_basis-0303,helpen,,,"Kijk, dit is helpen.",Groep 1 Basis,toddler,🙏,audio/dutch_bak/groep1_basis/0303.mp3
+nl-bak-groep1_basis-0304,hem,,,"Kijk, dit is hem.",Groep 1 Basis,toddler,🤝,audio/dutch_bak/groep1_basis/0304.mp3
+nl-bak-groep1_basis-0305,hemd,,,"Kijk, dit is hemd.",Groep 1 Basis,toddler,👕,audio/dutch_bak/groep1_basis/0305.mp3
+nl-bak-groep1_basis-0306,hen (pers.vnw),,,"Kijk, dit is hen.",Groep 1 Basis,toddler,🤝,audio/dutch_bak/groep1_basis/0306.mp3
+nl-bak-groep1_basis-0307,herfst,,,"Kijk, dit is herfst.",Groep 1 Basis,toddler,🌦️,audio/dutch_bak/groep1_basis/0307.mp3
+nl-bak-groep1_basis-0308,hert,,,"Kijk, dit is hert.",Groep 1 Basis,toddler,🚜,audio/dutch_bak/groep1_basis/0308.mp3
+nl-bak-groep1_basis-0309,het klopt,,,"Kijk, dit is het klopt.",Groep 1 Basis,toddler,🏃,audio/dutch_bak/groep1_basis/0309.mp3
+nl-bak-groep1_basis-0310,het regent,,,"Kijk, dit is het regent.",Groep 1 Basis,toddler,🌦️,audio/dutch_bak/groep1_basis/0310.mp3
+nl-bak-groep1_basis-0311,het sneeuwt,,,"Kijk, dit is het sneeuwt.",Groep 1 Basis,toddler,🌦️,audio/dutch_bak/groep1_basis/0311.mp3
+nl-bak-groep1_basis-0312,het waait,,,"Kijk, dit is het waait.",Groep 1 Basis,toddler,🌦️,audio/dutch_bak/groep1_basis/0312.mp3
+nl-bak-groep1_basis-0313,heten,,,"Kijk, dit is heten.",Groep 1 Basis,toddler,👋,audio/dutch_bak/groep1_basis/0313.mp3
+nl-bak-groep1_basis-0314,hetzelfde,,,"Kijk, dit is hetzelfde.",Groep 1 Basis,toddler,⚖️,audio/dutch_bak/groep1_basis/0314.mp3
+nl-bak-groep1_basis-0315,hier,,,"Kijk, dit is hier.",Groep 1 Basis,toddler,🌌,audio/dutch_bak/groep1_basis/0315.mp3
+nl-bak-groep1_basis-0316,hij / ie,,,"Kijk, dit is hij / ie.",Groep 1 Basis,toddler,🤝,audio/dutch_bak/groep1_basis/0316.mp3
+nl-bak-groep1_basis-0317,hijskraan,,,"Kijk, dit is hijskraan.",Groep 1 Basis,toddler,🚦,audio/dutch_bak/groep1_basis/0317.mp3
+nl-bak-groep1_basis-0318,hoe,,,"Kijk, dit is hoe.",Groep 1 Basis,toddler,❓,audio/dutch_bak/groep1_basis/0318.mp3
+nl-bak-groep1_basis-0319,hoed,,,"Kijk, dit is hoed.",Groep 1 Basis,toddler,👕,audio/dutch_bak/groep1_basis/0319.mp3
+nl-bak-groep1_basis-0320,hoek,,,"Kijk, dit is hoek.",Groep 1 Basis,toddler,🏫,audio/dutch_bak/groep1_basis/0320.mp3
+nl-bak-groep1_basis-0321,hoera,,,"Kijk, dit is hoera.",Groep 1 Basis,toddler,🎂,audio/dutch_bak/groep1_basis/0321.mp3
+nl-bak-groep1_basis-0322,hoesten,,,"Kijk, dit is hoesten.",Groep 1 Basis,toddler,🤒,audio/dutch_bak/groep1_basis/0322.mp3
+nl-bak-groep1_basis-0323,hoeveel,,,"Kijk, dit is hoeveel.",Groep 1 Basis,toddler,🔢,audio/dutch_bak/groep1_basis/0323.mp3
+nl-bak-groep1_basis-0324,hoeven,,,"Kijk, dit is hoeven.",Groep 1 Basis,toddler,📚,audio/dutch_bak/groep1_basis/0324.mp3
+nl-bak-groep1_basis-0325,hok,,,"Kijk, dit is hok.",Groep 1 Basis,toddler,🐾,audio/dutch_bak/groep1_basis/0325.mp3
+nl-bak-groep1_basis-0326,hol (znw),,,"Kijk, dit is hol.",Groep 1 Basis,toddler,🐾,audio/dutch_bak/groep1_basis/0326.mp3
+nl-bak-groep1_basis-0327,hollen,,,"Kijk, dit is hollen.",Groep 1 Basis,toddler,⚽,audio/dutch_bak/groep1_basis/0327.mp3
+nl-bak-groep1_basis-0328,hond,,,"Kijk, dit is hond.",Groep 1 Basis,toddler,🐾,audio/dutch_bak/groep1_basis/0328.mp3
+nl-bak-groep1_basis-0329,hoofd,,,"Kijk, dit is hoofd.",Groep 1 Basis,toddler,🧍,audio/dutch_bak/groep1_basis/0329.mp3
+nl-bak-groep1_basis-0330,hoog,,,"Kijk, dit is hoog.",Groep 1 Basis,toddler,⚽,audio/dutch_bak/groep1_basis/0330.mp3
+nl-bak-groep1_basis-0331,hoor (tussenwoord),,,"Kijk, dit is hoor.",Groep 1 Basis,toddler,,audio/dutch_bak/groep1_basis/0331.mp3
+nl-bak-groep1_basis-0332,horen (luisteren),,,"Kijk, dit is horen.",Groep 1 Basis,toddler,🙏,audio/dutch_bak/groep1_basis/0332.mp3
+nl-bak-groep1_basis-0333,horen bij,,,"Kijk, dit is horen bij.",Groep 1 Basis,toddler,🤝,audio/dutch_bak/groep1_basis/0333.mp3
+nl-bak-groep1_basis-0334,houden (hebben),,,"Kijk, dit is houden.",Groep 1 Basis,toddler,,audio/dutch_bak/groep1_basis/0334.mp3
+nl-bak-groep1_basis-0335,houden van,,,"Kijk, dit is houden van.",Groep 1 Basis,toddler,🤝,audio/dutch_bak/groep1_basis/0335.mp3
+nl-bak-groep1_basis-0336,hout,,,"Kijk, dit is hout.",Groep 1 Basis,toddler,✂️,audio/dutch_bak/groep1_basis/0336.mp3
+nl-bak-groep1_basis-0337,huilen,,,"Kijk, dit is huilen.",Groep 1 Basis,toddler,❤️,audio/dutch_bak/groep1_basis/0337.mp3
+nl-bak-groep1_basis-0338,huis,,,"Kijk, dit is huis.",Groep 1 Basis,toddler,🏠,audio/dutch_bak/groep1_basis/0338.mp3
+nl-bak-groep1_basis-0339,hun,,,"Kijk, dit is hun.",Groep 1 Basis,toddler,🤝,audio/dutch_bak/groep1_basis/0339.mp3
+nl-bak-groep1_basis-0340,hut,,,"Kijk, dit is hut.",Groep 1 Basis,toddler,⚽,audio/dutch_bak/groep1_basis/0340.mp3
+nl-bak-groep1_basis-0341,idee,,,"Kijk, dit is idee.",Groep 1 Basis,toddler,💭,audio/dutch_bak/groep1_basis/0341.mp3
+nl-bak-groep1_basis-0342,ieder,,,"Kijk, dit is ieder.",Groep 1 Basis,toddler,🤝,audio/dutch_bak/groep1_basis/0342.mp3
+nl-bak-groep1_basis-0343,iedereen,,,"Kijk, dit is iedereen.",Groep 1 Basis,toddler,🤝,audio/dutch_bak/groep1_basis/0343.mp3
+nl-bak-groep1_basis-0344,iemand,,,"Kijk, dit is iemand.",Groep 1 Basis,toddler,🤝,audio/dutch_bak/groep1_basis/0344.mp3
+nl-bak-groep1_basis-0345,iets (ding),,,"Kijk, dit is iets.",Groep 1 Basis,toddler,,audio/dutch_bak/groep1_basis/0345.mp3
+nl-bak-groep1_basis-0346,iets (een beetje),,,"Kijk, dit is iets.",Groep 1 Basis,toddler,,audio/dutch_bak/groep1_basis/0346.mp3
+nl-bak-groep1_basis-0347,ijs (winter),,,"Kijk, dit is ijs.",Groep 1 Basis,toddler,🌦️,audio/dutch_bak/groep1_basis/0347.mp3
+nl-bak-groep1_basis-0348,ijsje,,,"Kijk, dit is ijsje.",Groep 1 Basis,toddler,🍬,audio/dutch_bak/groep1_basis/0348.mp3
+nl-bak-groep1_basis-0349,ik,,,"Kijk, dit is ik.",Groep 1 Basis,toddler,🤝,audio/dutch_bak/groep1_basis/0349.mp3
+nl-bak-groep1_basis-0350,in (plaats),,,"Kijk, dit is in.",Groep 1 Basis,toddler,⚽,audio/dutch_bak/groep1_basis/0350.mp3
+nl-bak-groep1_basis-0351,in (tijd),,,"Kijk, dit is in.",Groep 1 Basis,toddler,⚽,audio/dutch_bak/groep1_basis/0351.mp3
+nl-bak-groep1_basis-0352,is,,,"Kijk, dit is is.",Groep 1 Basis,toddler,,audio/dutch_bak/groep1_basis/0352.mp3
+nl-bak-groep1_basis-0353,ja,,,"Kijk, dit is ja.",Groep 1 Basis,toddler,,audio/dutch_bak/groep1_basis/0353.mp3
+nl-bak-groep1_basis-0354,jaar,,,"Kijk, dit is jaar.",Groep 1 Basis,toddler,⭕,audio/dutch_bak/groep1_basis/0354.mp3
+nl-bak-groep1_basis-0355,jammer,,,"Kijk, dit is jammer.",Groep 1 Basis,toddler,🧸,audio/dutch_bak/groep1_basis/0355.mp3
+nl-bak-groep1_basis-0356,jarig,,,"Kijk, dit is jarig.",Groep 1 Basis,toddler,🎂,audio/dutch_bak/groep1_basis/0356.mp3
+nl-bak-groep1_basis-0357,jas,,,"Kijk, dit is jas.",Groep 1 Basis,toddler,👕,audio/dutch_bak/groep1_basis/0357.mp3
+nl-bak-groep1_basis-0358,jawel,,,"Kijk, dit is jawel.",Groep 1 Basis,toddler,,audio/dutch_bak/groep1_basis/0358.mp3
+nl-bak-groep1_basis-0359,jij / je,,,"Kijk, dit is jij / je.",Groep 1 Basis,toddler,🤝,audio/dutch_bak/groep1_basis/0359.mp3
+nl-bak-groep1_basis-0360,je / jouw,,,"Kijk, dit is je / jouw.",Groep 1 Basis,toddler,🤝,audio/dutch_bak/groep1_basis/0360.mp3
+nl-bak-groep1_basis-0361,jong,,,"Kijk, dit is jong.",Groep 1 Basis,toddler,🐾,audio/dutch_bak/groep1_basis/0361.mp3
+nl-bak-groep1_basis-0362,jongen,,,"Kijk, dit is jongen.",Groep 1 Basis,toddler,👨‍👩‍👧‍👦,audio/dutch_bak/groep1_basis/0362.mp3
+nl-bak-groep1_basis-0363,jou,,,"Kijk, dit is jou.",Groep 1 Basis,toddler,🤝,audio/dutch_bak/groep1_basis/0363.mp3
+nl-bak-groep1_basis-0364,juf(frouw),,,"Kijk, dit is juf.",Groep 1 Basis,toddler,👋,audio/dutch_bak/groep1_basis/0364.mp3
+nl-bak-groep1_basis-0365,jullie,,,"Kijk, dit is jullie.",Groep 1 Basis,toddler,🤝,audio/dutch_bak/groep1_basis/0365.mp3
+nl-bak-groep1_basis-0366,jurk,,,"Kijk, dit is jurk.",Groep 1 Basis,toddler,👕,audio/dutch_bak/groep1_basis/0366.mp3
+nl-bak-groep1_basis-0367,kaars / kaarsje,,,"Kijk, dit is kaars / kaarsje.",Groep 1 Basis,toddler,🎂,audio/dutch_bak/groep1_basis/0367.mp3
+nl-bak-groep1_basis-0368,kaart / kaartje,,,"Kijk, dit is kaart / kaartje.",Groep 1 Basis,toddler,,audio/dutch_bak/groep1_basis/0368.mp3
+nl-bak-groep1_basis-0369,kaas,,,"Kijk, dit is kaas.",Groep 1 Basis,toddler,🍽️,audio/dutch_bak/groep1_basis/0369.mp3
+nl-bak-groep1_basis-0370,kabouter,,,"Kijk, dit is kabouter.",Groep 1 Basis,toddler,🧚,audio/dutch_bak/groep1_basis/0370.mp3
+nl-bak-groep1_basis-0371,kachel,,,"Kijk, dit is kachel.",Groep 1 Basis,toddler,🏠,audio/dutch_bak/groep1_basis/0371.mp3
+nl-bak-groep1_basis-0372,kam,,,"Kijk, dit is kam.",Groep 1 Basis,toddler,👕,audio/dutch_bak/groep1_basis/0372.mp3
+nl-bak-groep1_basis-0373,kamer,,,"Kijk, dit is kamer.",Groep 1 Basis,toddler,🏠,audio/dutch_bak/groep1_basis/0373.mp3
+nl-bak-groep1_basis-0374,kammen,,,"Kijk, dit is kammen.",Groep 1 Basis,toddler,👕,audio/dutch_bak/groep1_basis/0374.mp3
+nl-bak-groep1_basis-0375,kant (rand),,,"Kijk, dit is kant.",Groep 1 Basis,toddler,⚽,audio/dutch_bak/groep1_basis/0375.mp3
+nl-bak-groep1_basis-0376,kant (richting),,,"Kijk, dit is kant.",Groep 1 Basis,toddler,⚽,audio/dutch_bak/groep1_basis/0376.mp3
+nl-bak-groep1_basis-0377,kapot,,,"Kijk, dit is kapot.",Groep 1 Basis,toddler,🧸,audio/dutch_bak/groep1_basis/0377.mp3
+nl-bak-groep1_basis-0378,kapotmaken,,,"Kijk, dit is kapotmaken.",Groep 1 Basis,toddler,🧸,audio/dutch_bak/groep1_basis/0378.mp3
+nl-bak-groep1_basis-0379,kapper,,,"Kijk, dit is kapper.",Groep 1 Basis,toddler,👕,audio/dutch_bak/groep1_basis/0379.mp3
+nl-bak-groep1_basis-0380,kapstok,,,"Kijk, dit is kapstok.",Groep 1 Basis,toddler,🏫,audio/dutch_bak/groep1_basis/0380.mp3
+nl-bak-groep1_basis-0381,kar,,,"Kijk, dit is kar.",Groep 1 Basis,toddler,⚽,audio/dutch_bak/groep1_basis/0381.mp3
+nl-bak-groep1_basis-0382,kast,,,"Kijk, dit is kast.",Groep 1 Basis,toddler,🏫,audio/dutch_bak/groep1_basis/0382.mp3
+nl-bak-groep1_basis-0383,kat,,,"Kijk, dit is kat.",Groep 1 Basis,toddler,🐾,audio/dutch_bak/groep1_basis/0383.mp3
+nl-bak-groep1_basis-0384,kauwgom,,,"Kijk, dit is kauwgom.",Groep 1 Basis,toddler,🍬,audio/dutch_bak/groep1_basis/0384.mp3
+nl-bak-groep1_basis-0385,keel,,,"Kijk, dit is keel.",Groep 1 Basis,toddler,🧍,audio/dutch_bak/groep1_basis/0385.mp3
+nl-bak-groep1_basis-0386,keer,,,"Kijk, dit is keer.",Groep 1 Basis,toddler,🔢,audio/dutch_bak/groep1_basis/0386.mp3
+nl-bak-groep1_basis-0387,kennen,,,"Kijk, dit is kennen.",Groep 1 Basis,toddler,🤝,audio/dutch_bak/groep1_basis/0387.mp3
+nl-bak-groep1_basis-0388,ketting,,,"Kijk, dit is ketting.",Groep 1 Basis,toddler,🎨,audio/dutch_bak/groep1_basis/0388.mp3
+nl-bak-groep1_basis-0389,keuken,,,"Kijk, dit is keuken.",Groep 1 Basis,toddler,🏠,audio/dutch_bak/groep1_basis/0389.mp3
+nl-bak-groep1_basis-0390,keurig,,,"Kijk, dit is keurig.",Groep 1 Basis,toddler,🧸,audio/dutch_bak/groep1_basis/0390.mp3
+nl-bak-groep1_basis-0391,kiepen,,,"Kijk, dit is kiepen.",Groep 1 Basis,toddler,⚽,audio/dutch_bak/groep1_basis/0391.mp3
+nl-bak-groep1_basis-0392,kietelen,,,"Kijk, dit is kietelen.",Groep 1 Basis,toddler,🤝,audio/dutch_bak/groep1_basis/0392.mp3
+nl-bak-groep1_basis-0393,kiezen,,,"Kijk, dit is kiezen.",Groep 1 Basis,toddler,⭕,audio/dutch_bak/groep1_basis/0393.mp3
+nl-bak-groep1_basis-0394,kijken,,,"Kijk, dit is kijken.",Groep 1 Basis,toddler,👀,audio/dutch_bak/groep1_basis/0394.mp3
+nl-bak-groep1_basis-0395,kikker,,,"Kijk, dit is kikker.",Groep 1 Basis,toddler,🌳,audio/dutch_bak/groep1_basis/0395.mp3
+nl-bak-groep1_basis-0396,kind,,,"Kijk, dit is kind.",Groep 1 Basis,toddler,👨‍👩‍👧‍👦,audio/dutch_bak/groep1_basis/0396.mp3
+nl-bak-groep1_basis-0397,kip,,,"Kijk, dit is kip.",Groep 1 Basis,toddler,🍽️,audio/dutch_bak/groep1_basis/0397.mp3
+nl-bak-groep1_basis-0398,kist,,,"Kijk, dit is kist.",Groep 1 Basis,toddler,🏫,audio/dutch_bak/groep1_basis/0398.mp3
+nl-bak-groep1_basis-0399,klaar,,,"Kijk, dit is klaar.",Groep 1 Basis,toddler,🧸,audio/dutch_bak/groep1_basis/0399.mp3
+nl-bak-groep1_basis-0400,klap,,,"Kijk, dit is klap.",Groep 1 Basis,toddler,🤝,audio/dutch_bak/groep1_basis/0400.mp3
+nl-bak-groep1_basis-0401,klappen,,,"Kijk, dit is klappen.",Groep 1 Basis,toddler,🎵,audio/dutch_bak/groep1_basis/0401.mp3
+nl-bak-groep1_basis-0402,klas,,,"Kijk, dit is klas.",Groep 1 Basis,toddler,🏫,audio/dutch_bak/groep1_basis/0402.mp3
+nl-bak-groep1_basis-0403,kleed,,,"Kijk, dit is kleed.",Groep 1 Basis,toddler,🏫,audio/dutch_bak/groep1_basis/0403.mp3
+nl-bak-groep1_basis-0404,klei,,,"Kijk, dit is klei.",Groep 1 Basis,toddler,✂️,audio/dutch_bak/groep1_basis/0404.mp3
+nl-bak-groep1_basis-0405,kleien,,,"Kijk, dit is kleien.",Groep 1 Basis,toddler,✂️,audio/dutch_bak/groep1_basis/0405.mp3
+nl-bak-groep1_basis-0406,klein,,,"Kijk, dit is klein.",Groep 1 Basis,toddler,,audio/dutch_bak/groep1_basis/0406.mp3
+nl-bak-groep1_basis-0407,kleren,,,"Kijk, dit is kleren.",Groep 1 Basis,toddler,👕,audio/dutch_bak/groep1_basis/0407.mp3
+nl-bak-groep1_basis-0408,kleur,,,"Kijk, dit is kleur.",Groep 1 Basis,toddler,🎨,audio/dutch_bak/groep1_basis/0408.mp3
+nl-bak-groep1_basis-0409,kleuren (ww),,,"Kijk, dit is kleuren.",Groep 1 Basis,toddler,🎨,audio/dutch_bak/groep1_basis/0409.mp3
+nl-bak-groep1_basis-0410,klimmen,,,"Kijk, dit is klimmen.",Groep 1 Basis,toddler,⚽,audio/dutch_bak/groep1_basis/0410.mp3
+nl-bak-groep1_basis-0411,klinken,,,"Kijk, dit is klinken.",Groep 1 Basis,toddler,🎵,audio/dutch_bak/groep1_basis/0411.mp3
+nl-bak-groep1_basis-0412,klok,,,"Kijk, dit is klok.",Groep 1 Basis,toddler,🕒,audio/dutch_bak/groep1_basis/0412.mp3
+nl-bak-groep1_basis-0413,kloppen (aankloppen),,,"Kijk, dit is kloppen.",Groep 1 Basis,toddler,🏫,audio/dutch_bak/groep1_basis/0413.mp3
+nl-bak-groep1_basis-0414,knap,,,"Kijk, dit is knap.",Groep 1 Basis,toddler,💬,audio/dutch_bak/groep1_basis/0414.mp3
+nl-bak-groep1_basis-0415,knie,,,"Kijk, dit is knie.",Groep 1 Basis,toddler,🧍,audio/dutch_bak/groep1_basis/0415.mp3
+nl-bak-groep1_basis-0416,knijpen,,,"Kijk, dit is knijpen.",Groep 1 Basis,toddler,🤝,audio/dutch_bak/groep1_basis/0416.mp3
+nl-bak-groep1_basis-0417,knikken,,,"Kijk, dit is knikken.",Groep 1 Basis,toddler,💬,audio/dutch_bak/groep1_basis/0417.mp3
+nl-bak-groep1_basis-0418,knikker,,,"Kijk, dit is knikker.",Groep 1 Basis,toddler,⚽,audio/dutch_bak/groep1_basis/0418.mp3
+nl-bak-groep1_basis-0419,knippen,,,"Kijk, dit is knippen.",Groep 1 Basis,toddler,✂️,audio/dutch_bak/groep1_basis/0419.mp3
+nl-bak-groep1_basis-0420,knoeien,,,"Kijk, dit is knoeien.",Groep 1 Basis,toddler,🍳,audio/dutch_bak/groep1_basis/0420.mp3
+nl-bak-groep1_basis-0421,knoop (jas),,,"Kijk, dit is knoop.",Groep 1 Basis,toddler,👕,audio/dutch_bak/groep1_basis/0421.mp3
+nl-bak-groep1_basis-0422,knoop (veter),,,"Kijk, dit is knoop.",Groep 1 Basis,toddler,👕,audio/dutch_bak/groep1_basis/0422.mp3
+nl-bak-groep1_basis-0423,knop / knopje,,,"Kijk, dit is knop / knopje.",Groep 1 Basis,toddler,🏫,audio/dutch_bak/groep1_basis/0423.mp3
+nl-bak-groep1_basis-0424,koe,,,"Kijk, dit is koe.",Groep 1 Basis,toddler,🚜,audio/dutch_bak/groep1_basis/0424.mp3
+nl-bak-groep1_basis-0425,koek / koekje,,,"Kijk, dit is koek / koekje.",Groep 1 Basis,toddler,,audio/dutch_bak/groep1_basis/0425.mp3
+nl-bak-groep1_basis-0426,koelkast,,,"Kijk, dit is koelkast.",Groep 1 Basis,toddler,🏠,audio/dutch_bak/groep1_basis/0426.mp3
+nl-bak-groep1_basis-0427,koffie,,,"Kijk, dit is koffie.",Groep 1 Basis,toddler,🥤,audio/dutch_bak/groep1_basis/0427.mp3
+nl-bak-groep1_basis-0428,koken,,,"Kijk, dit is koken.",Groep 1 Basis,toddler,🍽️,audio/dutch_bak/groep1_basis/0428.mp3
+nl-bak-groep1_basis-0429,komen,,,"Kijk, dit is komen.",Groep 1 Basis,toddler,👋,audio/dutch_bak/groep1_basis/0429.mp3
+nl-bak-groep1_basis-0430,konijn,,,"Kijk, dit is konijn.",Groep 1 Basis,toddler,🐾,audio/dutch_bak/groep1_basis/0430.mp3
+nl-bak-groep1_basis-0431,koning,,,"Kijk, dit is koning.",Groep 1 Basis,toddler,🧚,audio/dutch_bak/groep1_basis/0431.mp3
+nl-bak-groep1_basis-0432,koningin,,,"Kijk, dit is koningin.",Groep 1 Basis,toddler,🧚,audio/dutch_bak/groep1_basis/0432.mp3
+nl-bak-groep1_basis-0433,kop (van dier),,,"Kijk, dit is kop.",Groep 1 Basis,toddler,🐾,audio/dutch_bak/groep1_basis/0433.mp3
+nl-bak-groep1_basis-0434,kop / kopje,,,"Kijk, dit is kop / kopje.",Groep 1 Basis,toddler,🥤,audio/dutch_bak/groep1_basis/0434.mp3
+nl-bak-groep1_basis-0435,kopen,,,"Kijk, dit is kopen.",Groep 1 Basis,toddler,🛒,audio/dutch_bak/groep1_basis/0435.mp3
+nl-bak-groep1_basis-0436,kort,,,"Kijk, dit is kort.",Groep 1 Basis,toddler,,audio/dutch_bak/groep1_basis/0436.mp3
+nl-bak-groep1_basis-0437,koud,,,"Kijk, dit is koud.",Groep 1 Basis,toddler,🧼,audio/dutch_bak/groep1_basis/0437.mp3
+nl-bak-groep1_basis-0438,kraal,,,"Kijk, dit is kraal.",Groep 1 Basis,toddler,✂️,audio/dutch_bak/groep1_basis/0438.mp3
+nl-bak-groep1_basis-0439,kraan,,,"Kijk, dit is kraan.",Groep 1 Basis,toddler,🧼,audio/dutch_bak/groep1_basis/0439.mp3
+nl-bak-groep1_basis-0440,krant,,,"Kijk, dit is krant.",Groep 1 Basis,toddler,🏠,audio/dutch_bak/groep1_basis/0440.mp3
+nl-bak-groep1_basis-0441,krassen,,,"Kijk, dit is krassen.",Groep 1 Basis,toddler,🎨,audio/dutch_bak/groep1_basis/0441.mp3
+nl-bak-groep1_basis-0442,kriebelen,,,"Kijk, dit is kriebelen.",Groep 1 Basis,toddler,🤝,audio/dutch_bak/groep1_basis/0442.mp3
+nl-bak-groep1_basis-0443,krijgen,,,"Kijk, dit is krijgen.",Groep 1 Basis,toddler,🎂,audio/dutch_bak/groep1_basis/0443.mp3
+nl-bak-groep1_basis-0444,krijtje,,,"Kijk, dit is krijtje.",Groep 1 Basis,toddler,🎨,audio/dutch_bak/groep1_basis/0444.mp3
+nl-bak-groep1_basis-0445,kring,,,"Kijk, dit is kring.",Groep 1 Basis,toddler,⭕,audio/dutch_bak/groep1_basis/0445.mp3
+nl-bak-groep1_basis-0446,krokodil,,,"Kijk, dit is krokodil.",Groep 1 Basis,toddler,🦁,audio/dutch_bak/groep1_basis/0446.mp3
+nl-bak-groep1_basis-0447,kruipen,,,"Kijk, dit is kruipen.",Groep 1 Basis,toddler,⚽,audio/dutch_bak/groep1_basis/0447.mp3
+nl-bak-groep1_basis-0448,kuiken,,,"Kijk, dit is kuiken.",Groep 1 Basis,toddler,🚜,audio/dutch_bak/groep1_basis/0448.mp3
+nl-bak-groep1_basis-0449,kunnen,,,"Kijk, dit is kunnen.",Groep 1 Basis,toddler,📚,audio/dutch_bak/groep1_basis/0449.mp3
+nl-bak-groep1_basis-0450,kus / kusje,,,"Kijk, dit is kus / kusje.",Groep 1 Basis,toddler,👋,audio/dutch_bak/groep1_basis/0450.mp3
+nl-bak-groep1_basis-0451,kussen (znw),,,"Kijk, dit is kussen.",Groep 1 Basis,toddler,🤝,audio/dutch_bak/groep1_basis/0451.mp3
+nl-bak-groep1_basis-0452,kwast,,,"Kijk, dit is kwast.",Groep 1 Basis,toddler,,audio/dutch_bak/groep1_basis/0452.mp3
+nl-bak-groep1_basis-0453,kwijt,,,"Kijk, dit is kwijt.",Groep 1 Basis,toddler,🧸,audio/dutch_bak/groep1_basis/0453.mp3
+nl-bak-groep1_basis-0454,laars / laarzen,,,"Kijk, dit is laars / laarzen.",Groep 1 Basis,toddler,👕,audio/dutch_bak/groep1_basis/0454.mp3
+nl-bak-groep1_basis-0455,laat,,,"Kijk, dit is laat.",Groep 1 Basis,toddler,👋,audio/dutch_bak/groep1_basis/0455.mp3
+nl-bak-groep1_basis-0456,laatst,,,"Kijk, dit is laatst.",Groep 1 Basis,toddler,🕒,audio/dutch_bak/groep1_basis/0456.mp3
+nl-bak-groep1_basis-0457,lachen,,,"Kijk, dit is lachen.",Groep 1 Basis,toddler,🤝,audio/dutch_bak/groep1_basis/0457.mp3
+nl-bak-groep1_basis-0458,lam / lammetje,,,"Kijk, dit is lam / lammetje.",Groep 1 Basis,toddler,,audio/dutch_bak/groep1_basis/0458.mp3
+nl-bak-groep1_basis-0459,lamp / lampje,,,"Kijk, dit is lamp / lampje.",Groep 1 Basis,toddler,🏫,audio/dutch_bak/groep1_basis/0459.mp3
+nl-bak-groep1_basis-0460,land,,,"Kijk, dit is land.",Groep 1 Basis,toddler,🌿,audio/dutch_bak/groep1_basis/0460.mp3
+nl-bak-groep1_basis-0461,lang,,,"Kijk, dit is lang.",Groep 1 Basis,toddler,,audio/dutch_bak/groep1_basis/0461.mp3
+nl-bak-groep1_basis-0462,langs,,,"Kijk, dit is langs.",Groep 1 Basis,toddler,🧭,audio/dutch_bak/groep1_basis/0462.mp3
+nl-bak-groep1_basis-0463,langzaam,,,"Kijk, dit is langzaam.",Groep 1 Basis,toddler,⚽,audio/dutch_bak/groep1_basis/0463.mp3
+nl-bak-groep1_basis-0464,laten,,,"Kijk, dit is laten.",Groep 1 Basis,toddler,,audio/dutch_bak/groep1_basis/0464.mp3
+nl-bak-groep1_basis-0465,later,,,"Kijk, dit is later.",Groep 1 Basis,toddler,🕒,audio/dutch_bak/groep1_basis/0465.mp3
+nl-bak-groep1_basis-0466,lawaai,,,"Kijk, dit is lawaai.",Groep 1 Basis,toddler,🎵,audio/dutch_bak/groep1_basis/0466.mp3
+nl-bak-groep1_basis-0467,leeg,,,"Kijk, dit is leeg.",Groep 1 Basis,toddler,,audio/dutch_bak/groep1_basis/0467.mp3
+nl-bak-groep1_basis-0468,leeuw,,,"Kijk, dit is leeuw.",Groep 1 Basis,toddler,🦁,audio/dutch_bak/groep1_basis/0468.mp3
+nl-bak-groep1_basis-0469,leggen (neerleggen),,,"Kijk, dit is leggen.",Groep 1 Basis,toddler,🐾,audio/dutch_bak/groep1_basis/0469.mp3
+nl-bak-groep1_basis-0470,lego,,,"Kijk, dit is lego.",Groep 1 Basis,toddler,🧸,audio/dutch_bak/groep1_basis/0470.mp3
+nl-bak-groep1_basis-0471,lekker,,,"Kijk, dit is lekker.",Groep 1 Basis,toddler,😋,audio/dutch_bak/groep1_basis/0471.mp3
+nl-bak-groep1_basis-0472,lekkers,,,"Kijk, dit is lekkers.",Groep 1 Basis,toddler,🍬,audio/dutch_bak/groep1_basis/0472.mp3
+nl-bak-groep1_basis-0473,lepel,,,"Kijk, dit is lepel.",Groep 1 Basis,toddler,🍽️,audio/dutch_bak/groep1_basis/0473.mp3
+nl-bak-groep1_basis-0474,letter,,,"Kijk, dit is letter.",Groep 1 Basis,toddler,📖,audio/dutch_bak/groep1_basis/0474.mp3
+nl-bak-groep1_basis-0475,lente,,,"Kijk, dit is lente.",Groep 1 Basis,toddler,🌦️,audio/dutch_bak/groep1_basis/0475.mp3
+nl-bak-groep1_basis-0476,leren (iets),,,"Kijk, dit is leren.",Groep 1 Basis,toddler,🏫,audio/dutch_bak/groep1_basis/0476.mp3
+nl-bak-groep1_basis-0477,leuk,,,"Kijk, dit is leuk.",Groep 1 Basis,toddler,❤️,audio/dutch_bak/groep1_basis/0477.mp3
+nl-bak-groep1_basis-0478,lezen,,,"Kijk, dit is lezen.",Groep 1 Basis,toddler,✍️,audio/dutch_bak/groep1_basis/0478.mp3
+nl-bak-groep1_basis-0479,licht / lichtje,,,"Kijk, dit is licht / lichtje.",Groep 1 Basis,toddler,🏫,audio/dutch_bak/groep1_basis/0479.mp3
+nl-bak-groep1_basis-0480,liedje,,,"Kijk, dit is liedje.",Groep 1 Basis,toddler,🎵,audio/dutch_bak/groep1_basis/0480.mp3
+nl-bak-groep1_basis-0481,lief,,,"Kijk, dit is lief.",Groep 1 Basis,toddler,❤️,audio/dutch_bak/groep1_basis/0481.mp3
+nl-bak-groep1_basis-0482,liggen (horizontaal),,,"Kijk, dit is liggen.",Groep 1 Basis,toddler,⚽,audio/dutch_bak/groep1_basis/0482.mp3
+nl-bak-groep1_basis-0483,liggen (bevinden),,,"Kijk, dit is liggen.",Groep 1 Basis,toddler,⚽,audio/dutch_bak/groep1_basis/0483.mp3
+nl-bak-groep1_basis-0484,lijken op,,,"Kijk, dit is lijken op.",Groep 1 Basis,toddler,🤝,audio/dutch_bak/groep1_basis/0484.mp3
+nl-bak-groep1_basis-0485,lijm,,,"Kijk, dit is lijm.",Groep 1 Basis,toddler,✂️,audio/dutch_bak/groep1_basis/0485.mp3
+nl-bak-groep1_basis-0486,lijn,,,"Kijk, dit is lijn.",Groep 1 Basis,toddler,🔺,audio/dutch_bak/groep1_basis/0486.mp3
+nl-bak-groep1_basis-0487,likken,,,"Kijk, dit is likken.",Groep 1 Basis,toddler,🍬,audio/dutch_bak/groep1_basis/0487.mp3
+nl-bak-groep1_basis-0488,limonade,,,"Kijk, dit is limonade.",Groep 1 Basis,toddler,🥤,audio/dutch_bak/groep1_basis/0488.mp3
+nl-bak-groep1_basis-0489,lip,,,"Kijk, dit is lip.",Groep 1 Basis,toddler,🧍,audio/dutch_bak/groep1_basis/0489.mp3
+nl-bak-groep1_basis-0490,lolly,,,"Kijk, dit is lolly.",Groep 1 Basis,toddler,🍬,audio/dutch_bak/groep1_basis/0490.mp3
+nl-bak-groep1_basis-0491,lopen,,,"Kijk, dit is lopen.",Groep 1 Basis,toddler,🧼,audio/dutch_bak/groep1_basis/0491.mp3
+nl-bak-groep1_basis-0492,los,,,"Kijk, dit is los.",Groep 1 Basis,toddler,👕,audio/dutch_bak/groep1_basis/0492.mp3
+nl-bak-groep1_basis-0493,loslaten,,,"Kijk, dit is loslaten.",Groep 1 Basis,toddler,⚽,audio/dutch_bak/groep1_basis/0493.mp3
+nl-bak-groep1_basis-0494,lucht,,,"Kijk, dit is lucht.",Groep 1 Basis,toddler,🧍,audio/dutch_bak/groep1_basis/0494.mp3
+nl-bak-groep1_basis-0495,luier,,,"Kijk, dit is luier.",Groep 1 Basis,toddler,🧼,audio/dutch_bak/groep1_basis/0495.mp3
+nl-bak-groep1_basis-0496,luisteren,,,"Kijk, dit is luisteren.",Groep 1 Basis,toddler,🤝,audio/dutch_bak/groep1_basis/0496.mp3
+nl-bak-groep1_basis-0497,lukken / het lukt,,,"Kijk, dit is lukken / het lukt.",Groep 1 Basis,toddler,🧸,audio/dutch_bak/groep1_basis/0497.mp3
+nl-bak-groep1_basis-0498,lusten,,,"Kijk, dit is lusten.",Groep 1 Basis,toddler,😋,audio/dutch_bak/groep1_basis/0498.mp3
+nl-bak-groep1_basis-0499,maan,,,"Kijk, dit is maan.",Groep 1 Basis,toddler,🕒,audio/dutch_bak/groep1_basis/0499.mp3
+nl-bak-groep1_basis-0500,maar (doch),,,"Kijk, dit is maar.",Groep 1 Basis,toddler,🔤,audio/dutch_bak/groep1_basis/0500.mp3
+nl-bak-groep1_basis-0501,maken (vervaardigen),,,"Kijk, dit is maken.",Groep 1 Basis,toddler,✂️,audio/dutch_bak/groep1_basis/0501.mp3
+nl-bak-groep1_basis-0502,mama / ma / mam,,,"Kijk, dit is mama / ma / mam.",Groep 1 Basis,toddler,👋,audio/dutch_bak/groep1_basis/0502.mp3
+nl-bak-groep1_basis-0503,man,,,"Kijk, dit is man.",Groep 1 Basis,toddler,👨‍👩‍👧‍👦,audio/dutch_bak/groep1_basis/0503.mp3
+nl-bak-groep1_basis-0504,mand,,,"Kijk, dit is mand.",Groep 1 Basis,toddler,🏫,audio/dutch_bak/groep1_basis/0504.mp3
+nl-bak-groep1_basis-0505,meedoen,,,"Kijk, dit is meedoen.",Groep 1 Basis,toddler,🤝,audio/dutch_bak/groep1_basis/0505.mp3
+nl-bak-groep1_basis-0506,meegaan,,,"Kijk, dit is meegaan.",Groep 1 Basis,toddler,👋,audio/dutch_bak/groep1_basis/0506.mp3
+nl-bak-groep1_basis-0507,meisje,,,"Kijk, dit is meisje.",Groep 1 Basis,toddler,👨‍👩‍👧‍👦,audio/dutch_bak/groep1_basis/0507.mp3
+nl-bak-groep1_basis-0508,melk,,,"Kijk, dit is melk.",Groep 1 Basis,toddler,🥤,audio/dutch_bak/groep1_basis/0508.mp3
+nl-bak-groep1_basis-0509,meneer,,,"Kijk, dit is meneer.",Groep 1 Basis,toddler,🤝,audio/dutch_bak/groep1_basis/0509.mp3
+nl-bak-groep1_basis-0510,mens,,,"Kijk, dit is mens.",Groep 1 Basis,toddler,👨‍👩‍👧‍👦,audio/dutch_bak/groep1_basis/0510.mp3
+nl-bak-groep1_basis-0511,merken,,,"Kijk, dit is merken.",Groep 1 Basis,toddler,💬,audio/dutch_bak/groep1_basis/0511.mp3
+nl-bak-groep1_basis-0512,mes,,,"Kijk, dit is mes.",Groep 1 Basis,toddler,🍽️,audio/dutch_bak/groep1_basis/0512.mp3
+nl-bak-groep1_basis-0513,met,,,"Kijk, dit is met.",Groep 1 Basis,toddler,🤝,audio/dutch_bak/groep1_basis/0513.mp3
+nl-bak-groep1_basis-0514,meteen,,,"Kijk, dit is meteen.",Groep 1 Basis,toddler,🕒,audio/dutch_bak/groep1_basis/0514.mp3
+nl-bak-groep1_basis-0515,mevrouw,,,"Kijk, dit is mevrouw.",Groep 1 Basis,toddler,🤝,audio/dutch_bak/groep1_basis/0515.mp3
+nl-bak-groep1_basis-0516,middag,,,"Kijk, dit is middag.",Groep 1 Basis,toddler,⭕,audio/dutch_bak/groep1_basis/0516.mp3
+nl-bak-groep1_basis-0517,mij,,,"Kijk, dit is mij.",Groep 1 Basis,toddler,🤝,audio/dutch_bak/groep1_basis/0517.mp3
+nl-bak-groep1_basis-0518,mijn,,,"Kijk, dit is mijn.",Groep 1 Basis,toddler,🤝,audio/dutch_bak/groep1_basis/0518.mp3
+nl-bak-groep1_basis-0519,mis,,,"Kijk, dit is mis.",Groep 1 Basis,toddler,⚽,audio/dutch_bak/groep1_basis/0519.mp3
+nl-bak-groep1_basis-0520,misschien,,,"Kijk, dit is misschien.",Groep 1 Basis,toddler,💭,audio/dutch_bak/groep1_basis/0520.mp3
+nl-bak-groep1_basis-0521,moe,,,"Kijk, dit is moe.",Groep 1 Basis,toddler,🕒,audio/dutch_bak/groep1_basis/0521.mp3
+nl-bak-groep1_basis-0522,moeder,,,"Kijk, dit is moeder.",Groep 1 Basis,toddler,👋,audio/dutch_bak/groep1_basis/0522.mp3
+nl-bak-groep1_basis-0523,moeilijk,,,"Kijk, dit is moeilijk.",Groep 1 Basis,toddler,💭,audio/dutch_bak/groep1_basis/0523.mp3
+nl-bak-groep1_basis-0524,moeten,,,"Kijk, dit is moeten.",Groep 1 Basis,toddler,📚,audio/dutch_bak/groep1_basis/0524.mp3
+nl-bak-groep1_basis-0525,mogen,,,"Kijk, dit is mogen.",Groep 1 Basis,toddler,📚,audio/dutch_bak/groep1_basis/0525.mp3
+nl-bak-groep1_basis-0526,mol,,,"Kijk, dit is mol.",Groep 1 Basis,toddler,🌳,audio/dutch_bak/groep1_basis/0526.mp3
+nl-bak-groep1_basis-0527,mond,,,"Kijk, dit is mond.",Groep 1 Basis,toddler,🧍,audio/dutch_bak/groep1_basis/0527.mp3
+nl-bak-groep1_basis-0528,monster,,,"Kijk, dit is monster.",Groep 1 Basis,toddler,🧚,audio/dutch_bak/groep1_basis/0528.mp3
+nl-bak-groep1_basis-0529,mooi,,,"Kijk, dit is mooi.",Groep 1 Basis,toddler,💬,audio/dutch_bak/groep1_basis/0529.mp3
+nl-bak-groep1_basis-0530,morgen (ochtend),,,"Kijk, dit is morgen.",Groep 1 Basis,toddler,⭕,audio/dutch_bak/groep1_basis/0530.mp3
+nl-bak-groep1_basis-0531,morgen,,,"Kijk, dit is morgen.",Groep 1 Basis,toddler,⭕,audio/dutch_bak/groep1_basis/0531.mp3
+nl-bak-groep1_basis-0532,motor,,,"Kijk, dit is motor.",Groep 1 Basis,toddler,🧸,audio/dutch_bak/groep1_basis/0532.mp3
+nl-bak-groep1_basis-0533,muis,,,"Kijk, dit is muis.",Groep 1 Basis,toddler,🌳,audio/dutch_bak/groep1_basis/0533.mp3
+nl-bak-groep1_basis-0534,muts,,,"Kijk, dit is muts.",Groep 1 Basis,toddler,👕,audio/dutch_bak/groep1_basis/0534.mp3
+nl-bak-groep1_basis-0535,muur,,,"Kijk, dit is muur.",Groep 1 Basis,toddler,🏫,audio/dutch_bak/groep1_basis/0535.mp3
+nl-bak-groep1_basis-0536,muziek,,,"Kijk, dit is muziek.",Groep 1 Basis,toddler,🎵,audio/dutch_bak/groep1_basis/0536.mp3
+nl-bak-groep1_basis-0537,na (tijd),,,"Kijk, dit is na.",Groep 1 Basis,toddler,⚖️,audio/dutch_bak/groep1_basis/0537.mp3
+nl-bak-groep1_basis-0538,naam,,,"Kijk, dit is naam.",Groep 1 Basis,toddler,👋,audio/dutch_bak/groep1_basis/0538.mp3
+nl-bak-groep1_basis-0539,naar (richting),,,"Kijk, dit is naar.",Groep 1 Basis,toddler,❤️,audio/dutch_bak/groep1_basis/0539.mp3
+nl-bak-groep1_basis-0540,naartoe,,,"Kijk, dit is naartoe.",Groep 1 Basis,toddler,🧭,audio/dutch_bak/groep1_basis/0540.mp3
+nl-bak-groep1_basis-0541,naast,,,"Kijk, dit is naast.",Groep 1 Basis,toddler,⭕,audio/dutch_bak/groep1_basis/0541.mp3
+nl-bak-groep1_basis-0542,nacht,,,"Kijk, dit is nacht.",Groep 1 Basis,toddler,🕒,audio/dutch_bak/groep1_basis/0542.mp3
+nl-bak-groep1_basis-0543,nadenken,,,"Kijk, dit is nadenken.",Groep 1 Basis,toddler,💭,audio/dutch_bak/groep1_basis/0543.mp3
+nl-bak-groep1_basis-0544,nagel,,,"Kijk, dit is nagel.",Groep 1 Basis,toddler,,audio/dutch_bak/groep1_basis/0544.mp3
+nl-bak-groep1_basis-0545,nat,,,"Kijk, dit is nat.",Groep 1 Basis,toddler,🧼,audio/dutch_bak/groep1_basis/0545.mp3
+nl-bak-groep1_basis-0546,natuurlijk,,,"Kijk, dit is natuurlijk.",Groep 1 Basis,toddler,💭,audio/dutch_bak/groep1_basis/0546.mp3
+nl-bak-groep1_basis-0547,nee,,,"Kijk, dit is nee.",Groep 1 Basis,toddler,💬,audio/dutch_bak/groep1_basis/0547.mp3
+nl-bak-groep1_basis-0548,neerleggen,,,"Kijk, dit is neerleggen.",Groep 1 Basis,toddler,🌌,audio/dutch_bak/groep1_basis/0548.mp3
+nl-bak-groep1_basis-0549,neerzetten,,,"Kijk, dit is neerzetten.",Groep 1 Basis,toddler,🌌,audio/dutch_bak/groep1_basis/0549.mp3
+nl-bak-groep1_basis-0550,nek,,,"Kijk, dit is nek.",Groep 1 Basis,toddler,🧍,audio/dutch_bak/groep1_basis/0550.mp3
+nl-bak-groep1_basis-0551,nemen,,,"Kijk, dit is nemen.",Groep 1 Basis,toddler,🤝,audio/dutch_bak/groep1_basis/0551.mp3
+nl-bak-groep1_basis-0552,nest,,,"Kijk, dit is nest.",Groep 1 Basis,toddler,,audio/dutch_bak/groep1_basis/0552.mp3
+nl-bak-groep1_basis-0553,netjes,,,"Kijk, dit is netjes.",Groep 1 Basis,toddler,✂️,audio/dutch_bak/groep1_basis/0553.mp3
+nl-bak-groep1_basis-0554,neus,,,"Kijk, dit is neus.",Groep 1 Basis,toddler,👀,audio/dutch_bak/groep1_basis/0554.mp3
+nl-bak-groep1_basis-0555,niemand,,,"Kijk, dit is niemand.",Groep 1 Basis,toddler,🔢,audio/dutch_bak/groep1_basis/0555.mp3
+nl-bak-groep1_basis-0556,niet,,,"Kijk, dit is niet.",Groep 1 Basis,toddler,,audio/dutch_bak/groep1_basis/0556.mp3
+nl-bak-groep1_basis-0557,niets / niks,,,"Kijk, dit is niets / niks.",Groep 1 Basis,toddler,,audio/dutch_bak/groep1_basis/0557.mp3
+nl-bak-groep1_basis-0558,nieuw,,,"Kijk, dit is nieuw.",Groep 1 Basis,toddler,🛒,audio/dutch_bak/groep1_basis/0558.mp3
+nl-bak-groep1_basis-0559,nodig hebben / zijn,,,"Kijk, dit is nodig hebben / zijn.",Groep 1 Basis,toddler,📚,audio/dutch_bak/groep1_basis/0559.mp3
+nl-bak-groep1_basis-0560,noemen,,,"Kijk, dit is noemen.",Groep 1 Basis,toddler,💬,audio/dutch_bak/groep1_basis/0560.mp3
+nl-bak-groep1_basis-0561,nog (steeds),,,"Kijk, dit is nog.",Groep 1 Basis,toddler,🕒,audio/dutch_bak/groep1_basis/0561.mp3
+nl-bak-groep1_basis-0562,nooit,,,"Kijk, dit is nooit.",Groep 1 Basis,toddler,🕒,audio/dutch_bak/groep1_basis/0562.mp3
+nl-bak-groep1_basis-0563,noot / nootje,,,"Kijk, dit is noot / nootje.",Groep 1 Basis,toddler,,audio/dutch_bak/groep1_basis/0563.mp3
+nl-bak-groep1_basis-0564,nou / nu,,,"Kijk, dit is nou / nu.",Groep 1 Basis,toddler,,audio/dutch_bak/groep1_basis/0564.mp3
+nl-bak-groep1_basis-0565,nummer,,,"Kijk, dit is nummer.",Groep 1 Basis,toddler,🔢,audio/dutch_bak/groep1_basis/0565.mp3
+nl-bak-groep1_basis-0566,of,,,"Kijk, dit is of.",Groep 1 Basis,toddler,🔤,audio/dutch_bak/groep1_basis/0566.mp3
+nl-bak-groep1_basis-0567,ok (okee),,,"Kijk, dit is ok.",Groep 1 Basis,toddler,🤝,audio/dutch_bak/groep1_basis/0567.mp3
+nl-bak-groep1_basis-0568,olifant,,,"Kijk, dit is olifant.",Groep 1 Basis,toddler,🦁,audio/dutch_bak/groep1_basis/0568.mp3
+nl-bak-groep1_basis-0569,om te,,,"Kijk, dit is om te.",Groep 1 Basis,toddler,,audio/dutch_bak/groep1_basis/0569.mp3
+nl-bak-groep1_basis-0570,om de beurt,,,"Kijk, dit is om de beurt.",Groep 1 Basis,toddler,🤝,audio/dutch_bak/groep1_basis/0570.mp3
+nl-bak-groep1_basis-0571,oma,,,"Kijk, dit is oma.",Groep 1 Basis,toddler,👨‍👩‍👧‍👦,audio/dutch_bak/groep1_basis/0571.mp3
+nl-bak-groep1_basis-0572,omdat,,,"Kijk, dit is omdat.",Groep 1 Basis,toddler,🔤,audio/dutch_bak/groep1_basis/0572.mp3
+nl-bak-groep1_basis-0573,omdraaien,,,"Kijk, dit is omdraaien.",Groep 1 Basis,toddler,⚽,audio/dutch_bak/groep1_basis/0573.mp3
+nl-bak-groep1_basis-0574,omgooien,,,"Kijk, dit is omgooien.",Groep 1 Basis,toddler,,audio/dutch_bak/groep1_basis/0574.mp3
+nl-bak-groep1_basis-0575,omhoog,,,"Kijk, dit is omhoog.",Groep 1 Basis,toddler,⚽,audio/dutch_bak/groep1_basis/0575.mp3
+nl-bak-groep1_basis-0576,omvallen,,,"Kijk, dit is omvallen.",Groep 1 Basis,toddler,⚽,audio/dutch_bak/groep1_basis/0576.mp3
+nl-bak-groep1_basis-0577,onder (beneden),,,"Kijk, dit is onder.",Groep 1 Basis,toddler,📐,audio/dutch_bak/groep1_basis/0577.mp3
+nl-bak-groep1_basis-0578,onderbroek,,,"Kijk, dit is onderbroek.",Groep 1 Basis,toddler,👕,audio/dutch_bak/groep1_basis/0578.mp3
+nl-bak-groep1_basis-0579,onderin,,,"Kijk, dit is onderin.",Groep 1 Basis,toddler,🌌,audio/dutch_bak/groep1_basis/0579.mp3
+nl-bak-groep1_basis-0580,ons,,,"Kijk, dit is ons.",Groep 1 Basis,toddler,🤝,audio/dutch_bak/groep1_basis/0580.mp3
+nl-bak-groep1_basis-0581,oog,,,"Kijk, dit is oog.",Groep 1 Basis,toddler,👀,audio/dutch_bak/groep1_basis/0581.mp3
+nl-bak-groep1_basis-0582,ook,,,"Kijk, dit is ook.",Groep 1 Basis,toddler,🔤,audio/dutch_bak/groep1_basis/0582.mp3
+nl-bak-groep1_basis-0583,oom,,,"Kijk, dit is oom.",Groep 1 Basis,toddler,👨‍👩‍👧‍👦,audio/dutch_bak/groep1_basis/0583.mp3
+nl-bak-groep1_basis-0584,oor,,,"Kijk, dit is oor.",Groep 1 Basis,toddler,👀,audio/dutch_bak/groep1_basis/0584.mp3
+nl-bak-groep1_basis-0585,op (het is op),,,"Kijk, dit is op.",Groep 1 Basis,toddler,🕒,audio/dutch_bak/groep1_basis/0585.mp3
+nl-bak-groep1_basis-0586,op (voorz. plaats),,,"Kijk, dit is op.",Groep 1 Basis,toddler,🕒,audio/dutch_bak/groep1_basis/0586.mp3
+nl-bak-groep1_basis-0587,op en neer,,,"Kijk, dit is op en neer.",Groep 1 Basis,toddler,⚽,audio/dutch_bak/groep1_basis/0587.mp3
+nl-bak-groep1_basis-0588,opa,,,"Kijk, dit is opa.",Groep 1 Basis,toddler,👨‍👩‍👧‍👦,audio/dutch_bak/groep1_basis/0588.mp3
+nl-bak-groep1_basis-0589,opbellen,,,"Kijk, dit is opbellen.",Groep 1 Basis,toddler,,audio/dutch_bak/groep1_basis/0589.mp3
+nl-bak-groep1_basis-0590,opdrinken,,,"Kijk, dit is opdrinken.",Groep 1 Basis,toddler,🥤,audio/dutch_bak/groep1_basis/0590.mp3
+nl-bak-groep1_basis-0591,opeens,,,"Kijk, dit is opeens.",Groep 1 Basis,toddler,🕒,audio/dutch_bak/groep1_basis/0591.mp3
+nl-bak-groep1_basis-0592,open,,,"Kijk, dit is open.",Groep 1 Basis,toddler,,audio/dutch_bak/groep1_basis/0592.mp3
+nl-bak-groep1_basis-0593,openmaken,,,"Kijk, dit is openmaken.",Groep 1 Basis,toddler,,audio/dutch_bak/groep1_basis/0593.mp3
+nl-bak-groep1_basis-0594,opeten,,,"Kijk, dit is opeten.",Groep 1 Basis,toddler,🍽️,audio/dutch_bak/groep1_basis/0594.mp3
+nl-bak-groep1_basis-0595,ophangen,,,"Kijk, dit is ophangen.",Groep 1 Basis,toddler,🏫,audio/dutch_bak/groep1_basis/0595.mp3
+nl-bak-groep1_basis-0596,ophouden,,,"Kijk, dit is ophouden.",Groep 1 Basis,toddler,🤝,audio/dutch_bak/groep1_basis/0596.mp3
+nl-bak-groep1_basis-0597,opletten,,,"Kijk, dit is opletten.",Groep 1 Basis,toddler,💬,audio/dutch_bak/groep1_basis/0597.mp3
+nl-bak-groep1_basis-0598,opruimen,,,"Kijk, dit is opruimen.",Groep 1 Basis,toddler,🏫,audio/dutch_bak/groep1_basis/0598.mp3
+nl-bak-groep1_basis-0599,opsteken,,,"Kijk, dit is opsteken.",Groep 1 Basis,toddler,⭕,audio/dutch_bak/groep1_basis/0599.mp3
+nl-bak-groep1_basis-0600,opzetten (van muts),,,"Kijk, dit is opzetten.",Groep 1 Basis,toddler,✈️,audio/dutch_bak/groep1_basis/0600.mp3
+nl-bak-groep1_basis-0601,opzij,,,"Kijk, dit is opzij.",Groep 1 Basis,toddler,🌌,audio/dutch_bak/groep1_basis/0601.mp3
+nl-bak-groep1_basis-0602,op z’n kop,,,"Kijk, dit is op z’n kop.",Groep 1 Basis,toddler,⚽,audio/dutch_bak/groep1_basis/0602.mp3
+nl-bak-groep1_basis-0603,oud (jong),,,"Kijk, dit is oud.",Groep 1 Basis,toddler,⚖️,audio/dutch_bak/groep1_basis/0603.mp3
+nl-bak-groep1_basis-0604,over,,,"Kijk, dit is over.",Groep 1 Basis,toddler,👨‍👩‍👧‍👦,audio/dutch_bak/groep1_basis/0604.mp3
+nl-bak-groep1_basis-0605,overal,,,"Kijk, dit is overal.",Groep 1 Basis,toddler,🌌,audio/dutch_bak/groep1_basis/0605.mp3
+nl-bak-groep1_basis-0606,overgeven (spugen),,,"Kijk, dit is overgeven.",Groep 1 Basis,toddler,,audio/dutch_bak/groep1_basis/0606.mp3
+nl-bak-groep1_basis-0607,overheen,,,"Kijk, dit is overheen.",Groep 1 Basis,toddler,🌌,audio/dutch_bak/groep1_basis/0607.mp3
+nl-bak-groep1_basis-0608,paar (enige),,,"Kijk, dit is paar.",Groep 1 Basis,toddler,👕,audio/dutch_bak/groep1_basis/0608.mp3
+nl-bak-groep1_basis-0609,paard,,,"Kijk, dit is paard.",Groep 1 Basis,toddler,🚜,audio/dutch_bak/groep1_basis/0609.mp3
+nl-bak-groep1_basis-0610,paars,,,"Kijk, dit is paars.",Groep 1 Basis,toddler,🎨,audio/dutch_bak/groep1_basis/0610.mp3
+nl-bak-groep1_basis-0611,paddestoel,,,"Kijk, dit is paddestoel.",Groep 1 Basis,toddler,🌦️,audio/dutch_bak/groep1_basis/0611.mp3
+nl-bak-groep1_basis-0612,pakje / pak (doos -,,,"Kijk, dit is pakje / pak (doos -.",Groep 1 Basis,toddler,,audio/dutch_bak/groep1_basis/0612.mp3
+nl-bak-groep1_basis-0613,pakket),,,"Kijk, dit is pakket).",Groep 1 Basis,toddler,,audio/dutch_bak/groep1_basis/0613.mp3
+nl-bak-groep1_basis-0614,pakken (nemen),,,"Kijk, dit is pakken.",Groep 1 Basis,toddler,🛒,audio/dutch_bak/groep1_basis/0614.mp3
+nl-bak-groep1_basis-0615,pan,,,"Kijk, dit is pan.",Groep 1 Basis,toddler,🍳,audio/dutch_bak/groep1_basis/0615.mp3
+nl-bak-groep1_basis-0616,pang,,,"Kijk, dit is pang.",Groep 1 Basis,toddler,,audio/dutch_bak/groep1_basis/0616.mp3
+nl-bak-groep1_basis-0617,pannenkoek,,,"Kijk, dit is pannenkoek.",Groep 1 Basis,toddler,🍽️,audio/dutch_bak/groep1_basis/0617.mp3
+nl-bak-groep1_basis-0618,pap,,,"Kijk, dit is pap.",Groep 1 Basis,toddler,🍽️,audio/dutch_bak/groep1_basis/0618.mp3
+nl-bak-groep1_basis-0619,papa / pa / pap,,,"Kijk, dit is papa / pa / pap.",Groep 1 Basis,toddler,👋,audio/dutch_bak/groep1_basis/0619.mp3
+nl-bak-groep1_basis-0620,papier,,,"Kijk, dit is papier.",Groep 1 Basis,toddler,🎨,audio/dutch_bak/groep1_basis/0620.mp3
+nl-bak-groep1_basis-0621,pas (kort geleden),,,"Kijk, dit is pas.",Groep 1 Basis,toddler,🕒,audio/dutch_bak/groep1_basis/0621.mp3
+nl-bak-groep1_basis-0622,passen (maat),,,"Kijk, dit is passen.",Groep 1 Basis,toddler,👕,audio/dutch_bak/groep1_basis/0622.mp3
+nl-bak-groep1_basis-0623,patat,,,"Kijk, dit is patat.",Groep 1 Basis,toddler,🍽️,audio/dutch_bak/groep1_basis/0623.mp3
+nl-bak-groep1_basis-0624,peer,,,"Kijk, dit is peer.",Groep 1 Basis,toddler,🍎,audio/dutch_bak/groep1_basis/0624.mp3
+nl-bak-groep1_basis-0625,pen,,,"Kijk, dit is pen.",Groep 1 Basis,toddler,✍️,audio/dutch_bak/groep1_basis/0625.mp3
+nl-bak-groep1_basis-0626,pet,,,"Kijk, dit is pet.",Groep 1 Basis,toddler,👕,audio/dutch_bak/groep1_basis/0626.mp3
+nl-bak-groep1_basis-0627,piepen,,,"Kijk, dit is piepen.",Groep 1 Basis,toddler,🎵,audio/dutch_bak/groep1_basis/0627.mp3
+nl-bak-groep1_basis-0628,pijn,,,"Kijk, dit is pijn.",Groep 1 Basis,toddler,🤒,audio/dutch_bak/groep1_basis/0628.mp3
+nl-bak-groep1_basis-0629,pijp (buis),,,"Kijk, dit is pijp.",Groep 1 Basis,toddler,🧸,audio/dutch_bak/groep1_basis/0629.mp3
+nl-bak-groep1_basis-0630,pil,,,"Kijk, dit is pil.",Groep 1 Basis,toddler,🤒,audio/dutch_bak/groep1_basis/0630.mp3
+nl-bak-groep1_basis-0631,pinda,,,"Kijk, dit is pinda.",Groep 1 Basis,toddler,🍬,audio/dutch_bak/groep1_basis/0631.mp3
+nl-bak-groep1_basis-0632,pindakaas,,,"Kijk, dit is pindakaas.",Groep 1 Basis,toddler,🍽️,audio/dutch_bak/groep1_basis/0632.mp3
+nl-bak-groep1_basis-0633,plaat / plaatje,,,"Kijk, dit is plaat / plaatje.",Groep 1 Basis,toddler,🏃,audio/dutch_bak/groep1_basis/0633.mp3
+nl-bak-groep1_basis-0634,plaats (plek),,,"Kijk, dit is plaats.",Groep 1 Basis,toddler,🏫,audio/dutch_bak/groep1_basis/0634.mp3
+nl-bak-groep1_basis-0635,plagen,,,"Kijk, dit is plagen.",Groep 1 Basis,toddler,🤝,audio/dutch_bak/groep1_basis/0635.mp3
+nl-bak-groep1_basis-0636,plakken,,,"Kijk, dit is plakken.",Groep 1 Basis,toddler,✂️,audio/dutch_bak/groep1_basis/0636.mp3
+nl-bak-groep1_basis-0637,plant,,,"Kijk, dit is plant.",Groep 1 Basis,toddler,🌱,audio/dutch_bak/groep1_basis/0637.mp3
+nl-bak-groep1_basis-0638,plas (urine),,,"Kijk, dit is plas.",Groep 1 Basis,toddler,🧼,audio/dutch_bak/groep1_basis/0638.mp3
+nl-bak-groep1_basis-0639,plassen,,,"Kijk, dit is plassen.",Groep 1 Basis,toddler,🧼,audio/dutch_bak/groep1_basis/0639.mp3
+nl-bak-groep1_basis-0640,plat,,,"Kijk, dit is plat.",Groep 1 Basis,toddler,🔺,audio/dutch_bak/groep1_basis/0640.mp3
+nl-bak-groep1_basis-0641,pleister,,,"Kijk, dit is pleister.",Groep 1 Basis,toddler,🤒,audio/dutch_bak/groep1_basis/0641.mp3
+nl-bak-groep1_basis-0642,plek,,,"Kijk, dit is plek.",Groep 1 Basis,toddler,🏫,audio/dutch_bak/groep1_basis/0642.mp3
+nl-bak-groep1_basis-0643,plons,,,"Kijk, dit is plons.",Groep 1 Basis,toddler,⚽,audio/dutch_bak/groep1_basis/0643.mp3
+nl-bak-groep1_basis-0644,plotseling,,,"Kijk, dit is plotseling.",Groep 1 Basis,toddler,🕒,audio/dutch_bak/groep1_basis/0644.mp3
+nl-bak-groep1_basis-0645,poep,,,"Kijk, dit is poep.",Groep 1 Basis,toddler,🧼,audio/dutch_bak/groep1_basis/0645.mp3
+nl-bak-groep1_basis-0646,poepen,,,"Kijk, dit is poepen.",Groep 1 Basis,toddler,🧼,audio/dutch_bak/groep1_basis/0646.mp3
+nl-bak-groep1_basis-0647,poes,,,"Kijk, dit is poes.",Groep 1 Basis,toddler,🐾,audio/dutch_bak/groep1_basis/0647.mp3
+nl-bak-groep1_basis-0648,poetsen,,,"Kijk, dit is poetsen.",Groep 1 Basis,toddler,🧼,audio/dutch_bak/groep1_basis/0648.mp3
+nl-bak-groep1_basis-0649,politie,,,"Kijk, dit is politie.",Groep 1 Basis,toddler,🧚,audio/dutch_bak/groep1_basis/0649.mp3
+nl-bak-groep1_basis-0650,poort,,,"Kijk, dit is poort.",Groep 1 Basis,toddler,,audio/dutch_bak/groep1_basis/0650.mp3
+nl-bak-groep1_basis-0651,poot (dier),,,"Kijk, dit is poot.",Groep 1 Basis,toddler,🏫,audio/dutch_bak/groep1_basis/0651.mp3
+nl-bak-groep1_basis-0652,pop,,,"Kijk, dit is pop.",Groep 1 Basis,toddler,🧸,audio/dutch_bak/groep1_basis/0652.mp3
+nl-bak-groep1_basis-0653,poppenhoek (huishoek),,,"Kijk, dit is poppenhoek.",Groep 1 Basis,toddler,🧸,audio/dutch_bak/groep1_basis/0653.mp3
+nl-bak-groep1_basis-0654,poppenkast,,,"Kijk, dit is poppenkast.",Groep 1 Basis,toddler,🧸,audio/dutch_bak/groep1_basis/0654.mp3
+nl-bak-groep1_basis-0655,portemonnee,,,"Kijk, dit is portemonnee.",Groep 1 Basis,toddler,🛒,audio/dutch_bak/groep1_basis/0655.mp3
+nl-bak-groep1_basis-0656,pot / potje (plassen),,,"Kijk, dit is pot / potje.",Groep 1 Basis,toddler,🧼,audio/dutch_bak/groep1_basis/0656.mp3
+nl-bak-groep1_basis-0657,potlood,,,"Kijk, dit is potlood.",Groep 1 Basis,toddler,🎨,audio/dutch_bak/groep1_basis/0657.mp3
+nl-bak-groep1_basis-0658,prachtig,,,"Kijk, dit is prachtig.",Groep 1 Basis,toddler,❤️,audio/dutch_bak/groep1_basis/0658.mp3
+nl-bak-groep1_basis-0659,praten,,,"Kijk, dit is praten.",Groep 1 Basis,toddler,💬,audio/dutch_bak/groep1_basis/0659.mp3
+nl-bak-groep1_basis-0660,precies (exact),,,"Kijk, dit is precies.",Groep 1 Basis,toddler,🧸,audio/dutch_bak/groep1_basis/0660.mp3
+nl-bak-groep1_basis-0661,prik,,,"Kijk, dit is prik.",Groep 1 Basis,toddler,🤒,audio/dutch_bak/groep1_basis/0661.mp3
+nl-bak-groep1_basis-0662,prikken,,,"Kijk, dit is prikken.",Groep 1 Basis,toddler,🤒,audio/dutch_bak/groep1_basis/0662.mp3
+nl-bak-groep1_basis-0663,prima,,,"Kijk, dit is prima.",Groep 1 Basis,toddler,🧸,audio/dutch_bak/groep1_basis/0663.mp3
+nl-bak-groep1_basis-0664,proberen,,,"Kijk, dit is proberen.",Groep 1 Basis,toddler,🏃,audio/dutch_bak/groep1_basis/0664.mp3
+nl-bak-groep1_basis-0665,prullenbak,,,"Kijk, dit is prullenbak.",Groep 1 Basis,toddler,✂️,audio/dutch_bak/groep1_basis/0665.mp3
+nl-bak-groep1_basis-0666,punt (potlood),,,"Kijk, dit is punt.",Groep 1 Basis,toddler,🎨,audio/dutch_bak/groep1_basis/0666.mp3
+nl-bak-groep1_basis-0667,puzzel,,,"Kijk, dit is puzzel.",Groep 1 Basis,toddler,🧸,audio/dutch_bak/groep1_basis/0667.mp3
+nl-bak-groep1_basis-0668,puzzelen,,,"Kijk, dit is puzzelen.",Groep 1 Basis,toddler,🧸,audio/dutch_bak/groep1_basis/0668.mp3
+nl-bak-groep1_basis-0669,pyjama,,,"Kijk, dit is pyjama.",Groep 1 Basis,toddler,👕,audio/dutch_bak/groep1_basis/0669.mp3
+nl-bak-groep1_basis-0670,raam,,,"Kijk, dit is raam.",Groep 1 Basis,toddler,🏠,audio/dutch_bak/groep1_basis/0670.mp3
+nl-bak-groep1_basis-0671,raar,,,"Kijk, dit is raar.",Groep 1 Basis,toddler,❤️,audio/dutch_bak/groep1_basis/0671.mp3
+nl-bak-groep1_basis-0672,radio,,,"Kijk, dit is radio.",Groep 1 Basis,toddler,🏠,audio/dutch_bak/groep1_basis/0672.mp3
+nl-bak-groep1_basis-0673,rand,,,"Kijk, dit is rand.",Groep 1 Basis,toddler,⚽,audio/dutch_bak/groep1_basis/0673.mp3
+nl-bak-groep1_basis-0674,regen,,,"Kijk, dit is regen.",Groep 1 Basis,toddler,,audio/dutch_bak/groep1_basis/0674.mp3
+nl-bak-groep1_basis-0675,rennen,,,"Kijk, dit is rennen.",Groep 1 Basis,toddler,⚽,audio/dutch_bak/groep1_basis/0675.mp3
+nl-bak-groep1_basis-0676,reus,,,"Kijk, dit is reus.",Groep 1 Basis,toddler,🧚,audio/dutch_bak/groep1_basis/0676.mp3
+nl-bak-groep1_basis-0677,riem,,,"Kijk, dit is riem.",Groep 1 Basis,toddler,👕,audio/dutch_bak/groep1_basis/0677.mp3
+nl-bak-groep1_basis-0678,rietje,,,"Kijk, dit is rietje.",Groep 1 Basis,toddler,🥤,audio/dutch_bak/groep1_basis/0678.mp3
+nl-bak-groep1_basis-0679,rij,,,"Kijk, dit is rij.",Groep 1 Basis,toddler,🏫,audio/dutch_bak/groep1_basis/0679.mp3
+nl-bak-groep1_basis-0680,rijden,,,"Kijk, dit is rijden.",Groep 1 Basis,toddler,⚽,audio/dutch_bak/groep1_basis/0680.mp3
+nl-bak-groep1_basis-0681,rijst,,,"Kijk, dit is rijst.",Groep 1 Basis,toddler,🍽️,audio/dutch_bak/groep1_basis/0681.mp3
+nl-bak-groep1_basis-0682,ring,,,"Kijk, dit is ring.",Groep 1 Basis,toddler,👕,audio/dutch_bak/groep1_basis/0682.mp3
+nl-bak-groep1_basis-0683,rits,,,"Kijk, dit is rits.",Groep 1 Basis,toddler,👕,audio/dutch_bak/groep1_basis/0683.mp3
+nl-bak-groep1_basis-0684,roepen (geluid),,,"Kijk, dit is roepen.",Groep 1 Basis,toddler,💬,audio/dutch_bak/groep1_basis/0684.mp3
+nl-bak-groep1_basis-0685,roeren,,,"Kijk, dit is roeren.",Groep 1 Basis,toddler,🍳,audio/dutch_bak/groep1_basis/0685.mp3
+nl-bak-groep1_basis-0686,rok,,,"Kijk, dit is rok.",Groep 1 Basis,toddler,👕,audio/dutch_bak/groep1_basis/0686.mp3
+nl-bak-groep1_basis-0687,rollen,,,"Kijk, dit is rollen.",Groep 1 Basis,toddler,⚽,audio/dutch_bak/groep1_basis/0687.mp3
+nl-bak-groep1_basis-0688,rommel,,,"Kijk, dit is rommel.",Groep 1 Basis,toddler,✂️,audio/dutch_bak/groep1_basis/0688.mp3
+nl-bak-groep1_basis-0689,rond (vorm),,,"Kijk, dit is rond.",Groep 1 Basis,toddler,📐,audio/dutch_bak/groep1_basis/0689.mp3
+nl-bak-groep1_basis-0690,ronddraaien,,,"Kijk, dit is ronddraaien.",Groep 1 Basis,toddler,⚽,audio/dutch_bak/groep1_basis/0690.mp3
+nl-bak-groep1_basis-0691,rood,,,"Kijk, dit is rood.",Groep 1 Basis,toddler,🎨,audio/dutch_bak/groep1_basis/0691.mp3
+nl-bak-groep1_basis-0692,roze,,,"Kijk, dit is roze.",Groep 1 Basis,toddler,🎨,audio/dutch_bak/groep1_basis/0692.mp3
+nl-bak-groep1_basis-0693,rug,,,"Kijk, dit is rug.",Groep 1 Basis,toddler,🧍,audio/dutch_bak/groep1_basis/0693.mp3
+nl-bak-groep1_basis-0694,ruiken,,,"Kijk, dit is ruiken.",Groep 1 Basis,toddler,👀,audio/dutch_bak/groep1_basis/0694.mp3
+nl-bak-groep1_basis-0695,rustig,,,"Kijk, dit is rustig.",Groep 1 Basis,toddler,🏫,audio/dutch_bak/groep1_basis/0695.mp3
+nl-bak-groep1_basis-0696,ruzie,,,"Kijk, dit is ruzie.",Groep 1 Basis,toddler,🤝,audio/dutch_bak/groep1_basis/0696.mp3
+nl-bak-groep1_basis-0697,samen,,,"Kijk, dit is samen.",Groep 1 Basis,toddler,❤️,audio/dutch_bak/groep1_basis/0697.mp3
+nl-bak-groep1_basis-0698,sap,,,"Kijk, dit is sap.",Groep 1 Basis,toddler,🥤,audio/dutch_bak/groep1_basis/0698.mp3
+nl-bak-groep1_basis-0699,schaap,,,"Kijk, dit is schaap.",Groep 1 Basis,toddler,🚜,audio/dutch_bak/groep1_basis/0699.mp3
+nl-bak-groep1_basis-0700,schaar,,,"Kijk, dit is schaar.",Groep 1 Basis,toddler,✂️,audio/dutch_bak/groep1_basis/0700.mp3
+nl-bak-groep1_basis-0701,schelp,,,"Kijk, dit is schelp.",Groep 1 Basis,toddler,🌦️,audio/dutch_bak/groep1_basis/0701.mp3
+nl-bak-groep1_basis-0702,schep,,,"Kijk, dit is schep.",Groep 1 Basis,toddler,⚽,audio/dutch_bak/groep1_basis/0702.mp3
+nl-bak-groep1_basis-0703,scheppen,,,"Kijk, dit is scheppen.",Groep 1 Basis,toddler,⚽,audio/dutch_bak/groep1_basis/0703.mp3
+nl-bak-groep1_basis-0704,scherp,,,"Kijk, dit is scherp.",Groep 1 Basis,toddler,🎨,audio/dutch_bak/groep1_basis/0704.mp3
+nl-bak-groep1_basis-0705,scheuren,,,"Kijk, dit is scheuren.",Groep 1 Basis,toddler,✂️,audio/dutch_bak/groep1_basis/0705.mp3
+nl-bak-groep1_basis-0706,schieten (met iets),,,"Kijk, dit is schieten.",Groep 1 Basis,toddler,🧚,audio/dutch_bak/groep1_basis/0706.mp3
+nl-bak-groep1_basis-0707,schijnen / de zon,,,"Kijk, dit is schijnen / de zon.",Groep 1 Basis,toddler,,audio/dutch_bak/groep1_basis/0707.mp3
+nl-bak-groep1_basis-0708,schijnt,,,"Kijk, dit is schijnt.",Groep 1 Basis,toddler,,audio/dutch_bak/groep1_basis/0708.mp3
+nl-bak-groep1_basis-0709,schoen,,,"Kijk, dit is schoen.",Groep 1 Basis,toddler,👕,audio/dutch_bak/groep1_basis/0709.mp3
+nl-bak-groep1_basis-0710,schommel,,,"Kijk, dit is schommel.",Groep 1 Basis,toddler,⚽,audio/dutch_bak/groep1_basis/0710.mp3
+nl-bak-groep1_basis-0711,school,,,"Kijk, dit is school.",Groep 1 Basis,toddler,🏫,audio/dutch_bak/groep1_basis/0711.mp3
+nl-bak-groep1_basis-0712,schoon,,,"Kijk, dit is schoon.",Groep 1 Basis,toddler,🧼,audio/dutch_bak/groep1_basis/0712.mp3
+nl-bak-groep1_basis-0713,schoonmaken,,,"Kijk, dit is schoonmaken.",Groep 1 Basis,toddler,🧹,audio/dutch_bak/groep1_basis/0713.mp3
+nl-bak-groep1_basis-0714,schoot,,,"Kijk, dit is schoot.",Groep 1 Basis,toddler,,audio/dutch_bak/groep1_basis/0714.mp3
+nl-bak-groep1_basis-0715,schoppen,,,"Kijk, dit is schoppen.",Groep 1 Basis,toddler,⚽,audio/dutch_bak/groep1_basis/0715.mp3
+nl-bak-groep1_basis-0716,schotel / schoteltje,,,"Kijk, dit is schotel / schoteltje.",Groep 1 Basis,toddler,🍽️,audio/dutch_bak/groep1_basis/0716.mp3
+nl-bak-groep1_basis-0717,schreeuwen,,,"Kijk, dit is schreeuwen.",Groep 1 Basis,toddler,💬,audio/dutch_bak/groep1_basis/0717.mp3
+nl-bak-groep1_basis-0718,schrijven,,,"Kijk, dit is schrijven.",Groep 1 Basis,toddler,✍️,audio/dutch_bak/groep1_basis/0718.mp3
+nl-bak-groep1_basis-0719,schrikken,,,"Kijk, dit is schrikken.",Groep 1 Basis,toddler,❤️,audio/dutch_bak/groep1_basis/0719.mp3
+nl-bak-groep1_basis-0720,schudden,,,"Kijk, dit is schudden.",Groep 1 Basis,toddler,🥤,audio/dutch_bak/groep1_basis/0720.mp3
+nl-bak-groep1_basis-0721,sinaasappel,,,"Kijk, dit is sinaasappel.",Groep 1 Basis,toddler,🍎,audio/dutch_bak/groep1_basis/0721.mp3
+nl-bak-groep1_basis-0722,sla,,,"Kijk, dit is sla.",Groep 1 Basis,toddler,🍽️,audio/dutch_bak/groep1_basis/0722.mp3
+nl-bak-groep1_basis-0723,slaan,,,"Kijk, dit is slaan.",Groep 1 Basis,toddler,🤝,audio/dutch_bak/groep1_basis/0723.mp3
+nl-bak-groep1_basis-0724,slap,,,"Kijk, dit is slap.",Groep 1 Basis,toddler,⚽,audio/dutch_bak/groep1_basis/0724.mp3
+nl-bak-groep1_basis-0725,slak,,,"Kijk, dit is slak.",Groep 1 Basis,toddler,🌳,audio/dutch_bak/groep1_basis/0725.mp3
+nl-bak-groep1_basis-0726,slang (dier),,,"Kijk, dit is slang.",Groep 1 Basis,toddler,🧼,audio/dutch_bak/groep1_basis/0726.mp3
+nl-bak-groep1_basis-0727,slapen,,,"Kijk, dit is slapen.",Groep 1 Basis,toddler,🕒,audio/dutch_bak/groep1_basis/0727.mp3
+nl-bak-groep1_basis-0728,slecht,,,"Kijk, dit is slecht.",Groep 1 Basis,toddler,,audio/dutch_bak/groep1_basis/0728.mp3
+nl-bak-groep1_basis-0729,slee,,,"Kijk, dit is slee.",Groep 1 Basis,toddler,🌦️,audio/dutch_bak/groep1_basis/0729.mp3
+nl-bak-groep1_basis-0730,sleutel,,,"Kijk, dit is sleutel.",Groep 1 Basis,toddler,🏠,audio/dutch_bak/groep1_basis/0730.mp3
+nl-bak-groep1_basis-0731,slim,,,"Kijk, dit is slim.",Groep 1 Basis,toddler,,audio/dutch_bak/groep1_basis/0731.mp3
+nl-bak-groep1_basis-0732,slinger,,,"Kijk, dit is slinger.",Groep 1 Basis,toddler,🎂,audio/dutch_bak/groep1_basis/0732.mp3
+nl-bak-groep1_basis-0733,slok / slokje,,,"Kijk, dit is slok / slokje.",Groep 1 Basis,toddler,🥤,audio/dutch_bak/groep1_basis/0733.mp3
+nl-bak-groep1_basis-0734,snappen,,,"Kijk, dit is snappen.",Groep 1 Basis,toddler,💭,audio/dutch_bak/groep1_basis/0734.mp3
+nl-bak-groep1_basis-0735,sneeuw,,,"Kijk, dit is sneeuw.",Groep 1 Basis,toddler,🌦️,audio/dutch_bak/groep1_basis/0735.mp3
+nl-bak-groep1_basis-0736,snel,,,"Kijk, dit is snel.",Groep 1 Basis,toddler,🕒,audio/dutch_bak/groep1_basis/0736.mp3
+nl-bak-groep1_basis-0737,snijden,,,"Kijk, dit is snijden.",Groep 1 Basis,toddler,🍳,audio/dutch_bak/groep1_basis/0737.mp3
+nl-bak-groep1_basis-0738,snoep / snoepje,,,"Kijk, dit is snoep / snoepje.",Groep 1 Basis,toddler,,audio/dutch_bak/groep1_basis/0738.mp3
+nl-bak-groep1_basis-0739,snor,,,"Kijk, dit is snor.",Groep 1 Basis,toddler,👕,audio/dutch_bak/groep1_basis/0739.mp3
+nl-bak-groep1_basis-0740,soep,,,"Kijk, dit is soep.",Groep 1 Basis,toddler,🍽️,audio/dutch_bak/groep1_basis/0740.mp3
+nl-bak-groep1_basis-0741,sok,,,"Kijk, dit is sok.",Groep 1 Basis,toddler,👕,audio/dutch_bak/groep1_basis/0741.mp3
+nl-bak-groep1_basis-0742,soms,,,"Kijk, dit is soms.",Groep 1 Basis,toddler,🕒,audio/dutch_bak/groep1_basis/0742.mp3
+nl-bak-groep1_basis-0743,soort,,,"Kijk, dit is soort.",Groep 1 Basis,toddler,⚖️,audio/dutch_bak/groep1_basis/0743.mp3
+nl-bak-groep1_basis-0744,speelgoed,,,"Kijk, dit is speelgoed.",Groep 1 Basis,toddler,🧸,audio/dutch_bak/groep1_basis/0744.mp3
+nl-bak-groep1_basis-0745,speen,,,"Kijk, dit is speen.",Groep 1 Basis,toddler,🥤,audio/dutch_bak/groep1_basis/0745.mp3
+nl-bak-groep1_basis-0746,spel (spelen),,,"Kijk, dit is spel.",Groep 1 Basis,toddler,🧸,audio/dutch_bak/groep1_basis/0746.mp3
+nl-bak-groep1_basis-0747,spelen,,,"Kijk, dit is spelen.",Groep 1 Basis,toddler,🧸,audio/dutch_bak/groep1_basis/0747.mp3
+nl-bak-groep1_basis-0748,spiegel,,,"Kijk, dit is spiegel.",Groep 1 Basis,toddler,👕,audio/dutch_bak/groep1_basis/0748.mp3
+nl-bak-groep1_basis-0749,spin,,,"Kijk, dit is spin.",Groep 1 Basis,toddler,🐞,audio/dutch_bak/groep1_basis/0749.mp3
+nl-bak-groep1_basis-0750,springen,,,"Kijk, dit is springen.",Groep 1 Basis,toddler,⚽,audio/dutch_bak/groep1_basis/0750.mp3
+nl-bak-groep1_basis-0751,spugen,,,"Kijk, dit is spugen.",Groep 1 Basis,toddler,🤝,audio/dutch_bak/groep1_basis/0751.mp3
+nl-bak-groep1_basis-0752,spullen,,,"Kijk, dit is spullen.",Groep 1 Basis,toddler,🧸,audio/dutch_bak/groep1_basis/0752.mp3
+nl-bak-groep1_basis-0753,staan (bevinden),,,"Kijk, dit is staan.",Groep 1 Basis,toddler,👕,audio/dutch_bak/groep1_basis/0753.mp3
+nl-bak-groep1_basis-0754,staan (overeind),,,"Kijk, dit is staan.",Groep 1 Basis,toddler,👕,audio/dutch_bak/groep1_basis/0754.mp3
+nl-bak-groep1_basis-0755,start,,,"Kijk, dit is start.",Groep 1 Basis,toddler,,audio/dutch_bak/groep1_basis/0755.mp3
+nl-bak-groep1_basis-0756,stap,,,"Kijk, dit is stap.",Groep 1 Basis,toddler,⚽,audio/dutch_bak/groep1_basis/0756.mp3
+nl-bak-groep1_basis-0757,stappen,,,"Kijk, dit is stappen.",Groep 1 Basis,toddler,⚽,audio/dutch_bak/groep1_basis/0757.mp3
+nl-bak-groep1_basis-0758,steeds,,,"Kijk, dit is steeds.",Groep 1 Basis,toddler,🕒,audio/dutch_bak/groep1_basis/0758.mp3
+nl-bak-groep1_basis-0759,steen,,,"Kijk, dit is steen.",Groep 1 Basis,toddler,⚽,audio/dutch_bak/groep1_basis/0759.mp3
+nl-bak-groep1_basis-0760,steken (plaatsen in),,,"Kijk, dit is steken.",Groep 1 Basis,toddler,✂️,audio/dutch_bak/groep1_basis/0760.mp3
+nl-bak-groep1_basis-0761,stekker,,,"Kijk, dit is stekker.",Groep 1 Basis,toddler,🏫,audio/dutch_bak/groep1_basis/0761.mp3
+nl-bak-groep1_basis-0762,stempelen,,,"Kijk, dit is stempelen.",Groep 1 Basis,toddler,✂️,audio/dutch_bak/groep1_basis/0762.mp3
+nl-bak-groep1_basis-0763,step,,,"Kijk, dit is step.",Groep 1 Basis,toddler,⚽,audio/dutch_bak/groep1_basis/0763.mp3
+nl-bak-groep1_basis-0764,ster,,,"Kijk, dit is ster.",Groep 1 Basis,toddler,🕒,audio/dutch_bak/groep1_basis/0764.mp3
+nl-bak-groep1_basis-0765,sterk,,,"Kijk, dit is sterk.",Groep 1 Basis,toddler,⚽,audio/dutch_bak/groep1_basis/0765.mp3
+nl-bak-groep1_basis-0766,sticker,,,"Kijk, dit is sticker.",Groep 1 Basis,toddler,🧸,audio/dutch_bak/groep1_basis/0766.mp3
+nl-bak-groep1_basis-0767,stift,,,"Kijk, dit is stift.",Groep 1 Basis,toddler,🎨,audio/dutch_bak/groep1_basis/0767.mp3
+nl-bak-groep1_basis-0768,stil (geluid),,,"Kijk, dit is stil.",Groep 1 Basis,toddler,🏫,audio/dutch_bak/groep1_basis/0768.mp3
+nl-bak-groep1_basis-0769,stoel,,,"Kijk, dit is stoel.",Groep 1 Basis,toddler,🏫,audio/dutch_bak/groep1_basis/0769.mp3
+nl-bak-groep1_basis-0770,stoep,,,"Kijk, dit is stoep.",Groep 1 Basis,toddler,🚦,audio/dutch_bak/groep1_basis/0770.mp3
+nl-bak-groep1_basis-0771,stok,,,"Kijk, dit is stok.",Groep 1 Basis,toddler,⚽,audio/dutch_bak/groep1_basis/0771.mp3
+nl-bak-groep1_basis-0772,stom (dom),,,"Kijk, dit is stom.",Groep 1 Basis,toddler,🤝,audio/dutch_bak/groep1_basis/0772.mp3
+nl-bak-groep1_basis-0773,stop,,,"Kijk, dit is stop.",Groep 1 Basis,toddler,🧚,audio/dutch_bak/groep1_basis/0773.mp3
+nl-bak-groep1_basis-0774,stoppen (stilstaan),,,"Kijk, dit is stoppen.",Groep 1 Basis,toddler,🧸,audio/dutch_bak/groep1_basis/0774.mp3
+nl-bak-groep1_basis-0775,stoten,,,"Kijk, dit is stoten.",Groep 1 Basis,toddler,⚽,audio/dutch_bak/groep1_basis/0775.mp3
+nl-bak-groep1_basis-0776,stout,,,"Kijk, dit is stout.",Groep 1 Basis,toddler,🤝,audio/dutch_bak/groep1_basis/0776.mp3
+nl-bak-groep1_basis-0777,straat,,,"Kijk, dit is straat.",Groep 1 Basis,toddler,,audio/dutch_bak/groep1_basis/0777.mp3
+nl-bak-groep1_basis-0778,strak,,,"Kijk, dit is strak.",Groep 1 Basis,toddler,👕,audio/dutch_bak/groep1_basis/0778.mp3
+nl-bak-groep1_basis-0779,straks,,,"Kijk, dit is straks.",Groep 1 Basis,toddler,👋,audio/dutch_bak/groep1_basis/0779.mp3
+nl-bak-groep1_basis-0780,streep,,,"Kijk, dit is streep.",Groep 1 Basis,toddler,⚽,audio/dutch_bak/groep1_basis/0780.mp3
+nl-bak-groep1_basis-0781,strik,,,"Kijk, dit is strik.",Groep 1 Basis,toddler,👕,audio/dutch_bak/groep1_basis/0781.mp3
+nl-bak-groep1_basis-0782,stuk (kapot),,,"Kijk, dit is stuk.",Groep 1 Basis,toddler,🧸,audio/dutch_bak/groep1_basis/0782.mp3
+nl-bak-groep1_basis-0783,stuk / stukje,,,"Kijk, dit is stuk / stukje.",Groep 1 Basis,toddler,🍽️,audio/dutch_bak/groep1_basis/0783.mp3
+nl-bak-groep1_basis-0784,stuur,,,"Kijk, dit is stuur.",Groep 1 Basis,toddler,⚽,audio/dutch_bak/groep1_basis/0784.mp3
+nl-bak-groep1_basis-0785,suiker,,,"Kijk, dit is suiker.",Groep 1 Basis,toddler,🍬,audio/dutch_bak/groep1_basis/0785.mp3
+nl-bak-groep1_basis-0786,T-shirt,,,"Kijk, dit is T-shirt.",Groep 1 Basis,toddler,👕,audio/dutch_bak/groep1_basis/0786.mp3
+nl-bak-groep1_basis-0787,taart,,,"Kijk, dit is taart.",Groep 1 Basis,toddler,🎂,audio/dutch_bak/groep1_basis/0787.mp3
+nl-bak-groep1_basis-0788,tafel,,,"Kijk, dit is tafel.",Groep 1 Basis,toddler,🏠,audio/dutch_bak/groep1_basis/0788.mp3
+nl-bak-groep1_basis-0789,tak,,,"Kijk, dit is tak.",Groep 1 Basis,toddler,🌱,audio/dutch_bak/groep1_basis/0789.mp3
+nl-bak-groep1_basis-0790,tand,,,"Kijk, dit is tand.",Groep 1 Basis,toddler,🧍,audio/dutch_bak/groep1_basis/0790.mp3
+nl-bak-groep1_basis-0791,tandenborstel,,,"Kijk, dit is tandenborstel.",Groep 1 Basis,toddler,🧼,audio/dutch_bak/groep1_basis/0791.mp3
+nl-bak-groep1_basis-0792,tandpasta,,,"Kijk, dit is tandpasta.",Groep 1 Basis,toddler,🧼,audio/dutch_bak/groep1_basis/0792.mp3
+nl-bak-groep1_basis-0793,tante,,,"Kijk, dit is tante.",Groep 1 Basis,toddler,👨‍👩‍👧‍👦,audio/dutch_bak/groep1_basis/0793.mp3
+nl-bak-groep1_basis-0794,tas,,,"Kijk, dit is tas.",Groep 1 Basis,toddler,🛒,audio/dutch_bak/groep1_basis/0794.mp3
+nl-bak-groep1_basis-0795,te groot,,,"Kijk, dit is te groot.",Groep 1 Basis,toddler,⚖️,audio/dutch_bak/groep1_basis/0795.mp3
+nl-bak-groep1_basis-0796,te klein,,,"Kijk, dit is te klein.",Groep 1 Basis,toddler,⚖️,audio/dutch_bak/groep1_basis/0796.mp3
+nl-bak-groep1_basis-0797,te hoog,,,"Kijk, dit is te hoog.",Groep 1 Basis,toddler,⚖️,audio/dutch_bak/groep1_basis/0797.mp3
+nl-bak-groep1_basis-0798,teen,,,"Kijk, dit is teen.",Groep 1 Basis,toddler,🧍,audio/dutch_bak/groep1_basis/0798.mp3
+nl-bak-groep1_basis-0799,tegelijk,,,"Kijk, dit is tegelijk.",Groep 1 Basis,toddler,🕒,audio/dutch_bak/groep1_basis/0799.mp3
+nl-bak-groep1_basis-0800,tegen (plaats),,,"Kijk, dit is tegen.",Groep 1 Basis,toddler,⚽,audio/dutch_bak/groep1_basis/0800.mp3
+nl-bak-groep1_basis-0801,tekenen,,,"Kijk, dit is tekenen.",Groep 1 Basis,toddler,🎨,audio/dutch_bak/groep1_basis/0801.mp3
+nl-bak-groep1_basis-0802,tekening,,,"Kijk, dit is tekening.",Groep 1 Basis,toddler,🎨,audio/dutch_bak/groep1_basis/0802.mp3
+nl-bak-groep1_basis-0803,telefoon,,,"Kijk, dit is telefoon.",Groep 1 Basis,toddler,🏠,audio/dutch_bak/groep1_basis/0803.mp3
+nl-bak-groep1_basis-0804,televisie / tv,,,"Kijk, dit is televisie / tv.",Groep 1 Basis,toddler,,audio/dutch_bak/groep1_basis/0804.mp3
+nl-bak-groep1_basis-0805,tellen,,,"Kijk, dit is tellen.",Groep 1 Basis,toddler,🔢,audio/dutch_bak/groep1_basis/0805.mp3
+nl-bak-groep1_basis-0806,tent,,,"Kijk, dit is tent.",Groep 1 Basis,toddler,⚽,audio/dutch_bak/groep1_basis/0806.mp3
+nl-bak-groep1_basis-0807,terug,,,"Kijk, dit is terug.",Groep 1 Basis,toddler,👋,audio/dutch_bak/groep1_basis/0807.mp3
+nl-bak-groep1_basis-0808,terugbrengen,,,"Kijk, dit is terugbrengen.",Groep 1 Basis,toddler,🤝,audio/dutch_bak/groep1_basis/0808.mp3
+nl-bak-groep1_basis-0809,teruggeven,,,"Kijk, dit is teruggeven.",Groep 1 Basis,toddler,🤝,audio/dutch_bak/groep1_basis/0809.mp3
+nl-bak-groep1_basis-0810,terwijl,,,"Kijk, dit is terwijl.",Groep 1 Basis,toddler,🕒,audio/dutch_bak/groep1_basis/0810.mp3
+nl-bak-groep1_basis-0811,thee,,,"Kijk, dit is thee.",Groep 1 Basis,toddler,🥤,audio/dutch_bak/groep1_basis/0811.mp3
+nl-bak-groep1_basis-0812,thuis,,,"Kijk, dit is thuis.",Groep 1 Basis,toddler,🏠,audio/dutch_bak/groep1_basis/0812.mp3
+nl-bak-groep1_basis-0813,tien,,,"Kijk, dit is tien.",Groep 1 Basis,toddler,🔢,audio/dutch_bak/groep1_basis/0813.mp3
+nl-bak-groep1_basis-0814,tijd,,,"Kijk, dit is tijd.",Groep 1 Basis,toddler,🕒,audio/dutch_bak/groep1_basis/0814.mp3
+nl-bak-groep1_basis-0815,tijger,,,"Kijk, dit is tijger.",Groep 1 Basis,toddler,🦁,audio/dutch_bak/groep1_basis/0815.mp3
+nl-bak-groep1_basis-0816,tik (klap),,,"Kijk, dit is tik.",Groep 1 Basis,toddler,🎵,audio/dutch_bak/groep1_basis/0816.mp3
+nl-bak-groep1_basis-0817,toch,,,"Kijk, dit is toch.",Groep 1 Basis,toddler,🔤,audio/dutch_bak/groep1_basis/0817.mp3
+nl-bak-groep1_basis-0818,toen,,,"Kijk, dit is toen.",Groep 1 Basis,toddler,🕒,audio/dutch_bak/groep1_basis/0818.mp3
+nl-bak-groep1_basis-0819,toeter,,,"Kijk, dit is toeter.",Groep 1 Basis,toddler,🎵,audio/dutch_bak/groep1_basis/0819.mp3
+nl-bak-groep1_basis-0820,tomaat,,,"Kijk, dit is tomaat.",Groep 1 Basis,toddler,🍽️,audio/dutch_bak/groep1_basis/0820.mp3
+nl-bak-groep1_basis-0821,tong,,,"Kijk, dit is tong.",Groep 1 Basis,toddler,👀,audio/dutch_bak/groep1_basis/0821.mp3
+nl-bak-groep1_basis-0822,toren,,,"Kijk, dit is toren.",Groep 1 Basis,toddler,🧸,audio/dutch_bak/groep1_basis/0822.mp3
+nl-bak-groep1_basis-0823,tot,,,"Kijk, dit is tot.",Groep 1 Basis,toddler,🧭,audio/dutch_bak/groep1_basis/0823.mp3
+nl-bak-groep1_basis-0824,touw / touwtje,,,"Kijk, dit is touw / touwtje.",Groep 1 Basis,toddler,✂️,audio/dutch_bak/groep1_basis/0824.mp3
+nl-bak-groep1_basis-0825,traan,,,"Kijk, dit is traan.",Groep 1 Basis,toddler,🧍,audio/dutch_bak/groep1_basis/0825.mp3
+nl-bak-groep1_basis-0826,tram,,,"Kijk, dit is tram.",Groep 1 Basis,toddler,🚦,audio/dutch_bak/groep1_basis/0826.mp3
+nl-bak-groep1_basis-0827,trap (ladder),,,"Kijk, dit is trap.",Groep 1 Basis,toddler,🏠,audio/dutch_bak/groep1_basis/0827.mp3
+nl-bak-groep1_basis-0828,trein,,,"Kijk, dit is trein.",Groep 1 Basis,toddler,✈️,audio/dutch_bak/groep1_basis/0828.mp3
+nl-bak-groep1_basis-0829,trekken,,,"Kijk, dit is trekken.",Groep 1 Basis,toddler,🙋,audio/dutch_bak/groep1_basis/0829.mp3
+nl-bak-groep1_basis-0830,trommel (muziek),,,"Kijk, dit is trommel.",Groep 1 Basis,toddler,🍽️,audio/dutch_bak/groep1_basis/0830.mp3
+nl-bak-groep1_basis-0831,trui,,,"Kijk, dit is trui.",Groep 1 Basis,toddler,👕,audio/dutch_bak/groep1_basis/0831.mp3
+nl-bak-groep1_basis-0832,tuin,,,"Kijk, dit is tuin.",Groep 1 Basis,toddler,🏠,audio/dutch_bak/groep1_basis/0832.mp3
+nl-bak-groep1_basis-0833,tussen,,,"Kijk, dit is tussen.",Groep 1 Basis,toddler,⚽,audio/dutch_bak/groep1_basis/0833.mp3
+nl-bak-groep1_basis-0834,twee,,,"Kijk, dit is twee.",Groep 1 Basis,toddler,🔢,audio/dutch_bak/groep1_basis/0834.mp3
+nl-bak-groep1_basis-0835,u,,,"Kijk, dit is u.",Groep 1 Basis,toddler,🤝,audio/dutch_bak/groep1_basis/0835.mp3
+nl-bak-groep1_basis-0836,uil,,,"Kijk, dit is uil.",Groep 1 Basis,toddler,🚜,audio/dutch_bak/groep1_basis/0836.mp3
+nl-bak-groep1_basis-0837,uit (afkomstig),,,"Kijk, dit is uit.",Groep 1 Basis,toddler,⚽,audio/dutch_bak/groep1_basis/0837.mp3
+nl-bak-groep1_basis-0838,uitdoen (kleren),,,"Kijk, dit is uitdoen.",Groep 1 Basis,toddler,👕,audio/dutch_bak/groep1_basis/0838.mp3
+nl-bak-groep1_basis-0839,uittrekken (kleren),,,"Kijk, dit is uittrekken.",Groep 1 Basis,toddler,👕,audio/dutch_bak/groep1_basis/0839.mp3
+nl-bak-groep1_basis-0840,uur,,,"Kijk, dit is uur.",Groep 1 Basis,toddler,🕒,audio/dutch_bak/groep1_basis/0840.mp3
+nl-bak-groep1_basis-0841,vaak,,,"Kijk, dit is vaak.",Groep 1 Basis,toddler,🕒,audio/dutch_bak/groep1_basis/0841.mp3
+nl-bak-groep1_basis-0842,vaas,,,"Kijk, dit is vaas.",Groep 1 Basis,toddler,🏠,audio/dutch_bak/groep1_basis/0842.mp3
+nl-bak-groep1_basis-0843,vader,,,"Kijk, dit is vader.",Groep 1 Basis,toddler,👋,audio/dutch_bak/groep1_basis/0843.mp3
+nl-bak-groep1_basis-0844,vakantie,,,"Kijk, dit is vakantie.",Groep 1 Basis,toddler,✈️,audio/dutch_bak/groep1_basis/0844.mp3
+nl-bak-groep1_basis-0845,vallen,,,"Kijk, dit is vallen.",Groep 1 Basis,toddler,⚽,audio/dutch_bak/groep1_basis/0845.mp3
+nl-bak-groep1_basis-0846,van (bezit),,,"Kijk, dit is van.",Groep 1 Basis,toddler,🤝,audio/dutch_bak/groep1_basis/0846.mp3
+nl-bak-groep1_basis-0847,vandaag,,,"Kijk, dit is vandaag.",Groep 1 Basis,toddler,⭕,audio/dutch_bak/groep1_basis/0847.mp3
+nl-bak-groep1_basis-0848,vangen,,,"Kijk, dit is vangen.",Groep 1 Basis,toddler,⚽,audio/dutch_bak/groep1_basis/0848.mp3
+nl-bak-groep1_basis-0849,varen,,,"Kijk, dit is varen.",Groep 1 Basis,toddler,✈️,audio/dutch_bak/groep1_basis/0849.mp3
+nl-bak-groep1_basis-0850,varken,,,"Kijk, dit is varken.",Groep 1 Basis,toddler,🚜,audio/dutch_bak/groep1_basis/0850.mp3
+nl-bak-groep1_basis-0851,vast (zeker),,,"Kijk, dit is vast.",Groep 1 Basis,toddler,💭,audio/dutch_bak/groep1_basis/0851.mp3
+nl-bak-groep1_basis-0852,vast(houden),,,"Kijk, dit is vast.",Groep 1 Basis,toddler,🎨,audio/dutch_bak/groep1_basis/0852.mp3
+nl-bak-groep1_basis-0853,vechten,,,"Kijk, dit is vechten.",Groep 1 Basis,toddler,🤝,audio/dutch_bak/groep1_basis/0853.mp3
+nl-bak-groep1_basis-0854,veel - meer - meest,,,"Kijk, dit is veel - meer - meest.",Groep 1 Basis,toddler,,audio/dutch_bak/groep1_basis/0854.mp3
+nl-bak-groep1_basis-0855,vegen,,,"Kijk, dit is vegen.",Groep 1 Basis,toddler,🏫,audio/dutch_bak/groep1_basis/0855.mp3
+nl-bak-groep1_basis-0856,ver - verder - verst,,,"Kijk, dit is ver - verder - verst.",Groep 1 Basis,toddler,🧭,audio/dutch_bak/groep1_basis/0856.mp3
+nl-bak-groep1_basis-0857,ver weg,,,"Kijk, dit is ver weg.",Groep 1 Basis,toddler,🧭,audio/dutch_bak/groep1_basis/0857.mp3
+nl-bak-groep1_basis-0858,verder (voorts),,,"Kijk, dit is verder.",Groep 1 Basis,toddler,,audio/dutch_bak/groep1_basis/0858.mp3
+nl-bak-groep1_basis-0859,verdrietig,,,"Kijk, dit is verdrietig.",Groep 1 Basis,toddler,❤️,audio/dutch_bak/groep1_basis/0859.mp3
+nl-bak-groep1_basis-0860,verdwijnen,,,"Kijk, dit is verdwijnen.",Groep 1 Basis,toddler,,audio/dutch_bak/groep1_basis/0860.mp3
+nl-bak-groep1_basis-0861,verf,,,"Kijk, dit is verf.",Groep 1 Basis,toddler,✂️,audio/dutch_bak/groep1_basis/0861.mp3
+nl-bak-groep1_basis-0862,vergeten,,,"Kijk, dit is vergeten.",Groep 1 Basis,toddler,💭,audio/dutch_bak/groep1_basis/0862.mp3
+nl-bak-groep1_basis-0863,verhaal,,,"Kijk, dit is verhaal.",Groep 1 Basis,toddler,🏃,audio/dutch_bak/groep1_basis/0863.mp3
+nl-bak-groep1_basis-0864,verjaardag,,,"Kijk, dit is verjaardag.",Groep 1 Basis,toddler,🎂,audio/dutch_bak/groep1_basis/0864.mp3
+nl-bak-groep1_basis-0865,verkeerd,,,"Kijk, dit is verkeerd.",Groep 1 Basis,toddler,🧸,audio/dutch_bak/groep1_basis/0865.mp3
+nl-bak-groep1_basis-0866,verkouden,,,"Kijk, dit is verkouden.",Groep 1 Basis,toddler,🤒,audio/dutch_bak/groep1_basis/0866.mp3
+nl-bak-groep1_basis-0867,verstaan,,,"Kijk, dit is verstaan.",Groep 1 Basis,toddler,👀,audio/dutch_bak/groep1_basis/0867.mp3
+nl-bak-groep1_basis-0868,verstoppen,,,"Kijk, dit is verstoppen.",Groep 1 Basis,toddler,⚽,audio/dutch_bak/groep1_basis/0868.mp3
+nl-bak-groep1_basis-0869,vertellen,,,"Kijk, dit is vertellen.",Groep 1 Basis,toddler,💬,audio/dutch_bak/groep1_basis/0869.mp3
+nl-bak-groep1_basis-0870,verven,,,"Kijk, dit is verven.",Groep 1 Basis,toddler,🎨,audio/dutch_bak/groep1_basis/0870.mp3
+nl-bak-groep1_basis-0871,veter,,,"Kijk, dit is veter.",Groep 1 Basis,toddler,👕,audio/dutch_bak/groep1_basis/0871.mp3
+nl-bak-groep1_basis-0872,vier,,,"Kijk, dit is vier.",Groep 1 Basis,toddler,🔢,audio/dutch_bak/groep1_basis/0872.mp3
+nl-bak-groep1_basis-0873,vieren,,,"Kijk, dit is vieren.",Groep 1 Basis,toddler,,audio/dutch_bak/groep1_basis/0873.mp3
+nl-bak-groep1_basis-0874,vies (vuil),,,"Kijk, dit is vies.",Groep 1 Basis,toddler,🍽️,audio/dutch_bak/groep1_basis/0874.mp3
+nl-bak-groep1_basis-0875,vijf,,,"Kijk, dit is vijf.",Groep 1 Basis,toddler,🔢,audio/dutch_bak/groep1_basis/0875.mp3
+nl-bak-groep1_basis-0876,vinden (mening),,,"Kijk, dit is vinden.",Groep 1 Basis,toddler,💭,audio/dutch_bak/groep1_basis/0876.mp3
+nl-bak-groep1_basis-0877,vinden (terug),,,"Kijk, dit is vinden.",Groep 1 Basis,toddler,🧸,audio/dutch_bak/groep1_basis/0877.mp3
+nl-bak-groep1_basis-0878,vinger,,,"Kijk, dit is vinger.",Groep 1 Basis,toddler,👀,audio/dutch_bak/groep1_basis/0878.mp3
+nl-bak-groep1_basis-0879,vis,,,"Kijk, dit is vis.",Groep 1 Basis,toddler,🍽️,audio/dutch_bak/groep1_basis/0879.mp3
+nl-bak-groep1_basis-0880,vlag,,,"Kijk, dit is vlag.",Groep 1 Basis,toddler,🎡,audio/dutch_bak/groep1_basis/0880.mp3
+nl-bak-groep1_basis-0881,vlees,,,"Kijk, dit is vlees.",Groep 1 Basis,toddler,🍽️,audio/dutch_bak/groep1_basis/0881.mp3
+nl-bak-groep1_basis-0882,vlieg,,,"Kijk, dit is vlieg.",Groep 1 Basis,toddler,🐞,audio/dutch_bak/groep1_basis/0882.mp3
+nl-bak-groep1_basis-0883,vliegen,,,"Kijk, dit is vliegen.",Groep 1 Basis,toddler,✈️,audio/dutch_bak/groep1_basis/0883.mp3
+nl-bak-groep1_basis-0884,vliegtuig,,,"Kijk, dit is vliegtuig.",Groep 1 Basis,toddler,✈️,audio/dutch_bak/groep1_basis/0884.mp3
+nl-bak-groep1_basis-0885,vlinder,,,"Kijk, dit is vlinder.",Groep 1 Basis,toddler,🐞,audio/dutch_bak/groep1_basis/0885.mp3
+nl-bak-groep1_basis-0886,vlug,,,"Kijk, dit is vlug.",Groep 1 Basis,toddler,🕒,audio/dutch_bak/groep1_basis/0886.mp3
+nl-bak-groep1_basis-0887,voelen,,,"Kijk, dit is voelen.",Groep 1 Basis,toddler,👀,audio/dutch_bak/groep1_basis/0887.mp3
+nl-bak-groep1_basis-0888,voet,,,"Kijk, dit is voet.",Groep 1 Basis,toddler,🧍,audio/dutch_bak/groep1_basis/0888.mp3
+nl-bak-groep1_basis-0889,voetbal,,,"Kijk, dit is voetbal.",Groep 1 Basis,toddler,⚽,audio/dutch_bak/groep1_basis/0889.mp3
+nl-bak-groep1_basis-0890,voetballen,,,"Kijk, dit is voetballen.",Groep 1 Basis,toddler,⚽,audio/dutch_bak/groep1_basis/0890.mp3
+nl-bak-groep1_basis-0891,vogel / vogeltje,,,"Kijk, dit is vogel / vogeltje.",Groep 1 Basis,toddler,,audio/dutch_bak/groep1_basis/0891.mp3
+nl-bak-groep1_basis-0892,vol,,,"Kijk, dit is vol.",Groep 1 Basis,toddler,💬,audio/dutch_bak/groep1_basis/0892.mp3
+nl-bak-groep1_basis-0893,volgend,,,"Kijk, dit is volgend.",Groep 1 Basis,toddler,🕒,audio/dutch_bak/groep1_basis/0893.mp3
+nl-bak-groep1_basis-0894,volgens,,,"Kijk, dit is volgens.",Groep 1 Basis,toddler,💭,audio/dutch_bak/groep1_basis/0894.mp3
+nl-bak-groep1_basis-0895,voor,,,"Kijk, dit is voor.",Groep 1 Basis,toddler,💬,audio/dutch_bak/groep1_basis/0895.mp3
+nl-bak-groep1_basis-0896,voordat,,,"Kijk, dit is voordat.",Groep 1 Basis,toddler,🕒,audio/dutch_bak/groep1_basis/0896.mp3
+nl-bak-groep1_basis-0897,voorlezen,,,"Kijk, dit is voorlezen.",Groep 1 Basis,toddler,⭕,audio/dutch_bak/groep1_basis/0897.mp3
+nl-bak-groep1_basis-0898,voorzichtig,,,"Kijk, dit is voorzichtig.",Groep 1 Basis,toddler,⚽,audio/dutch_bak/groep1_basis/0898.mp3
+nl-bak-groep1_basis-0899,vorig,,,"Kijk, dit is vorig.",Groep 1 Basis,toddler,🕒,audio/dutch_bak/groep1_basis/0899.mp3
+nl-bak-groep1_basis-0900,vork,,,"Kijk, dit is vork.",Groep 1 Basis,toddler,🍽️,audio/dutch_bak/groep1_basis/0900.mp3
+nl-bak-groep1_basis-0901,vos,,,"Kijk, dit is vos.",Groep 1 Basis,toddler,🚜,audio/dutch_bak/groep1_basis/0901.mp3
+nl-bak-groep1_basis-0902,vouwen,,,"Kijk, dit is vouwen.",Groep 1 Basis,toddler,✂️,audio/dutch_bak/groep1_basis/0902.mp3
+nl-bak-groep1_basis-0903,vrachtauto,,,"Kijk, dit is vrachtauto.",Groep 1 Basis,toddler,🚦,audio/dutch_bak/groep1_basis/0903.mp3
+nl-bak-groep1_basis-0904,vragen,,,"Kijk, dit is vragen.",Groep 1 Basis,toddler,💬,audio/dutch_bak/groep1_basis/0904.mp3
+nl-bak-groep1_basis-0905,vriend / vriendje,,,"Kijk, dit is vriend / vriendje.",Groep 1 Basis,toddler,🤝,audio/dutch_bak/groep1_basis/0905.mp3
+nl-bak-groep1_basis-0906,vrouw,,,"Kijk, dit is vrouw.",Groep 1 Basis,toddler,👨‍👩‍👧‍👦,audio/dutch_bak/groep1_basis/0906.mp3
+nl-bak-groep1_basis-0907,vuur,,,"Kijk, dit is vuur.",Groep 1 Basis,toddler,,audio/dutch_bak/groep1_basis/0907.mp3
+nl-bak-groep1_basis-0908,waar,,,"Kijk, dit is waar.",Groep 1 Basis,toddler,📐,audio/dutch_bak/groep1_basis/0908.mp3
+nl-bak-groep1_basis-0909,waar (echt),,,"Kijk, dit is waar.",Groep 1 Basis,toddler,💭,audio/dutch_bak/groep1_basis/0909.mp3
+nl-bak-groep1_basis-0910,waarheen / waarnaartoe,,,"Kijk, dit is waarheen / waarnaartoe.",Groep 1 Basis,toddler,,audio/dutch_bak/groep1_basis/0910.mp3
+nl-bak-groep1_basis-0911,waarom,,,"Kijk, dit is waarom.",Groep 1 Basis,toddler,❓,audio/dutch_bak/groep1_basis/0911.mp3
+nl-bak-groep1_basis-0912,wachten,,,"Kijk, dit is wachten.",Groep 1 Basis,toddler,🚦,audio/dutch_bak/groep1_basis/0912.mp3
+nl-bak-groep1_basis-0913,wagen / wagentje,,,"Kijk, dit is wagen / wagentje.",Groep 1 Basis,toddler,,audio/dutch_bak/groep1_basis/0913.mp3
+nl-bak-groep1_basis-0914,wakker,,,"Kijk, dit is wakker.",Groep 1 Basis,toddler,🕒,audio/dutch_bak/groep1_basis/0914.mp3
+nl-bak-groep1_basis-0915,wang,,,"Kijk, dit is wang.",Groep 1 Basis,toddler,🧍,audio/dutch_bak/groep1_basis/0915.mp3
+nl-bak-groep1_basis-0916,wanneer,,,"Kijk, dit is wanneer.",Groep 1 Basis,toddler,,audio/dutch_bak/groep1_basis/0916.mp3
+nl-bak-groep1_basis-0917,want (voegwoord),,,"Kijk, dit is want.",Groep 1 Basis,toddler,👕,audio/dutch_bak/groep1_basis/0917.mp3
+nl-bak-groep1_basis-0918,want (handschoen),,,"Kijk, dit is want.",Groep 1 Basis,toddler,👕,audio/dutch_bak/groep1_basis/0918.mp3
+nl-bak-groep1_basis-0919,warm,,,"Kijk, dit is warm.",Groep 1 Basis,toddler,🧼,audio/dutch_bak/groep1_basis/0919.mp3
+nl-bak-groep1_basis-0920,wassen,,,"Kijk, dit is wassen.",Groep 1 Basis,toddler,🧼,audio/dutch_bak/groep1_basis/0920.mp3
+nl-bak-groep1_basis-0921,wat,,,"Kijk, dit is wat.",Groep 1 Basis,toddler,❓,audio/dutch_bak/groep1_basis/0921.mp3
+nl-bak-groep1_basis-0922,water,,,"Kijk, dit is water.",Groep 1 Basis,toddler,🧼,audio/dutch_bak/groep1_basis/0922.mp3
+nl-bak-groep1_basis-0923,wc,,,"Kijk, dit is wc.",Groep 1 Basis,toddler,🧼,audio/dutch_bak/groep1_basis/0923.mp3
+nl-bak-groep1_basis-0924,wc-papier,,,"Kijk, dit is wc-papier.",Groep 1 Basis,toddler,🧼,audio/dutch_bak/groep1_basis/0924.mp3
+nl-bak-groep1_basis-0925,we / wij,,,"Kijk, dit is we / wij.",Groep 1 Basis,toddler,🤝,audio/dutch_bak/groep1_basis/0925.mp3
+nl-bak-groep1_basis-0926,week,,,"Kijk, dit is week.",Groep 1 Basis,toddler,⭕,audio/dutch_bak/groep1_basis/0926.mp3
+nl-bak-groep1_basis-0927,weer (nog eens),,,"Kijk, dit is weer.",Groep 1 Basis,toddler,🕒,audio/dutch_bak/groep1_basis/0927.mp3
+nl-bak-groep1_basis-0928,weer (znw),,,"Kijk, dit is weer.",Groep 1 Basis,toddler,🕒,audio/dutch_bak/groep1_basis/0928.mp3
+nl-bak-groep1_basis-0929,weg (znw),,,"Kijk, dit is weg.",Groep 1 Basis,toddler,🧸,audio/dutch_bak/groep1_basis/0929.mp3
+nl-bak-groep1_basis-0930,weg (bijw.),,,"Kijk, dit is weg.",Groep 1 Basis,toddler,🧸,audio/dutch_bak/groep1_basis/0930.mp3
+nl-bak-groep1_basis-0931,wegleggen,,,"Kijk, dit is wegleggen.",Groep 1 Basis,toddler,🏫,audio/dutch_bak/groep1_basis/0931.mp3
+nl-bak-groep1_basis-0932,wei,,,"Kijk, dit is wei.",Groep 1 Basis,toddler,🌦️,audio/dutch_bak/groep1_basis/0932.mp3
+nl-bak-groep1_basis-0933,weinig - minder - minst,,,"Kijk, dit is weinig - minder - minst.",Groep 1 Basis,toddler,,audio/dutch_bak/groep1_basis/0933.mp3
+nl-bak-groep1_basis-0934,wel,,,"Kijk, dit is wel.",Groep 1 Basis,toddler,💬,audio/dutch_bak/groep1_basis/0934.mp3
+nl-bak-groep1_basis-0935,welk,,,"Kijk, dit is welk.",Groep 1 Basis,toddler,❓,audio/dutch_bak/groep1_basis/0935.mp3
+nl-bak-groep1_basis-0936,welterusten,,,"Kijk, dit is welterusten.",Groep 1 Basis,toddler,👋,audio/dutch_bak/groep1_basis/0936.mp3
+nl-bak-groep1_basis-0937,wereld,,,"Kijk, dit is wereld.",Groep 1 Basis,toddler,✈️,audio/dutch_bak/groep1_basis/0937.mp3
+nl-bak-groep1_basis-0938,werk / werkje,,,"Kijk, dit is werk / werkje.",Groep 1 Basis,toddler,✂️,audio/dutch_bak/groep1_basis/0938.mp3
+nl-bak-groep1_basis-0939,werken,,,"Kijk, dit is werken.",Groep 1 Basis,toddler,🧸,audio/dutch_bak/groep1_basis/0939.mp3
+nl-bak-groep1_basis-0940,weten,,,"Kijk, dit is weten.",Groep 1 Basis,toddler,💭,audio/dutch_bak/groep1_basis/0940.mp3
+nl-bak-groep1_basis-0941,wie,,,"Kijk, dit is wie.",Groep 1 Basis,toddler,❓,audio/dutch_bak/groep1_basis/0941.mp3
+nl-bak-groep1_basis-0942,wieg,,,"Kijk, dit is wieg.",Groep 1 Basis,toddler,🧸,audio/dutch_bak/groep1_basis/0942.mp3
+nl-bak-groep1_basis-0943,wiel,,,"Kijk, dit is wiel.",Groep 1 Basis,toddler,⚽,audio/dutch_bak/groep1_basis/0943.mp3
+nl-bak-groep1_basis-0944,wijzen,,,"Kijk, dit is wijzen.",Groep 1 Basis,toddler,🏃,audio/dutch_bak/groep1_basis/0944.mp3
+nl-bak-groep1_basis-0945,willen,,,"Kijk, dit is willen.",Groep 1 Basis,toddler,📚,audio/dutch_bak/groep1_basis/0945.mp3
+nl-bak-groep1_basis-0946,wind,,,"Kijk, dit is wind.",Groep 1 Basis,toddler,🌦️,audio/dutch_bak/groep1_basis/0946.mp3
+nl-bak-groep1_basis-0947,winkel,,,"Kijk, dit is winkel.",Groep 1 Basis,toddler,🛒,audio/dutch_bak/groep1_basis/0947.mp3
+nl-bak-groep1_basis-0948,winter,,,"Kijk, dit is winter.",Groep 1 Basis,toddler,🌦️,audio/dutch_bak/groep1_basis/0948.mp3
+nl-bak-groep1_basis-0949,wip,,,"Kijk, dit is wip.",Groep 1 Basis,toddler,⚽,audio/dutch_bak/groep1_basis/0949.mp3
+nl-bak-groep1_basis-0950,wit,,,"Kijk, dit is wit.",Groep 1 Basis,toddler,🎨,audio/dutch_bak/groep1_basis/0950.mp3
+nl-bak-groep1_basis-0951,wolf,,,"Kijk, dit is wolf.",Groep 1 Basis,toddler,🚜,audio/dutch_bak/groep1_basis/0951.mp3
+nl-bak-groep1_basis-0952,wolk,,,"Kijk, dit is wolk.",Groep 1 Basis,toddler,🌦️,audio/dutch_bak/groep1_basis/0952.mp3
+nl-bak-groep1_basis-0953,wonen,,,"Kijk, dit is wonen.",Groep 1 Basis,toddler,🏠,audio/dutch_bak/groep1_basis/0953.mp3
+nl-bak-groep1_basis-0954,woord,,,"Kijk, dit is woord.",Groep 1 Basis,toddler,📖,audio/dutch_bak/groep1_basis/0954.mp3
+nl-bak-groep1_basis-0955,worden,,,"Kijk, dit is worden.",Groep 1 Basis,toddler,🏃,audio/dutch_bak/groep1_basis/0955.mp3
+nl-bak-groep1_basis-0956,worst,,,"Kijk, dit is worst.",Groep 1 Basis,toddler,🍽️,audio/dutch_bak/groep1_basis/0956.mp3
+nl-bak-groep1_basis-0957,wortel,,,"Kijk, dit is wortel.",Groep 1 Basis,toddler,🍽️,audio/dutch_bak/groep1_basis/0957.mp3
+nl-bak-groep1_basis-0958,yoghurt,,,"Kijk, dit is yoghurt.",Groep 1 Basis,toddler,🍽️,audio/dutch_bak/groep1_basis/0958.mp3
+nl-bak-groep1_basis-0959,zacht (geluid),,,"Kijk, dit is zacht.",Groep 1 Basis,toddler,❤️,audio/dutch_bak/groep1_basis/0959.mp3
+nl-bak-groep1_basis-0960,zacht (voelen),,,"Kijk, dit is zacht.",Groep 1 Basis,toddler,❤️,audio/dutch_bak/groep1_basis/0960.mp3
+nl-bak-groep1_basis-0961,zak,,,"Kijk, dit is zak.",Groep 1 Basis,toddler,🏫,audio/dutch_bak/groep1_basis/0961.mp3
+nl-bak-groep1_basis-0962,zakdoek,,,"Kijk, dit is zakdoek.",Groep 1 Basis,toddler,❤️,audio/dutch_bak/groep1_basis/0962.mp3
+nl-bak-groep1_basis-0963,zand,,,"Kijk, dit is zand.",Groep 1 Basis,toddler,⚽,audio/dutch_bak/groep1_basis/0963.mp3
+nl-bak-groep1_basis-0964,zandbak,,,"Kijk, dit is zandbak.",Groep 1 Basis,toddler,⚽,audio/dutch_bak/groep1_basis/0964.mp3
+nl-bak-groep1_basis-0965,ze / zij,,,"Kijk, dit is ze / zij.",Groep 1 Basis,toddler,🤝,audio/dutch_bak/groep1_basis/0965.mp3
+nl-bak-groep1_basis-0966,zebra,,,"Kijk, dit is zebra.",Groep 1 Basis,toddler,🦁,audio/dutch_bak/groep1_basis/0966.mp3
+nl-bak-groep1_basis-0967,zee,,,"Kijk, dit is zee.",Groep 1 Basis,toddler,✈️,audio/dutch_bak/groep1_basis/0967.mp3
+nl-bak-groep1_basis-0968,zeep,,,"Kijk, dit is zeep.",Groep 1 Basis,toddler,🧼,audio/dutch_bak/groep1_basis/0968.mp3
+nl-bak-groep1_basis-0969,zeer (doet zeer),,,"Kijk, dit is zeer.",Groep 1 Basis,toddler,👨‍👩‍👧‍👦,audio/dutch_bak/groep1_basis/0969.mp3
+nl-bak-groep1_basis-0970,zeg (tussenw.),,,"Kijk, dit is zeg.",Groep 1 Basis,toddler,🤝,audio/dutch_bak/groep1_basis/0970.mp3
+nl-bak-groep1_basis-0971,zeggen,,,"Kijk, dit is zeggen.",Groep 1 Basis,toddler,⭕,audio/dutch_bak/groep1_basis/0971.mp3
+nl-bak-groep1_basis-0972,zeker,,,"Kijk, dit is zeker.",Groep 1 Basis,toddler,💭,audio/dutch_bak/groep1_basis/0972.mp3
+nl-bak-groep1_basis-0973,zelf,,,"Kijk, dit is zelf.",Groep 1 Basis,toddler,🤝,audio/dutch_bak/groep1_basis/0973.mp3
+nl-bak-groep1_basis-0974,zes,,,"Kijk, dit is zes.",Groep 1 Basis,toddler,🔢,audio/dutch_bak/groep1_basis/0974.mp3
+nl-bak-groep1_basis-0975,zetten,,,"Kijk, dit is zetten.",Groep 1 Basis,toddler,🏃,audio/dutch_bak/groep1_basis/0975.mp3
+nl-bak-groep1_basis-0976,zeven,,,"Kijk, dit is zeven.",Groep 1 Basis,toddler,🔢,audio/dutch_bak/groep1_basis/0976.mp3
+nl-bak-groep1_basis-0977,zich,,,"Kijk, dit is zich.",Groep 1 Basis,toddler,🤝,audio/dutch_bak/groep1_basis/0977.mp3
+nl-bak-groep1_basis-0978,ziek,,,"Kijk, dit is ziek.",Groep 1 Basis,toddler,,audio/dutch_bak/groep1_basis/0978.mp3
+nl-bak-groep1_basis-0979,ziekenhuis,,,"Kijk, dit is ziekenhuis.",Groep 1 Basis,toddler,🤒,audio/dutch_bak/groep1_basis/0979.mp3
+nl-bak-groep1_basis-0980,zien,,,"Kijk, dit is zien.",Groep 1 Basis,toddler,👀,audio/dutch_bak/groep1_basis/0980.mp3
+nl-bak-groep1_basis-0981,zijn (ww),,,"Kijk, dit is zijn.",Groep 1 Basis,toddler,🏃,audio/dutch_bak/groep1_basis/0981.mp3
+nl-bak-groep1_basis-0982,zijn (bez. vnw),,,"Kijk, dit is zijn.",Groep 1 Basis,toddler,🏃,audio/dutch_bak/groep1_basis/0982.mp3
+nl-bak-groep1_basis-0983,zingen,,,"Kijk, dit is zingen.",Groep 1 Basis,toddler,🎵,audio/dutch_bak/groep1_basis/0983.mp3
+nl-bak-groep1_basis-0984,zitten,,,"Kijk, dit is zitten.",Groep 1 Basis,toddler,⚽,audio/dutch_bak/groep1_basis/0984.mp3
+nl-bak-groep1_basis-0985,zo,,,"Kijk, dit is zo.",Groep 1 Basis,toddler,💬,audio/dutch_bak/groep1_basis/0985.mp3
+nl-bak-groep1_basis-0986,zo (dadelijk),,,"Kijk, dit is zo.",Groep 1 Basis,toddler,🕒,audio/dutch_bak/groep1_basis/0986.mp3
+nl-bak-groep1_basis-0987,zoals,,,"Kijk, dit is zoals.",Groep 1 Basis,toddler,⚖️,audio/dutch_bak/groep1_basis/0987.mp3
+nl-bak-groep1_basis-0988,zoeken,,,"Kijk, dit is zoeken.",Groep 1 Basis,toddler,⚽,audio/dutch_bak/groep1_basis/0988.mp3
+nl-bak-groep1_basis-0989,zoet,,,"Kijk, dit is zoet.",Groep 1 Basis,toddler,😋,audio/dutch_bak/groep1_basis/0989.mp3
+nl-bak-groep1_basis-0990,zomaar,,,"Kijk, dit is zomaar.",Groep 1 Basis,toddler,💭,audio/dutch_bak/groep1_basis/0990.mp3
+nl-bak-groep1_basis-0991,zomer,,,"Kijk, dit is zomer.",Groep 1 Basis,toddler,🌦️,audio/dutch_bak/groep1_basis/0991.mp3
+nl-bak-groep1_basis-0992,zon,,,"Kijk, dit is zon.",Groep 1 Basis,toddler,🕒,audio/dutch_bak/groep1_basis/0992.mp3
+nl-bak-groep1_basis-0993,zonder,,,"Kijk, dit is zonder.",Groep 1 Basis,toddler,🤝,audio/dutch_bak/groep1_basis/0993.mp3
+nl-bak-groep1_basis-0994,zorgen,,,"Kijk, dit is zorgen.",Groep 1 Basis,toddler,🧸,audio/dutch_bak/groep1_basis/0994.mp3
+nl-bak-groep1_basis-0995,zout,,,"Kijk, dit is zout.",Groep 1 Basis,toddler,😋,audio/dutch_bak/groep1_basis/0995.mp3
+nl-bak-groep1_basis-0996,zoveel,,,"Kijk, dit is zoveel.",Groep 1 Basis,toddler,🔢,audio/dutch_bak/groep1_basis/0996.mp3
+nl-bak-groep1_basis-0997,zuchten,,,"Kijk, dit is zuchten.",Groep 1 Basis,toddler,❤️,audio/dutch_bak/groep1_basis/0997.mp3
+nl-bak-groep1_basis-0998,zullen,,,"Kijk, dit is zullen.",Groep 1 Basis,toddler,📚,audio/dutch_bak/groep1_basis/0998.mp3
+nl-bak-groep1_basis-0999,zus / zusje,,,"Kijk, dit is zus / zusje.",Groep 1 Basis,toddler,,audio/dutch_bak/groep1_basis/0999.mp3
+nl-bak-groep1_basis-1000,zuur,,,"Kijk, dit is zuur.",Groep 1 Basis,toddler,😋,audio/dutch_bak/groep1_basis/1000.mp3
+nl-bak-groep1_basis-1001,zwaaien,,,"Kijk, dit is zwaaien.",Groep 1 Basis,toddler,🙋,audio/dutch_bak/groep1_basis/1001.mp3
+nl-bak-groep1_basis-1002,zwart,,,"Kijk, dit is zwart.",Groep 1 Basis,toddler,🎨,audio/dutch_bak/groep1_basis/1002.mp3
+nl-bak-groep1_basis-1003,zwemmen,,,"Kijk, dit is zwemmen.",Groep 1 Basis,toddler,⚽,audio/dutch_bak/groep1_basis/1003.mp3

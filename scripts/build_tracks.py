@@ -13,6 +13,7 @@ import sys
 import urllib.error
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor, as_completed
+from html.parser import HTMLParser
 from pathlib import Path
 from typing import Iterable
 
@@ -23,6 +24,7 @@ CSV_FIELDS = (
     "word",
     "phonetic",
     "translation",
+    "example",
     "level",
     "category",
     "icon",
@@ -48,16 +50,136 @@ HSK_LEVELS = (
     ("hsk6", "HSK6", "HSK 6 (Proficient)", "6"),
     ("hsk7-9", "HSK7-9", "HSK 7-9 (Advanced)", "7-9"),
 )
+KENNISNET_LISTS = (
+    ("groep1_basis", "Groep 1 Basis", "Basiswoorden_groep_1", 1003),
+    ("groep1_uitbreiding", "Groep 1 Uitbreiding", "Basiswoorden_groep_1_uitbreiding", 505),
+    ("groep2_basis", "Groep 2 Basis", "Basiswoorden_groep_2", 1009),
+    ("groep2_uitbreiding", "Groep 2 Uitbreiding", "Basiswoorden_groep_2_uitbreiding", 502),
+)
+KENNISNET_THEME_PAGES = {
+    "groep1": "Groep_1_op_thema",
+    "groep2": "Groep_2_op_thema",
+}
+KENNISNET_BASE_URL = "https://woorden.wiki.kennisnet.nl/"
+BAK_THEME_ICONS = {
+    "algemeen": "📚",
+    "mensen": "👨‍👩‍👧‍👦",
+    "werkwoorden": "🏃",
+    "sociale vaardigheden": "🤝",
+    "groeten - welkom & afscheid": "👋",
+    "gevoelens": "❤️",
+    "omgaan met elkaar": "🤝",
+    "lichaam": "🧍",
+    "lichaamsdelen": "🧍",
+    "zintuigen": "👀",
+    "persoonlijke verzorging": "🧼",
+    "eruitzien / kleren": "👕",
+    "wassen en plassen": "🧼",
+    "ziek": "🤒",
+    "eten en drinken": "🍽️",
+    "eten": "🍽️",
+    "drinken": "🥤",
+    "fruit": "🍎",
+    "snoep": "🍬",
+    "smaken": "😋",
+    "koken": "🍳",
+    "boodschappen doen": "🛒",
+    "op school": "🏫",
+    "wegwijs in de groep": "🏫",
+    "kringroutines": "⭕",
+    "instructietaal/denktaal": "💭",
+    "doen": "🏃",
+    "denken": "💭",
+    "communiceren": "💬",
+    "overig": "📚",
+    "belangrijke woordjes": "🔤",
+    "vraagwoorden": "❓",
+    "spelen en werken": "🧸",
+    "omgaan met spullen": "🧸",
+    "knutselen": "✂️",
+    "knutselen en tekenen": "🎨",
+    "tekenen": "🎨",
+    "schrijven": "✍️",
+    "speelgoed": "🧸",
+    "rollenspel en sprookjes": "🧚",
+    "kleuren": "🎨",
+    "kleuren extra": "🎨",
+    "muziek en geluid": "🎵",
+    "geluid en muziek": "🎵",
+    "bewegen & spelen": "⚽",
+    "feest": "🎉",
+    "feest vieren": "🎉",
+    "verjaardag": "🎂",
+    "uitjes": "🎡",
+    "kerst": "🎄",
+    "sinterklaas": "🎁",
+    "rekenen - vergelijken - ruimte en tijd": "🔢",
+    "rekenen / hoeveelheid": "🔢",
+    "hoeveelheid": "🔢",
+    "vergelijken": "⚖️",
+    "ordenen & vergelijken & meten": "⚖️",
+    "ruimte": "🌌",
+    "richting / de weg": "🧭",
+    "vormen": "🔺",
+    "tijdsbeleving en tijdsbesef": "🕒",
+    "dagen en maanden": "📅",
+    "tijd": "🕒",
+    "in en om het huis": "🏠",
+    "huis": "🏠",
+    "huis - werken": "🧹",
+    "thuis": "🏠",
+    "buren": "🏘️",
+    "familie": "👨‍👩‍👧‍👦",
+    "kleding en uiterlijk": "👕",
+    "straat & verkeer": "🚦",
+    "op straat": "🚦",
+    "vervoer / verkeer": "🚌",
+    "op reis": "✈️",
+    "vakantie / op reis": "✈️",
+    "natuur": "🌿",
+    "water": "💧",
+    "vuur": "🔥",
+    "dieren": "🐾",
+    "huisdieren": "🐾",
+    "tuin en park": "🌳",
+    "kleine diertjes": "🐞",
+    "boerderij": "🚜",
+    "dierentuin": "🦁",
+    "planten": "🌱",
+    "planten en bloemen": "🌷",
+    "seizoenen & weer": "🌦️",
+    "weer / de seizoenen": "🌦️",
+    "beleefd zijn": "🙏",
+    "brandweer": "🚒",
+    "instructietaal / schooltaal": "💬",
+    "kringconventies": "⭕",
+    "lezen en schrijven": "📖",
+    "lichaamstaal": "🙋",
+    "school": "🏫",
+    "spel en sport": "⚽",
+    "tellen en getalsbegrip": "🔢",
+    "ruimtelijke en meetkundige oriëntatie": "📐",
+    "woonomgeving": "🏠",
+    "ziek zijn": "🤒",
+    "extra": "✨",
+}
 
 
-def _fallback_rows(text: str) -> list[tuple[str, str, str, str]]:
+def _fallback_rows(text: str) -> list[tuple[str, str, str, str, str]]:
     rows = []
     for line in text.strip().splitlines():
         parts = line.split("|")
-        if len(parts) != 4:
+        if len(parts) == 4:
+            word, phonetic, translation, icon = (part.strip() for part in parts)
+            example = ""
+        elif len(parts) == 5:
+            word, phonetic, translation, example, icon = (
+                part.strip() for part in parts
+            )
+        else:
             raise ValueError(f"Invalid fallback row: {line}")
-        rows.append((part.strip() for part in parts))
-    return [tuple(row) for row in rows]  # type: ignore[return-value]
+        rows.append((word, phonetic, translation, example, icon))
+    return rows
 
 
 # Each fallback has at least 15 original starter entries so offline builds remain usable.
@@ -170,144 +292,159 @@ HSK_FALLBACKS = {
 }
 
 CANTONESE_FALLBACKS = {
-    "pn": _fallback_rows("""我|ngo5|I, me|👶
-你|nei5|you|👶
-爸爸|baa4 baa1|father|👨
-媽媽|maa4 maa1|mother|👩
-屋企|uk1 kei2|home|🏠
-水|seoi2|water|💧
-食|sik6|to eat|🍚
-飲|jam2|to drink|🥤
-手|sau2|hand|✋
-眼|ngaan5|eye|👁️
-耳仔|ji5 zai2|ear|👂
-口|hau2|mouth|👄
-車|ce1|car|🚗
-球|kau4|ball|⚽
-拜拜|baai3 baai3|bye-bye|👋"""),
-    "k1": _fallback_rows("""貓|maau1|cat|🐱
-狗|gau2|dog|🐶
-蘋果|ping4 gwo2|apple|🍎
-香蕉|hoeng1 ziu1|banana|🍌
-巴士|baa1 si2|bus|🚌
-樹|syu6|tree|🌳
-花|faa1|flower|🌼
-鳥|niu5|bird|🐦
-魚|jyu4|fish|🐟
-雨|jyu5|rain|🌧️
-太陽|taai3 joeng4|sun|☀️
-月亮|jyut6 loeng6|moon|🌙
-書|syu1|book|📘
-鞋|haai4|shoe|👟
-朋友|pang4 jau5|friend|🧒"""),
-    "k2": _fallback_rows("""公園|gung1 jyun4|park|🌳
-學校|hok6 haau6|school|🏫
-老師|lou5 si1|teacher|👩‍🏫
-同學|tung4 hok6|classmate|🧒
-早餐|zou2 caan1|breakfast|🍞
-牛奶|ngau4 naai5|milk|🥛
-雞蛋|gai1 daan2|egg|🥚
-衣服|ji1 fuk6|clothes|👕
-帽|mou2|hat|🧢
-雨傘|jyu5 saan3|umbrella|☂️
-屋|uk1|house|🏠
-窗|coeng1|window|🪟
-門|mun4|door|🚪
-高|gou1|tall, high|⬆️
-快|faai3|fast|⚡"""),
-    "k3": _fallback_rows("""早晨|zou2 san4|morning|🌅
-夜晚|je6 maan5|night|🌙
-星期|sing1 kei4|week|📅
-今日|gam1 jat6|today|📆
-聽日|ting1 jat6|tomorrow|📆
-昨天|zok3 tin1|yesterday|📆
-開心|hoi1 sam1|happy|😊
-傷心|soeng1 sam1|sad|😢
-生氣|saang1 hei3|angry|😠
-跑步|paau2 bou6|to run|🏃
-跳舞|tiu3 mou5|to dance|💃
-唱歌|coeng3 go1|to sing|🎤
-畫畫|waak6 waa2|to draw|🎨
-洗手|sai2 sau2|to wash hands|🧼
-刷牙|caat3 ngaa4|to brush teeth|🪥"""),
-    "primary_ks1": _fallback_rows("""家庭|gaa1 ting4|family|🏠
-健康|gin6 hong1|health|❤️
-食物|sik6 mat6|food|🍚
-水果|seoi2 gwo2|fruit|🍎
-蔬菜|so1 coi3|vegetables|🥬
-運動|wan6 dung6|exercise|⚽
-安全|on1 cyun4|safety|🦺
-天氣|tin1 hei3|weather|🌦️
-季節|gwai3 zit3|season|🍂
-動物|dung6 mat6|animal|🐾
-海洋|hoi2 joeng4|ocean|🌊
-交通|gaau1 tung1|transport|🚌
-城市|sing4 si5|city|🏙️
-農場|nung4 coeng4|farm|🚜
-圖書館|tou4 syu1 gun2|library|📚"""),
-    "primary_ks2": _fallback_rows("""自然|zi6 jin4|nature|🌿
-環境|waan4 ging2|environment|🌎
-植物|zin6 mat6|plant|🌱
-昆蟲|kwan1 cung4|insect|🐞
-太空|taai3 hung1|outer space|🚀
-地球|dei6 kau4|Earth|🌍
-科學|fo1 hok6|science|🔬
-歷史|lik6 si2|history|📖
-文化|man4 faa3|culture|🎭
-音樂|jam1 ngok6|music|🎵
-藝術|ngai6 seot6|art|🎨
-社區|se5 keoi1|community|🏘️
-合作|hap6 zok3|cooperation|🤝
-責任|zaak3 jam6|responsibility|✅
-未來|mei6 loi4|future|🔮"""),
+    "pn": _fallback_rows("""我|ngo5|I, me|我叫小明。|👶
+你|nei5|you|你同我一齊玩。|👶
+爸爸|baa4 baa1|father|爸爸陪我去公園。|👨
+媽媽|maa4 maa1|mother|媽媽煮咗好味嘅飯。|👩
+屋企|uk1 kei2|home|我哋返屋企啦。|🏠
+水|seoi2|water|我口渴，要飲水。|💧
+食|sik6|to eat|我食咗一個蘋果。|🍚
+飲|jam2|to drink|小朋友飲水。|🥤
+手|sau2|hand|我用手揸住個球。|✋
+眼|ngaan5|eye|我用眼睛睇圖畫。|👁️
+耳仔|ji5 zai2|ear|我用耳仔聽歌。|👂
+口|hau2|mouth|我用口講早晨。|👄
+車|ce1|car|爸爸揸車送我返學。|🚗
+球|kau4|ball|我同朋友踢波。|⚽
+拜拜|baai3 baai3|bye-bye|我同老師講拜拜。|👋"""),
+    "k1": _fallback_rows("""貓|maau1|cat|隻貓喺梳化上面瞓覺。|🐱
+狗|gau2|dog|隻狗喺花園玩。|🐶
+蘋果|ping4 gwo2|apple|我食咗一個紅蘋果。|🍎
+香蕉|hoeng1 ziu1|banana|我帶咗香蕉做小食。|🍌
+巴士|baa1 si2|bus|我哋坐巴士去學校。|🚌
+樹|syu6|tree|隻雀仔喺樹上面唱歌。|🌳
+花|faa1|flower|我送一朵花畀媽媽。|🌼
+鳥|niu5|bird|隻鳥喺天空飛。|🐦
+魚|jyu4|fish|條魚喺水入面游水。|🐟
+雨|jyu5|rain|落雨喇，我哋帶雨傘。|🌧️
+太陽|taai3 joeng4|sun|太陽出嚟喇，我哋去玩。|☀️
+月亮|jyut6 loeng6|moon|夜晚嘅月亮又圓又光。|🌙
+書|syu1|book|我同爸爸一齊睇書。|📘
+鞋|haai4|shoe|我著好鞋準備出門。|👟
+朋友|pang4 jau5|friend|我同朋友一齊玩。|🧒"""),
+    "k2": _fallback_rows("""公園|gung1 jyun4|park|我哋喺公園玩滑梯。|🌳
+學校|hok6 haau6|school|我每日同朋友返學校。|🏫
+老師|lou5 si1|teacher|老師教我哋唱歌。|👩‍🏫
+同學|tung4 hok6|classmate|我同同學一齊畫畫。|🧒
+早餐|zou2 caan1|breakfast|我早餐食多士同雞蛋。|🍞
+牛奶|ngau4 naai5|milk|我早餐飲一杯牛奶。|🥛
+雞蛋|gai1 daan2|egg|我哋用雞蛋整早餐。|🥚
+衣服|ji1 fuk6|clothes|我自己揀今日嘅衣服。|👕
+帽|mou2|hat|出太陽喇，我戴帽出街。|🧢
+雨傘|jyu5 saan3|umbrella|落雨嗰陣記得帶雨傘。|☂️
+屋|uk1|house|我哋住喺一間細屋。|🏠
+窗|coeng1|window|我打開窗睇吓天氣。|🪟
+門|mun4|door|請你輕輕閂門。|🚪
+高|gou1|tall, high|嗰棵樹好高。|⬆️
+快|faai3|fast|隻兔仔跑得好快。|⚡"""),
+    "k3": _fallback_rows("""早晨|zou2 san4|morning|早晨，我哋一齊返學啦。|🌅
+夜晚|je6 maan5|night|夜晚我同屋企人睇故事書。|🌙
+星期|sing1 kei4|week|一個星期有七日。|📅
+今日|gam1 jat6|today|今日我哋去公園玩。|📆
+聽日|ting1 jat6|tomorrow|聽日我會帶本書返學。|📆
+昨天|zok3 tin1|yesterday|昨天我同家人去海邊。|📆
+開心|hoi1 sam1|happy|收到朋友嘅卡，我好開心。|😊
+傷心|soeng1 sam1|sad|隻小狗走失咗，我有啲傷心。|😢
+生氣|saang1 hei3|angry|玩具壞咗，我有啲生氣。|😠
+跑步|paau2 bou6|to run|我同哥哥喺操場跑步。|🏃
+跳舞|tiu3 mou5|to dance|我哋跟住音樂跳舞。|💃
+唱歌|coeng3 go1|to sing|小朋友一齊唱歌。|🎤
+畫畫|waak6 waa2|to draw|我用蠟筆畫畫。|🎨
+洗手|sai2 sau2|to wash hands|食飯之前要洗手。|🧼
+刷牙|caat3 ngaa4|to brush teeth|我每日早晚都刷牙。|🪥"""),
+    "primary_ks1": _fallback_rows("""家庭|gaa1 ting4|family|我同家庭一齊食晚飯。|🏠
+健康|gin6 hong1|health|做運動有益健康。|❤️
+食物|sik6 mat6|food|我哋要珍惜食物。|🍚
+水果|seoi2 gwo2|fruit|我每日食新鮮水果。|🍎
+蔬菜|so1 coi3|vegetables|我哋晚餐有好多蔬菜。|🥬
+運動|wan6 dung6|exercise|我每個星期做幾次運動。|⚽
+安全|on1 cyun4|safety|過馬路要注意安全。|🦺
+天氣|tin1 hei3|weather|今日天氣好，我哋去遠足。|🌦️
+季節|gwai3 zit3|season|春天係我最鍾意嘅季節。|🍂
+動物|dung6 mat6|animal|我哋去動物園睇動物。|🐾
+海洋|hoi2 joeng4|ocean|海洋入面有好多魚。|🌊
+交通|gaau1 tung1|transport|香港有好多方便嘅交通工具。|🚌
+城市|sing4 si5|city|呢個城市有好多高樓。|🏙️
+農場|nung4 coeng4|farm|我哋喺農場見到牛同羊。|🚜
+圖書館|tou4 syu1 gun2|library|我每個星期去圖書館借書。|📚"""),
+    "primary_ks2": _fallback_rows("""自然|zi6 jin4|nature|我哋去郊外欣賞大自然。|🌿
+環境|waan4 ging2|environment|我哋要一齊保護環境。|🌎
+植物|zin6 mat6|plant|植物需要陽光同水先會生長。|🌱
+昆蟲|kwan1 cung4|insect|花園入面有好多昆蟲。|🐞
+太空|taai3 hung1|outer space|太空入面有好多星星。|🚀
+地球|dei6 kau4|Earth|我哋要愛護地球。|🌍
+科學|fo1 hok6|science|我鍾意做有趣嘅科學實驗。|🔬
+歷史|lik6 si2|history|我哋喺課堂學習香港歷史。|📖
+文化|man4 faa3|culture|每個地方都有自己嘅文化。|🎭
+音樂|jam1 ngok6|music|我聽住音樂做功課。|🎵
+藝術|ngai6 seot6|art|博物館展出好多藝術作品。|🎨
+社區|se5 keoi1|community|我哋一齊令社區更美好。|🏘️
+合作|hap6 zok3|cooperation|大家合作完成呢個活動。|🤝
+責任|zaak3 jam6|responsibility|照顧小植物係我嘅責任。|✅
+未來|mei6 loi4|future|我希望未來成為醫生。|🔮"""),
 }
 
-DUTCH_FALLBACKS = {
-    "peuters": _fallback_rows("""mama|ˈmaːmaː|mother|👩
-papa|ˈpaːpaː|father|👨
-huis|ɦœys|house|🏠
-water|ˈʋaːtər|water|💧
-melk|mɛlk|milk|🥛
-appel|ˈɑpəl|apple|🍎
-bal|bɑl|ball|⚽
-boek|buk|book|📘
-bed|bɛt|bed|🛏️
-kat|kɑt|cat|🐱
-hond|ɦɔnt|dog|🐶
-neus|nøːs|nose|👃
-hand|ɦɑnt|hand|✋
-auto|ˈʌutoː|car|🚗
-dag|dɑx|day|☀️"""),
-    "kleuters_groep1": _fallback_rows("""school|sxoːl|school|🏫
-klas|klɑs|classroom|🏫
-juf|jʏf|teacher|👩‍🏫
-stoel|stul|chair|🪑
-tafel|ˈtaːfəl|table|🪑
-raam|raːm|window|🪟
-deur|døːr|door|🚪
-boom|boːm|tree|🌳
-bloem|blum|flower|🌼
-vogel|ˈvoːɣəl|bird|🐦
-fiets|fits|bicycle|🚲
-brood|broːt|bread|🍞
-kaas|kaːs|cheese|🧀
-regen|ˈreːɣən|rain|🌧️
-zon|zɔn|sun|☀️"""),
-    "kleuters_groep2": _fallback_rows("""vriend|vrint|friend|🧒
-familie|faːˈmili|family|👨‍👩‍👧
-ziekenhuis|ˈzikə(n)ɦœys|hospital|🏥
-apotheek|aːpoːˈteːk|pharmacy|💊
-winkel|ˈʋɪŋkəl|shop|🏬
-boerderij|buˈfɛidəˌrɛi|farm|🚜
-konijn|koːˈnɛin|rabbit|🐰
-vlinder|ˈvlɪndər|butterfly|🦋
-slapen|ˈslaːpə(n)|to sleep|😴
-wassen|ˈʋɑsə(n)|to wash|🧼
-vandaag|vɑnˈdaːx|today|📆
-morgen|ˈmɔrxə(n)|tomorrow|📆
-gisteren|ˈɣɪstərə(n)|yesterday|📆
-verkeer|vərˈkeːr|traffic|🚦
-verkeerlicht|vərˈkeːrˌlɪxt|traffic light|🚦"""),
+DUTCH_BAK_FALLBACKS = {
+    "groep1_basis": _fallback_rows("""school|sxoːl|school|Ik ga met mijn vriend naar school.|🏫
+klas|klɑs|classroom|We zitten samen in de klas.|🏫
+juf|jʏf|teacher|De juf leest een verhaal voor.|👩‍🏫
+stoel|stul|chair|Ik zet de stoel bij de tafel.|🪑
+tafel|ˈtaːfəl|table|We tekenen aan de tafel.|🪑
+raam|raːm|window|Ik kijk door het raam naar buiten.|🪟
+deur|døːr|door|Doe de deur zachtjes dicht.|🚪
+boom|boːm|tree|De vogel zit in de boom.|🌳
+bloem|blum|flower|De bloem ruikt lekker.|🌼
+vogel|ˈvoːɣəl|bird|De vogel fluit in de tuin.|🐦
+fiets|fits|bicycle|Ik fiets met mijn papa naar school.|🚲
+brood|broːt|bread|Ik eet brood bij het ontbijt.|🍞
+kaas|kaːs|cheese|Ik doe kaas op mijn boterham.|🧀
+regen|ˈreːɣən|rain|De regen tikt op het raam.|🌧️
+zon|zɔn|sun|De zon schijnt vandaag.|☀️"""),
+    "groep1_uitbreiding": _fallback_rows("""mama|ˈmaːmaː|mother|Mama geeft mij een knuffel.|👩
+papa|ˈpaːpaː|father|Papa leest een boek voor.|👨
+huis|ɦœys|house|Ik speel thuis in het huis.|🏠
+water|ˈʋaːtər|water|Ik drink een beetje water.|💧
+melk|mɛlk|milk|De baby drinkt melk.|🥛
+appel|ˈɑpəl|apple|Ik eet een rode appel.|🍎
+bal|bɑl|ball|Ik rol de bal naar jou.|⚽
+boek|buk|book|We lezen samen een boek.|📘
+bed|bɛt|bed|Ik lig lekker in bed.|🛏️
+kat|kɑt|cat|De kat slaapt op de mat.|🐱
+hond|ɦɔnt|dog|De hond rent naar buiten.|🐶
+neus|nøːs|nose|Ik ruik met mijn neus.|👃
+hand|ɦɑnt|hand|Ik was mijn handen.|✋
+auto|ˈʌutoː|car|De auto rijdt op de weg.|🚗
+dag|dɑx|day|Het is een mooie dag.|☀️"""),
+    "groep2_basis": _fallback_rows("""vriend|vrint|friend|Mijn vriend speelt met mij.|🧒
+familie|faːˈmili|family|Ik eet samen met mijn familie.|👨‍👩‍👧
+ziekenhuis|ˈzikə(n)ɦœys|hospital|De dokter werkt in het ziekenhuis.|🏥
+apotheek|aːpoːˈteːk|pharmacy|Mama haalt medicijnen bij de apotheek.|💊
+winkel|ˈʋɪŋkəl|shop|We kopen appels in de winkel.|🏬
+boerderij|buˈfɛidəˌrɛi|farm|De koe woont op de boerderij.|🚜
+konijn|koːˈnɛin|rabbit|Het konijn knabbelt aan een wortel.|🐰
+vlinder|ˈvlɪndər|butterfly|De vlinder vliegt naar een bloem.|🦋
+slapen|ˈslaːpə(n)|to sleep|Ik ga om acht uur slapen.|😴
+wassen|ˈʋɑsə(n)|to wash|Ik ga mijn handen wassen.|🧼
+vandaag|vɑnˈdaːx|today|Vandaag spelen we buiten.|📆
+morgen|ˈmɔrxə(n)|tomorrow|Morgen gaan we naar oma.|📆
+gisteren|ˈɣɪstərə(n)|yesterday|Gisteren las ik een boek.|📆
+verkeer|vərˈkeːr|traffic|We kijken goed uit in het verkeer.|🚦
+verkeerslicht|vərˈkeːrˌlɪxt|traffic light|We wachten tot het verkeerslicht groen is.|🚦"""),
+    "groep2_uitbreiding": _fallback_rows("""verjaardag|vərˈjaːrdaːx|birthday|We zingen samen voor haar verjaardag.|🎂
+cadeau|kaˈdoː|gift|Ik geef mijn vriend een cadeau.|🎁
+taart|taːrt|cake|We eten een stukje taart.|🎂
+kaars|kaːrs|candle|Ik blaas de kaars uit.|🕯️
+zingen|ˈzɪŋə(n)|to sing|We zingen een vrolijk lied.|🎤
+tekenen|ˈteːkənə(n)|to draw|Ik teken een huis met een boom.|🎨
+bouwen|ˈbʌu̯ə(n)|to build|We bouwen samen een hoge toren.|🧱
+speelgoed|ˈspeːlɣut|toys|Ik ruim mijn speelgoed op.|🧸
+pop|pɔp|doll|De pop zit naast de beer.|🪆
+beer|beːr|teddy bear|Ik slaap met mijn zachte beer.|🧸
+trein|trɛin|train|De trein rijdt naar het station.|🚂
+puzzel|ˈpʏzəl|puzzle|We maken samen een puzzel.|🧩
+speeltuin|ˈspeːltœyn|playground|We spelen in de speeltuin.|🛝
+vriendje|ˈvrintjə|little friend|Mijn vriendje komt bij mij spelen.|🧒
+samen|ˈsaːmə(n)|together|We lezen samen een boek.|🤝"""),
 }
 
 BUSINESS_FALLBACKS = {
@@ -358,6 +495,185 @@ def fetch_url(url: str, max_bytes: int = MAX_DOWNLOAD_BYTES) -> bytes:
 def clean_html(value: str) -> str:
     value = re.sub(r"<[^>]*>", " ", value)
     return re.sub(r"\s+", " ", html.unescape(value)).strip()
+
+
+class _KennisnetContentParser(HTMLParser):
+    def __init__(self) -> None:
+        super().__init__(convert_charrefs=True)
+        self.content_depth = 0
+        self.toc_depth = 0
+        self.capture_tag: str | None = None
+        self.capture_data: list[str] = []
+        self.heading_h2 = ""
+        self.heading_h3 = ""
+        self.paragraphs: list[tuple[str, str, str]] = []
+
+    def handle_starttag(self, tag: str, attrs: list[tuple[str, str | None]]) -> None:
+        attributes = dict(attrs)
+        if tag == "div":
+            if not self.content_depth and attributes.get("id") == "mw-content-text":
+                self.content_depth = 1
+                return
+            if self.content_depth:
+                self.content_depth += 1
+                if self.toc_depth or attributes.get("id") == "toc":
+                    self.toc_depth += 1
+            return
+        if not self.content_depth or self.toc_depth:
+            return
+        if tag in {"h2", "h3", "p"}:
+            self.capture_tag = tag
+            self.capture_data = []
+        elif tag == "br" and self.capture_tag == "p":
+            self.capture_data.append(" ")
+
+    def handle_endtag(self, tag: str) -> None:
+        if tag == "div" and self.content_depth:
+            self.content_depth -= 1
+            if self.toc_depth:
+                self.toc_depth -= 1
+            return
+        if not self.content_depth or self.toc_depth or self.capture_tag != tag:
+            return
+        text = " ".join("".join(self.capture_data).split())
+        if tag == "h2":
+            self.heading_h2 = text
+            self.heading_h3 = ""
+        elif tag == "h3":
+            self.heading_h3 = text
+        elif tag == "p" and text:
+            self.paragraphs.append((self.heading_h2, self.heading_h3, text))
+        self.capture_tag = None
+        self.capture_data = []
+
+    def handle_data(self, data: str) -> None:
+        if self.content_depth and not self.toc_depth and self.capture_tag:
+            self.capture_data.append(data)
+
+
+def _parse_kennisnet_page(contents: str) -> _KennisnetContentParser:
+    parser = _KennisnetContentParser()
+    parser.feed(contents)
+    parser.close()
+    if not parser.paragraphs:
+        raise ValueError("page contained no readable word-list paragraphs")
+    return parser
+
+
+def _split_kennisnet_words(text: str) -> list[str]:
+    words = []
+    for item in text.split(","):
+        word = re.sub(r"\s+", " ", item).strip(" \t\r\n.;:")
+        if word:
+            words.append(word)
+    return words
+
+
+def _theme_lookup_key(word: str) -> str:
+    word = re.sub(r"\s*\([^)]*\)", "", word)
+    return re.sub(r"\s+", " ", word).strip(" \t\r\n.;:").casefold()
+
+
+def parse_kennisnet_word_list(contents: str) -> list[str]:
+    parser = _parse_kennisnet_page(contents)
+    words: list[str] = []
+    for heading, _subheading, paragraph in parser.paragraphs:
+        if not re.fullmatch(r"[A-Z]", heading):
+            continue
+        words.extend(_split_kennisnet_words(paragraph))
+    if not words:
+        raise ValueError("page contained no words under A-Z headings")
+    return words
+
+
+def parse_kennisnet_themes(contents: str) -> dict[str, str]:
+    parser = _parse_kennisnet_page(contents)
+    themes: dict[str, str] = {}
+    for heading, subheading, paragraph in parser.paragraphs:
+        theme = subheading or heading
+        if not theme or theme.casefold() == "inhoud":
+            continue
+        for word in _split_kennisnet_words(paragraph):
+            themes.setdefault(word.casefold(), theme)
+            themes.setdefault(_theme_lookup_key(word), theme)
+    if not themes:
+        raise ValueError("page contained no words grouped by theme headings")
+    return themes
+
+
+def load_dutch_bak_sources(
+    download: bool,
+) -> tuple[dict[str, list[str]], dict[str, str], list[str]]:
+    if not download:
+        return {}, {}, []
+
+    pages = {
+        f"list:{key}": f"{KENNISNET_BASE_URL}{slug}"
+        for key, _title, slug, _expected_count in KENNISNET_LISTS
+    }
+    pages.update(
+        {
+            f"theme:{key}": f"{KENNISNET_BASE_URL}{slug}"
+            for key, slug in KENNISNET_THEME_PAGES.items()
+        }
+    )
+    try:
+        downloaded: dict[str, str] = {}
+        with ThreadPoolExecutor(max_workers=len(pages)) as executor:
+            requests = {
+                executor.submit(fetch_url, url): key for key, url in pages.items()
+            }
+            for future in as_completed(requests):
+                downloaded[requests[future]] = future.result().decode("utf-8-sig")
+
+        lists: dict[str, list[str]] = {}
+        for key, title, _slug, expected_count in KENNISNET_LISTS:
+            words = parse_kennisnet_word_list(downloaded[f"list:{key}"])
+            if len(words) != expected_count:
+                raise ValueError(
+                    f"{title} parsed {len(words)} words; expected {expected_count}"
+                )
+            lists[key] = words
+
+        themes: dict[str, str] = {}
+        for key in KENNISNET_THEME_PAGES:
+            themes.update(parse_kennisnet_themes(downloaded[f"theme:{key}"]))
+        return lists, themes, []
+    except (OSError, UnicodeError, ValueError, urllib.error.URLError) as error:
+        warning = f"Kennisnet BAK download unavailable; using starter lists ({error})"
+        print(f"Warning: {warning}", file=sys.stderr)
+        return {}, {}, [warning]
+
+
+def _kennisnet_rows(
+    words: list[str],
+    themes: dict[str, str],
+    key: str,
+    level: str,
+) -> tuple[list[dict[str, str]], int]:
+    rows = []
+    themed_count = 0
+    for index, word in enumerate(words, 1):
+        theme = themes.get(word.casefold()) or themes.get(_theme_lookup_key(word), "")
+        icon = BAK_THEME_ICONS.get(theme.casefold(), "")
+        example_word = re.sub(r"\s*\([^)]*\)", "", word).strip() or word
+        themed_count += bool(icon)
+        rows.append(
+            {
+                "id": f"nl-bak-{key}-{index:04d}",
+                "word": word,
+                "phonetic": "",
+                "translation": "",
+                "example": f"Kijk, dit is {example_word}.",
+                "level": level,
+                "category": "toddler",
+                "icon": icon,
+                "audio_file": f"audio/dutch_bak/{key}/{index:04d}.mp3",
+            }
+        )
+    if not rows:
+        raise ValueError(f"Refusing to build an empty Kennisnet level: {key}")
+    return rows, themed_count
 
 
 def parse_hsk_tsv(contents: str) -> list[tuple[str, str, str]]:
@@ -493,6 +809,7 @@ def _hsk_rows(
                 "word": word,
                 "phonetic": phonetic,
                 "translation": translation,
+                "example": "",
                 "level": level,
                 "category": "adult",
                 "icon": "",
@@ -503,7 +820,7 @@ def _hsk_rows(
 
 
 def _fallback_track_rows(
-    entries: list[tuple[str, str, str, str]],
+    entries: list[tuple[str, str, str, str, str]],
     prefix: str,
     level: str,
     category: str,
@@ -515,12 +832,13 @@ def _fallback_track_rows(
             "word": word,
             "phonetic": phonetic,
             "translation": translation,
+            "example": example,
             "level": level,
             "category": category,
             "icon": icon,
             "audio_file": f"audio/{audio_directory}/{index:03d}.mp3",
         }
-        for index, (word, phonetic, translation, icon) in enumerate(entries, 1)
+        for index, (word, phonetic, translation, example, icon) in enumerate(entries, 1)
     ]
 
 
@@ -595,6 +913,7 @@ def build_business_rows(
                 "word": word,
                 "phonetic": phonetic,
                 "translation": translation,
+                "example": row.get("example", "") or "",
                 "level": "All",
                 "category": "adult",
                 "icon": "",
@@ -610,6 +929,7 @@ def build_tracks(
     download: bool = True,
 ) -> dict[str, object]:
     hsk_sources, hsk_errors = load_hsk_sources(download)
+    dutch_sources, dutch_themes, dutch_errors = load_dutch_bak_sources(download)
     cedict: dict[str, tuple[str, str]] = {}
     if download:
         try:
@@ -623,7 +943,7 @@ def build_tracks(
     for key, level, title, source_level in HSK_LEVELS:
         entries = hsk_sources.get(key) or [
             (word, phonetic, translation)
-            for word, phonetic, translation, _icon in HSK_FALLBACKS[source_level]
+            for word, phonetic, translation, _example, _icon in HSK_FALLBACKS[source_level]
         ]
         rows = _hsk_rows(entries, key, level)
         relative_file = f"mandarin/{key.replace('-', '_')}.csv"
@@ -681,24 +1001,30 @@ def build_tracks(
     )
 
     dutch_levels: list[dict[str, str]] = []
-    for key, title in (
-        ("peuters", "Peuters (2-4 jaar)"),
-        ("kleuters_groep1", "Kleuters Groep 1"),
-        ("kleuters_groep2", "Kleuters Groep 2"),
-    ):
-        rows = _fallback_track_rows(
-            DUTCH_FALLBACKS[key],
-            f"nl-bak-{key}",
-            title,
-            "toddler",
-            f"dutch_bak/{key}",
-        )
+    dutch_word_counts: dict[str, int] = {}
+    dutch_themed_word_count = 0
+    for key, title, _slug, _expected_count in KENNISNET_LISTS:
+        if dutch_sources:
+            rows, themed_count = _kennisnet_rows(
+                dutch_sources[key], dutch_themes, key, title
+            )
+            dutch_themed_word_count += themed_count
+        else:
+            rows = _fallback_track_rows(
+                DUTCH_BAK_FALLBACKS[key],
+                f"nl-bak-{key}",
+                title,
+                "toddler",
+                f"dutch_bak/{key}",
+            )
         relative_file = f"dutch_bak/{key}.csv"
         write_track_csv(output_dir / relative_file, rows)
+        dutch_word_counts[key] = len(rows)
         dutch_levels.append(
             {"id": key, "title": title, "file": relative_file, "code": title}
         )
-        print(f"Wrote {len(rows)} Dutch starter entries to {relative_file}")
+        source_label = "Kennisnet" if dutch_sources else "starter fallback"
+        print(f"Wrote {len(rows)} Dutch BAK entries ({source_label}) to {relative_file}")
     manifest_tracks.append(
         {
             "id": "dutch-bak",
@@ -763,9 +1089,21 @@ def build_tracks(
                 "changes": "Migrated as a multi-topic Mandarin vocabulary track; retained requested grooming_beauty.csv filename.",
             },
             {
+                "name": "Kennisnet Basiswoordenlijst Amsterdamse Kleuters",
+                "urls": [
+                    f"{KENNISNET_BASE_URL}{slug}"
+                    for _key, _title, slug, _expected_count in KENNISNET_LISTS
+                ]
+                + [
+                    f"{KENNISNET_BASE_URL}{slug}"
+                    for slug in KENNISNET_THEME_PAGES.values()
+                ],
+                "changes": "Parsed the four level lists and thematic pages; added starter example sentences and theme icons.",
+            },
+            {
                 "name": "Original starter fallback lists",
                 "license": "Original project content",
-                "changes": "Used for Cantonese, Dutch BAK, and any HSK level whose download is unavailable.",
+                "changes": "Used for Cantonese, offline Dutch BAK builds, and any HSK level whose download is unavailable.",
             },
         ],
         "tracks": manifest_tracks,
@@ -776,7 +1114,14 @@ def build_tracks(
             "hskDownloadWarnings": hsk_errors,
             "ccCedictLoaded": bool(cedict),
             "cantoneseUsesOriginalStarterLists": True,
-            "dutchUsesOriginalStarterLists": True,
+            "dutchUsesOriginalStarterLists": not bool(dutch_sources),
+            "dutchDownloadWarnings": dutch_errors,
+            "dutchWordCounts": dutch_word_counts,
+            "dutchThemeIconCoverage": (
+                round(dutch_themed_word_count / sum(dutch_word_counts.values()) * 100, 2)
+                if dutch_sources
+                else 0
+            ),
             "businessEntriesSegmented": segmented_business_entries,
             "businessEntriesMissingEnrichment": missing_business_entries,
         },
@@ -808,7 +1153,7 @@ def main() -> int:
     parser.add_argument(
         "--offline",
         action="store_true",
-        help="Skip external downloads and use the built-in HSK fallback lists",
+        help="Skip external downloads and use built-in starter lists",
     )
     args = parser.parse_args()
     try:

@@ -1,16 +1,16 @@
-id,word,phonetic,translation,level,category,icon,audio_file
-yue-k1-001,貓,maau1,cat,K1,toddler,🐱,audio/cantonese/k1/001.mp3
-yue-k1-002,狗,gau2,dog,K1,toddler,🐶,audio/cantonese/k1/002.mp3
-yue-k1-003,蘋果,ping4 gwo2,apple,K1,toddler,🍎,audio/cantonese/k1/003.mp3
-yue-k1-004,香蕉,hoeng1 ziu1,banana,K1,toddler,🍌,audio/cantonese/k1/004.mp3
-yue-k1-005,巴士,baa1 si2,bus,K1,toddler,🚌,audio/cantonese/k1/005.mp3
-yue-k1-006,樹,syu6,tree,K1,toddler,🌳,audio/cantonese/k1/006.mp3
-yue-k1-007,花,faa1,flower,K1,toddler,🌼,audio/cantonese/k1/007.mp3
-yue-k1-008,鳥,niu5,bird,K1,toddler,🐦,audio/cantonese/k1/008.mp3
-yue-k1-009,魚,jyu4,fish,K1,toddler,🐟,audio/cantonese/k1/009.mp3
-yue-k1-010,雨,jyu5,rain,K1,toddler,🌧️,audio/cantonese/k1/010.mp3
-yue-k1-011,太陽,taai3 joeng4,sun,K1,toddler,☀️,audio/cantonese/k1/011.mp3
-yue-k1-012,月亮,jyut6 loeng6,moon,K1,toddler,🌙,audio/cantonese/k1/012.mp3
-yue-k1-013,書,syu1,book,K1,toddler,📘,audio/cantonese/k1/013.mp3
-yue-k1-014,鞋,haai4,shoe,K1,toddler,👟,audio/cantonese/k1/014.mp3
-yue-k1-015,朋友,pang4 jau5,friend,K1,toddler,🧒,audio/cantonese/k1/015.mp3
+id,word,phonetic,translation,example,level,category,icon,audio_file
+yue-k1-001,貓,maau1,cat,隻貓喺梳化上面瞓覺。,K1,toddler,🐱,audio/cantonese/k1/001.mp3
+yue-k1-002,狗,gau2,dog,隻狗喺花園玩。,K1,toddler,🐶,audio/cantonese/k1/002.mp3
+yue-k1-003,蘋果,ping4 gwo2,apple,我食咗一個紅蘋果。,K1,toddler,🍎,audio/cantonese/k1/003.mp3
+yue-k1-004,香蕉,hoeng1 ziu1,banana,我帶咗香蕉做小食。,K1,toddler,🍌,audio/cantonese/k1/004.mp3
+yue-k1-005,巴士,baa1 si2,bus,我哋坐巴士去學校。,K1,toddler,🚌,audio/cantonese/k1/005.mp3
+yue-k1-006,樹,syu6,tree,隻雀仔喺樹上面唱歌。,K1,toddler,🌳,audio/cantonese/k1/006.mp3
+yue-k1-007,花,faa1,flower,我送一朵花畀媽媽。,K1,toddler,🌼,audio/cantonese/k1/007.mp3
+yue-k1-008,鳥,niu5,bird,隻鳥喺天空飛。,K1,toddler,🐦,audio/cantonese/k1/008.mp3
+yue-k1-009,魚,jyu4,fish,條魚喺水入面游水。,K1,toddler,🐟,audio/cantonese/k1/009.mp3
+yue-k1-010,雨,jyu5,rain,落雨喇，我哋帶雨傘。,K1,toddler,🌧️,audio/cantonese/k1/010.mp3
+yue-k1-011,太陽,taai3 joeng4,sun,太陽出嚟喇，我哋去玩。,K1,toddler,☀️,audio/cantonese/k1/011.mp3
+yue-k1-012,月亮,jyut6 loeng6,moon,夜晚嘅月亮又圓又光。,K1,toddler,🌙,audio/cantonese/k1/012.mp3
+yue-k1-013,書,syu1,book,我同爸爸一齊睇書。,K1,toddler,📘,audio/cantonese/k1/013.mp3
+yue-k1-014,鞋,haai4,shoe,我著好鞋準備出門。,K1,toddler,👟,audio/cantonese/k1/014.mp3
+yue-k1-015,朋友,pang4 jau5,friend,我同朋友一齊玩。,K1,toddler,🧒,audio/cantonese/k1/015.mp3

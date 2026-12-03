@@ -21,9 +21,21 @@
       "changes": "Migrated as a multi-topic Mandarin vocabulary track; retained requested grooming_beauty.csv filename."
     },
     {
+      "name": "Kennisnet Basiswoordenlijst Amsterdamse Kleuters",
+      "urls": [
+        "https://woorden.wiki.kennisnet.nl/Basiswoorden_groep_1",
+        "https://woorden.wiki.kennisnet.nl/Basiswoorden_groep_1_uitbreiding",
+        "https://woorden.wiki.kennisnet.nl/Basiswoorden_groep_2",
+        "https://woorden.wiki.kennisnet.nl/Basiswoorden_groep_2_uitbreiding",
+        "https://woorden.wiki.kennisnet.nl/Groep_1_op_thema",
+        "https://woorden.wiki.kennisnet.nl/Groep_2_op_thema"
+      ],
+      "changes": "Parsed the four level lists and thematic pages; added starter example sentences and theme icons."
+    },
+    {
       "name": "Original starter fallback lists",
       "license": "Original project content",
-      "changes": "Used for Cantonese, Dutch BAK, and any HSK level whose download is unavailable."
+      "changes": "Used for Cantonese, offline Dutch BAK builds, and any HSK level whose download is unavailable."
     }
   ],
   "tracks": [
@@ -137,22 +149,28 @@
       "category": "toddler",
       "levels": [
         {
-          "id": "peuters",
-          "title": "Peuters (2-4 jaar)",
-          "file": "dutch_bak/peuters.csv",
-          "code": "Peuters (2-4 jaar)"
+          "id": "groep1_basis",
+          "title": "Groep 1 Basis",
+          "file": "dutch_bak/groep1_basis.csv",
+          "code": "Groep 1 Basis"
         },
         {
-          "id": "kleuters_groep1",
-          "title": "Kleuters Groep 1",
-          "file": "dutch_bak/kleuters_groep1.csv",
-          "code": "Kleuters Groep 1"
+          "id": "groep1_uitbreiding",
+          "title": "Groep 1 Uitbreiding",
+          "file": "dutch_bak/groep1_uitbreiding.csv",
+          "code": "Groep 1 Uitbreiding"
         },
         {
-          "id": "kleuters_groep2",
-          "title": "Kleuters Groep 2",
-          "file": "dutch_bak/kleuters_groep2.csv",
-          "code": "Kleuters Groep 2"
+          "id": "groep2_basis",
+          "title": "Groep 2 Basis",
+          "file": "dutch_bak/groep2_basis.csv",
+          "code": "Groep 2 Basis"
+        },
+        {
+          "id": "groep2_uitbreiding",
+          "title": "Groep 2 Uitbreiding",
+          "file": "dutch_bak/groep2_uitbreiding.csv",
+          "code": "Groep 2 Uitbreiding"
         }
       ]
     },
@@ -177,7 +195,15 @@
     "hskDownloadWarnings": [],
     "ccCedictLoaded": true,
     "cantoneseUsesOriginalStarterLists": true,
-    "dutchUsesOriginalStarterLists": true,
+    "dutchUsesOriginalStarterLists": false,
+    "dutchDownloadWarnings": [],
+    "dutchWordCounts": {
+      "groep1_basis": 1003,
+      "groep1_uitbreiding": 505,
+      "groep2_basis": 1009,
+      "groep2_uitbreiding": 502
+    },
+    "dutchThemeIconCoverage": 94.04,
     "businessEntriesSegmented": 208,
     "businessEntriesMissingEnrichment": 0
   }

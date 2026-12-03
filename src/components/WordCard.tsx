@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'react'
 import { Pause, Play, Volume2 } from 'lucide-react'
 import type { Language, TrackId, WordItem } from '../types/curriculum'
+import './WordCard.css'
 
 const trackLanguages: Record<TrackId, Language> = {
   hsk1: 'zh-CN',
@@ -132,8 +133,8 @@ export default function WordCard({ word, category }: WordCardProps) {
           )}
         </div>
 
-        {category === 'adult' && word.example && (
-          <details className="word-card-example">
+        {word.example && (
+          <details className="word-card-example" aria-label="Example sentence">
             <summary>Example sentence</summary>
             <p lang={language}>{word.example}</p>
           </details>

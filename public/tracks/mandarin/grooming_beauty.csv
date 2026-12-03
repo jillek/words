@@ -1,395 +1,395 @@
-id,word,phonetic,translation,level,category,icon,audio_file
-business-001,需要,xū yào,to need; to want; to demand; to require; needs,All,adult,,audio/001_需要.mp3
-business-002,想,xiǎng,to think (about); to think of; to devise,All,adult,,audio/002_想.mp3
-business-003,可以,kě yǐ,can; may; to be able to; possible; permissible,All,adult,,audio/003_可以.mp3
-business-004,能够,néng gòu,to be capable of; to be able to,All,adult,,audio/004_能够.mp3
-business-005,应该,yīng gāi,ought to; should; must,All,adult,,audio/005_应该.mp3
-business-006,必须,bì xū,must; to have to,All,adult,,audio/006_必须.mp3
-business-007,觉得,jué de,to think that ...; to feel that ...; to feel (uncomfortable etc),All,adult,,audio/007_觉得.mp3
-business-008,认为,rèn wéi,to believe; to think; to consider; to feel,All,adult,,audio/008_认为.mp3
-business-009,知道,zhī dào,to know; to become aware of; also pr. [zhi1dao5],All,adult,,audio/009_知道.mp3
-business-010,了解,liǎo jiě,to understand; to know about; to learn about; to find out,All,adult,,audio/010_了解.mp3
-business-011,学习,xué xí,to learn; to study,All,adult,,audio/011_学习.mp3
-business-012,使用,shǐ yòng,to use; to employ,All,adult,,audio/012_使用.mp3
-business-013,开始,kāi shǐ,to begin; to start; beginning; start,All,adult,,audio/013_开始.mp3
-business-014,结束,jié shù,to end; to finish; to conclude,All,adult,,audio/014_结束.mp3
-business-015,继续,jì xù,to continue; to proceed with; to go on with,All,adult,,audio/015_继续.mp3
-business-016,停止,tíng zhǐ,to stop; to halt; to cease,All,adult,,audio/016_停止.mp3
-business-017,完成,wán chéng,to complete; to accomplish,All,adult,,audio/017_完成.mp3
-business-018,确认,què rèn,to confirm; to verify,All,adult,,audio/018_确认.mp3
-business-019,检查,jiǎn chá,inspection; to examine,All,adult,,audio/019_检查.mp3
-business-020,发现,fā xiàn,to notice; to become aware of; to discover; to find; to detect,All,adult,,audio/020_发现.mp3
-business-021,找到,zhǎo dào,to find,All,adult,,audio/021_找到.mp3
-business-022,解决,jiě jué,"to solve; to resolve; to settle (a problem); to eliminate; to wipe out (an enemy, bandits etc)",All,adult,,audio/022_解决.mp3
-business-023,处理,chǔ lǐ,to handle; to deal with; to punish,All,adult,,audio/023_处理.mp3
-business-024,帮助,bāng zhù,assistance; aid; to help; to assist,All,adult,,audio/024_帮助.mp3
-business-025,支持,zhī chí,to be in favor of; to support,All,adult,,audio/025_支持.mp3
-business-026,推动,tuī dòng,to push (e.g. for acceptance of a plan); to promote; to give impetus to,All,adult,,audio/026_推动.mp3
-business-027,提高,tí gāo,to raise; to increase,All,adult,,audio/027_提高.mp3
-business-028,增加,zēng jiā,to raise; to increase,All,adult,,audio/028_增加.mp3
-business-029,减少,jiǎn shǎo,to lessen; to decrease; to reduce; to lower,All,adult,,audio/029_减少.mp3
-business-030,改变,gǎi biàn,to change; to alter,All,adult,,audio/030_改变.mp3
-business-031,优化,yōu huà,to optimize; (corporate euphemism) to lay off staff,All,adult,,audio/031_优化.mp3
-business-032,影响,yǐng xiǎng,influence; effect,All,adult,,audio/032_影响.mp3
-business-033,决定,jué dìng,"to decide; to determine; to make up one's mind; decision (CL:個|个[ge4],項|项[xiang4])",All,adult,,audio/033_决定.mp3
-business-034,讨论,tǎo lùn,to discuss; to talk over,All,adult,,audio/034_讨论.mp3
-business-035,沟通,gōu tōng,to join; to connect; to link up; to communicate,All,adult,,audio/035_沟通.mp3
-business-036,汇报,huì bào,to report (on sth); to give an account of; report,All,adult,,audio/036_汇报.mp3
-business-037,说明,shuō míng,to explain; to illustrate,All,adult,,audio/037_说明.mp3
-business-038,介绍,jiè shào,to introduce (sb to sb); to give a presentation,All,adult,,audio/038_介绍.mp3
-business-039,分享,fēn xiǎng,"to share (esp. sth enjoyable, useful or beneficial)",All,adult,,audio/039_分享.mp3
-business-040,提出,tí chū,to raise (an issue); to propose,All,adult,,audio/040_提出.mp3
-business-041,建议,jiàn yì,to propose; to suggest; to recommend; proposal; suggestion; recommendation (CL:點|点[dian3]),All,adult,,audio/041_建议.mp3
-business-042,同意,tóng yì,to agree; to consent,All,adult,,audio/042_同意.mp3
-business-043,接受,jiē shòu,"to accept (a suggestion, punishment, bribe etc); to acquiesce",All,adult,,audio/043_接受.mp3
-business-044,拒绝,jù jué,to refuse; to decline; to reject,All,adult,,audio/044_拒绝.mp3
-business-045,安排,ān pái,to arrange; to plan,All,adult,,audio/045_安排.mp3
-business-046,计划,jì huà,plan; project,All,adult,,audio/046_计划.mp3
-business-047,准备,zhǔn bèi,preparation; to prepare,All,adult,,audio/047_准备.mp3
-business-048,跟进,gēn jìn,to follow; to follow up,All,adult,,audio/048_跟进.mp3
-business-049,推进,tuī jìn,to impel; to carry forward,All,adult,,audio/049_推进.mp3
-business-050,协调,xié tiáo,to coordinate; to harmonize,All,adult,,audio/050_协调.mp3
-business-051,管理,guǎn lǐ,to supervise; to manage,All,adult,,audio/051_管理.mp3
-business-052,领导,lǐng dǎo,lead; leading,All,adult,,audio/052_领导.mp3
-business-053,负责,fù zé,to be responsible for; to be in charge of; to bear responsibility for; conscientious,All,adult,,audio/053_负责.mp3
-business-054,参与,cān yù,to participate (in sth),All,adult,,audio/054_参与.mp3
-business-055,合作,hé zuò,to cooperate; to collaborate; to work together,All,adult,,audio/055_合作.mp3
-business-056,开发,kāi fā,to exploit (a resource); to open up (for development); to develop,All,adult,,audio/056_开发.mp3
-business-057,设计,shè jì,to design; to plan; design; plan,All,adult,,audio/057_设计.mp3
-business-058,测试,cè shì,to test (machinery etc); to test (a person's skill in a particular area),All,adult,,audio/058_测试.mp3
-business-059,验证,yàn zhèng,to inspect and verify; experimental verification,All,adult,,audio/059_验证.mp3
-business-060,评估,píng gū,to evaluate; to assess,All,adult,,audio/060_评估.mp3
-business-061,分析,fēn xī,to analyze; analysis,All,adult,,audio/061_分析.mp3
-business-062,研究,yán jiū,research; a study,All,adult,,audio/062_研究.mp3
-business-063,观察,guān chá,to observe; to watch; to survey,All,adult,,audio/063_观察.mp3
-business-064,记录,jì lù,to record; record (esp. a written account),All,adult,,audio/064_记录.mp3
-business-065,收集,shōu jí,to gather; to collect,All,adult,,audio/065_收集.mp3
-business-066,建立,jiàn lì,to establish; to set up,All,adult,,audio/066_建立.mp3
-business-067,创建,chuàng jiàn,to found; to establish,All,adult,,audio/067_创建.mp3
-business-068,更新,gēng xīn,to replace the old with new; to renew,All,adult,,audio/068_更新.mp3
-business-069,修改,xiū gǎi,to amend; to alter,All,adult,,audio/069_修改.mp3
-business-070,改善,gǎi shàn,to make better; to improve,All,adult,,audio/070_改善.mp3
-business-071,实现,shí xiàn,to achieve; to implement; to realize; to bring about,All,adult,,audio/071_实现.mp3
-business-072,满足,mǎn zú,to satisfy; to meet (the needs of),All,adult,,audio/072_满足.mp3
-business-073,达成,dá chéng,to reach (an agreement); to accomplish,All,adult,,audio/073_达成.mp3
-business-074,交付,jiāo fù,to hand over; to deliver,All,adult,,audio/074_交付.mp3
-business-075,批准,pī zhǔn,to approve; to ratify,All,adult,,audio/075_批准.mp3
-business-076,签字,qiān zì,to sign (one's name); signature,All,adult,,audio/076_签字.mp3
-business-077,通知,tōng zhī,to notify; to inform,All,adult,,audio/077_通知.mp3
-business-078,提醒,tí xǐng,to remind; to call attention to,All,adult,,audio/078_提醒.mp3
-business-079,等待,děng dài,to wait; to wait for,All,adult,,audio/079_等待.mp3
-business-080,参加,cān jiā,to participate; to take part; to join,All,adult,,audio/080_参加.mp3
-business-081,主持,zhǔ chí,to take charge of; to manage or direct,All,adult,,audio/081_主持.mp3
-business-082,倾听,qīng tīng,to listen attentively,All,adult,,audio/082_倾听.mp3
-business-083,表达,biǎo dá,to express; to convey,All,adult,,audio/083_表达.mp3
-business-084,比较,bǐ jiào,to compare; to contrast,All,adult,,audio/084_比较.mp3
-business-085,选择,xuǎn zé,to select; to pick; choice; option; alternative,All,adult,,audio/085_选择.mp3
-business-086,保留,bǎo liú,to keep; to retain,All,adult,,audio/086_保留.mp3
-business-087,取消,qǔ xiāo,to cancel; to call off; to revoke; to rescind,All,adult,,audio/087_取消.mp3
-business-088,上线,shàng xiàn,to go online; to put sth online; to reach a specific standard,All,adult,,audio/088_上线.mp3
-business-089,发布,fā bù,variant of 發布|发布[fa1 bu4],All,adult,,audio/089_发布.mp3
-business-090,采用,cǎi yòng,to adopt; to employ,All,adult,,audio/090_采用.mp3
-business-091,确定,què dìng,definite; certain,All,adult,,audio/091_确定.mp3
-business-092,定义,dìng yì,definition; to define,All,adult,,audio/092_定义.mp3
-business-093,澄清,chéng qīng,clear (of liquid); limpid,All,adult,,audio/093_澄清.mp3
-business-094,预测,yù cè,to forecast; to predict,All,adult,,audio/094_预测.mp3
-business-095,估算,gū suàn,assessment; evaluation,All,adult,,audio/095_估算.mp3
-business-096,衡量,héng liáng,to weigh; to examine,All,adult,,audio/096_衡量.mp3
-business-097,监控,jiān kòng,to monitor,All,adult,,audio/097_监控.mp3
-business-098,追踪,zhuī zōng,"to track; to trace; to follow up; (HK, Tw) to follow (on social media)",All,adult,,audio/098_追踪.mp3
-business-099,审查,shěn chá,to examine; to investigate,All,adult,,audio/099_审查.mp3
-business-100,审核,shěn hé,to audit; to investigate thoroughly,All,adult,,audio/100_审核.mp3
-business-101,项目,xiàng mù,item; project; (sports) event,All,adult,,audio/101_项目.mp3
-business-102,项目管理,xiàng mù guǎn lǐ,project management,All,adult,,audio/102_项目管理.mp3
-business-103,项目目标,xiàng mù mù biāo,item; project; (sports) event; target; goal,All,adult,,audio/103_项目目标.mp3
-business-104,项目范围,xiàng mù fàn wéi,item; project; (sports) event; range; scope,All,adult,,audio/104_项目范围.mp3
-business-105,项目计划,xiàng mù jì huà,item; project; (sports) event; plan; project,All,adult,,audio/105_项目计划.mp3
-business-106,项目团队,xiàng mù tuán duì,item; project; (sports) event; team,All,adult,,audio/106_项目团队.mp3
-business-107,项目章程,xiàng mù zhāng chéng,item; project; (sports) event; rules; regulations,All,adult,,audio/107_项目章程.mp3
-business-108,里程碑,lǐ chéng bēi,milestone,All,adult,,audio/108_里程碑.mp3
-business-109,阶段评审,jiē duàn píng shěn,stage; section; to appraise; to evaluate,All,adult,,audio/109_阶段评审.mp3
-business-110,技术评审,jì shù píng shěn,"technology; technique; skill (CL:門|门[men2],種|种[zhong3],項|项[xiang4]); to appraise; to evaluate",All,adult,,audio/110_技术评审.mp3
-business-111,风险评审,fēng xiǎn píng shěn,risk; hazard; to appraise; to evaluate,All,adult,,audio/111_风险评审.mp3
-business-112,行动项,xíng dòng xiàng,operation; action; surname Xiang,All,adult,,audio/112_行动项.mp3
-business-113,决策,jué cè,strategic decision; decision-making,All,adult,,audio/113_决策.mp3
-business-114,优先级,yōu xiān jí,(computing) priority level; (computing) precedence (of operators),All,adult,,audio/114_优先级.mp3
-business-115,资源,zī yuán,see 資源縣|资源县[Zi1 yuan2 Xian4],All,adult,,audio/115_资源.mp3
-business-116,交付物,jiāo fù wù,to hand over; to deliver; (bound form) thing; (literary) the outside world as distinct from oneself; people other than oneself,All,adult,,audio/116_交付物.mp3
-business-117,时间表,shí jiān biǎo,schedule; timetable,All,adult,,audio/117_时间表.mp3
-business-118,路线图,lù xiàn tú,route map; (lit. and fig.) roadmap,All,adult,,audio/118_路线图.mp3
-business-119,学习计划,xué xí jì huà,to learn; to study; plan; project,All,adult,,audio/119_学习计划.mp3
-business-120,需求,xū qiú,requirement; to require,All,adult,,audio/120_需求.mp3
-business-121,用户需求,yòng hù xū qiú,user; consumer; requirement; to require,All,adult,,audio/121_用户需求.mp3
-business-122,系统需求,xì tǒng xū qiú,system; CL:個|个[ge4]; requirement; to require,All,adult,,audio/122_系统需求.mp3
-business-123,功能需求,gōng néng xū qiú,function; capability; requirement; to require,All,adult,,audio/123_功能需求.mp3
-business-124,方案,fāng àn,plan; program (for action etc),All,adult,,audio/124_方案.mp3
-business-125,解决方案,jiě jué fāng àn,"to solve; to resolve; to settle (a problem); to eliminate; to wipe out (an enemy, bandits etc); plan; program (for action etc)",All,adult,,audio/125_解决方案.mp3
-business-126,产品定义,chǎn pǐn dìng yì,product (manufactured or developed); definition; to define,All,adult,,audio/126_产品定义.mp3
-business-127,风险,fēng xiǎn,risk; hazard,All,adult,,audio/127_风险.mp3
-business-128,不确定性,bù què dìng xìng,no; not so; (bound form) not; un-; determinacy,All,adult,,audio/128_不确定性.mp3
-business-129,机会,jī huì,opportunity; chance,All,adult,,audio/129_机会.mp3
-business-130,可行性,kě xíng xìng,feasibility,All,adult,,audio/130_可行性.mp3
-business-131,技术可行性,jì shù kě xíng xìng,"technology; technique; skill (CL:門|门[men2],種|种[zhong3],項|项[xiang4]); feasibility",All,adult,,audio/131_技术可行性.mp3
-business-132,个人护理,gè rén hù lǐ,an individual; oneself; (attributive) personal; one's own; to nurse; to care for,All,adult,,audio/132_个人护理.mp3
-business-133,男士护理,nán shì hù lǐ,man; gentleman; to nurse; to care for,All,adult,,audio/133_男士护理.mp3
-business-134,美容,měi róng,to improve one's appearance (using cosmetics or cosmetic surgery); to make oneself more attractive,All,adult,,audio/134_美容.mp3
-business-135,美姿,měi zī,(bound form) the Americas (abbr. for 美洲[Mei3 zhou1]); (bound form) USA (abbr. for 美國|美国[Mei3 guo2]); beauty; disposition,All,adult,,audio/135_美姿.mp3
-business-136,美容仪,měi róng yí,to improve one's appearance (using cosmetics or cosmetic surgery); to make oneself more attractive; apparatus; rites,All,adult,,audio/136_美容仪.mp3
-business-137,美容护理,měi róng hù lǐ,to improve one's appearance (using cosmetics or cosmetic surgery); to make oneself more attractive; to nurse; to care for,All,adult,,audio/137_美容护理.mp3
-business-138,护肤,hù fū,skincare,All,adult,,audio/138_护肤.mp3
-business-139,护发,hù fā,(bound form) to protect; to guard; to defend (sb) out of partiality; to send out; to show (one's feeling),All,adult,,audio/139_护发.mp3
-business-140,头发护理,tóu fa hù lǐ,hair (on the head); to nurse; to care for,All,adult,,audio/140_头发护理.mp3
-business-141,身体护理,shēn tǐ hù lǐ,the body; one's health; to nurse; to care for,All,adult,,audio/141_身体护理.mp3
-business-142,面部护理,miàn bù hù lǐ,face (body part); to nurse; to care for,All,adult,,audio/142_面部护理.mp3
-business-143,健康护理,jiàn kāng hù lǐ,health; healthy; to nurse; to care for,All,adult,,audio/143_健康护理.mp3
-business-144,剃须刀,tì xū dāo,shaver; razor,All,adult,,audio/144_剃须刀.mp3
-business-145,电动剃须刀,diàn dòng tì xū dāo,electric-powered; (Tw) video game; shaver; razor,All,adult,,audio/145_电动剃须刀.mp3
-business-146,旋转式剃须刀,xuán zhuǎn shì tì xū dāo,to rotate; to revolve; type; form; shaver; razor,All,adult,,audio/146_旋转式剃须刀.mp3
-business-147,往复式剃须刀,wǎng fù shì tì xū dāo,to go and come back; to make a return trip; type; form; shaver; razor,All,adult,,audio/147_往复式剃须刀.mp3
-business-148,身体剃须刀,shēn tǐ tì xū dāo,the body; one's health; shaver; razor,All,adult,,audio/148_身体剃须刀.mp3
-business-149,胡须修剪器,hú xū xiū jiǎn qì,"beard; CL:根[gen1],綹|绺[liu3]; to prune; to trim; device; tool",All,adult,,audio/149_胡须修剪器.mp3
-business-150,修剪器,xiū jiǎn qì,to prune; to trim; device; tool,All,adult,,audio/150_修剪器.mp3
-business-151,理容器,lǐ róng qì,texture; grain (of wood); receptacle; vessel,All,adult,,audio/151_理容器.mp3
-business-152,理发器,lǐ fà qì,hair clippers,All,adult,,audio/152_理发器.mp3
-business-153,电吹风,diàn chuī fēng,hair dryer,All,adult,,audio/153_电吹风.mp3
-business-154,卷发器,juǎn fà qì,hair curler,All,adult,,audio/154_卷发器.mp3
-business-155,直发器,zhí fà qì,hair straightener,All,adult,,audio/155_直发器.mp3
-business-156,洁面仪,jié miàn yí,clean; face; side; apparatus; rites,All,adult,,audio/156_洁面仪.mp3
-business-157,脱毛仪,tuō máo yí,to lose hair or feathers; to molt; apparatus; rites,All,adult,,audio/157_脱毛仪.mp3
-business-158,IPL脱毛仪,IPL tuō máo yí,to lose hair or feathers; to molt; apparatus; rites,All,adult,,audio/158_IPL脱毛仪.mp3
-business-159,剃须,tì xū,to shave (facial hair),All,adult,,audio/159_剃须.mp3
-business-160,干剃,gān tì,old variant of 乾|干[gan1]; to shave,All,adult,,audio/160_干剃.mp3
-business-161,湿剃,shī tì,variant of 濕|湿[shi1]; to shave,All,adult,,audio/161_湿剃.mp3
-business-162,干湿两用,gān shī liǎng yòng,old variant of 乾|干[gan1]; variant of 濕|湿[shi1]; dual-use,All,adult,,audio/162_干湿两用.mp3
-business-163,贴面剃须,tiē miàn tì xū,to stick; to paste; face; side; to shave (facial hair),All,adult,,audio/163_贴面剃须.mp3
-business-164,舒适剃须,shū shì tì xū,cozy; snug; to shave (facial hair),All,adult,,audio/164_舒适剃须.mp3
-business-165,深度剃净,shēn dù tì jìng,depth; (of a speech etc) profundity; to shave; variant of 淨|净[jing4],All,adult,,audio/165_深度剃净.mp3
-business-166,修剪,xiū jiǎn,to prune; to trim,All,adult,,audio/166_修剪.mp3
-business-167,造型,zào xíng,to model; to shape; appearance; style; design; form; pose,All,adult,,audio/167_造型.mp3
-business-168,顺剃,shùn tì,to obey; to follow; to shave,All,adult,,audio/168_顺剃.mp3
-business-169,逆剃,nì tì,contrary; opposite; to shave,All,adult,,audio/169_逆剃.mp3
-business-170,快速剃须,kuài sù tì xū,fast; high-speed; rapid; to shave (facial hair),All,adult,,audio/170_快速剃须.mp3
-business-171,精准修剪,jīng zhǔn xiū jiǎn,accurate; exact; to prune; to trim,All,adult,,audio/171_精准修剪.mp3
-business-172,轮廓修剪,lún kuò xiū jiǎn,outline; silhouette; to prune; to trim,All,adult,,audio/172_轮廓修剪.mp3
-business-173,胡须,hú xū,"beard; CL:根[gen1],綹|绺[liu3]",All,adult,,audio/173_胡须.mp3
-business-174,胡茬,hú chá,beard stubble,All,adult,,audio/174_胡茬.mp3
-business-175,短胡须,duǎn hú xū,"short; brief; beard; CL:根[gen1],綹|绺[liu3]",All,adult,,audio/175_短胡须.mp3
-business-176,长胡须,cháng hú xū,"long; (bound form) length; beard; CL:根[gen1],綹|绺[liu3]",All,adult,,audio/176_长胡须.mp3
-business-177,浓密胡须,nóng mì hú xū,"thick; murky; beard; CL:根[gen1],綹|绺[liu3]",All,adult,,audio/177_浓密胡须.mp3
-business-178,稀疏胡须,xī shū hú xū,"sparse; infrequent; beard; CL:根[gen1],綹|绺[liu3]",All,adult,,audio/178_稀疏胡须.mp3
-business-179,胡须长度,hú xū cháng dù,"beard; CL:根[gen1],綹|绺[liu3]; length",All,adult,,audio/179_胡须长度.mp3
-business-180,胡须密度,hú xū mì dù,"beard; CL:根[gen1],綹|绺[liu3]; density; concentration",All,adult,,audio/180_胡须密度.mp3
-business-181,胡须生长方向,hú xū shēng zhǎng fāng xiàng,"beard; CL:根[gen1],綹|绺[liu3]; to grow; to grow up; direction; orientation",All,adult,,audio/181_胡须生长方向.mp3
-business-182,胡须类型,hú xū lèi xíng,"beard; CL:根[gen1],綹|绺[liu3]; type; kind; category; (computer programming) type",All,adult,,audio/182_胡须类型.mp3
-business-183,剃须体验,tì xū tǐ yàn,to shave (facial hair); to experience for oneself,All,adult,,audio/183_剃须体验.mp3
-business-184,剃须表现,tì xū biǎo xiàn,to shave (facial hair); to show; to show off,All,adult,,audio/184_剃须表现.mp3
-business-185,剃净度,tì jìng dù,to shave; variant of 淨|净[jing4]; to pass; to spend (time),All,adult,,audio/185_剃净度.mp3
-business-186,舒适度,shū shì dù,cozy; snug; to pass; to spend (time),All,adult,,audio/186_舒适度.mp3
-business-187,皮肤保护,pí fū bǎo hù,"skin; CL:層|层[ceng2],塊|块[kuai4]; to protect; to defend",All,adult,,audio/187_皮肤保护.mp3
-business-188,贴面效果,tiē miàn xiào guǒ,to stick; to paste; face; side; result; effect,All,adult,,audio/188_贴面效果.mp3
-business-189,操作便利性,cāo zuò biàn lì xìng,to work; to operate; convenience,All,adult,,audio/189_操作便利性.mp3
-business-190,使用便利性,shǐ yòng biàn lì xìng,to use; to employ; convenience,All,adult,,audio/190_使用便利性.mp3
-business-191,用户满意度,yòng hù mǎn yì dù,user; consumer; degree of satisfaction,All,adult,,audio/191_用户满意度.mp3
-business-192,产品性能,chǎn pǐn xìng néng,product (manufactured or developed); function; performance; behavior,All,adult,,audio/192_产品性能.mp3
-business-193,整体体验,zhěng tǐ tǐ yàn,whole; entirety; overall; whole; general; to experience for oneself,All,adult,,audio/193_整体体验.mp3
-business-194,头发,tóu fa,hair (on the head),All,adult,,audio/194_头发.mp3
-business-195,发丝,fà sī,hair (on the head),All,adult,,audio/195_发丝.mp3
-business-196,发根,fā gēn,to send out; to show (one's feeling); root; basis,All,adult,,audio/196_发根.mp3
-business-197,发量,fà liàng,hair volume,All,adult,,audio/197_发量.mp3
-business-198,发质,fā zhì,to send out; to show (one's feeling); character; nature,All,adult,,audio/198_发质.mp3
-business-199,发型,fà xíng,hairstyle; coiffure; hairdo,All,adult,,audio/199_发型.mp3
-business-200,短发,duǎn fà,short hair,All,adult,,audio/200_短发.mp3
-business-201,长发,cháng fà,long hair,All,adult,,audio/201_长发.mp3
-business-202,卷发,juǎn fà,curly hair; to curl hair,All,adult,,audio/202_卷发.mp3
-business-203,直发,zhí fà,straight hair,All,adult,,audio/203_直发.mp3
-business-204,浓密头发,nóng mì tóu fa,thick; murky; hair (on the head),All,adult,,audio/204_浓密头发.mp3
-business-205,稀疏头发,xī shū tóu fa,sparse; infrequent; hair (on the head),All,adult,,audio/205_稀疏头发.mp3
-business-206,吹干,chuī gān,to blow-dry,All,adult,,audio/206_吹干.mp3
-business-207,定型,dìng xíng,to finalize (a design etc); stereotype,All,adult,,audio/207_定型.mp3
-business-208,顺滑,shùn huá,smooth,All,adult,,audio/208_顺滑.mp3
-business-209,蓬松,péng sōng,fluffy,All,adult,,audio/209_蓬松.mp3
-business-210,皮肤,pí fū,"skin; CL:層|层[ceng2],塊|块[kuai4]",All,adult,,audio/210_皮肤.mp3
-business-211,肤质,fū zhì,skin; character; nature,All,adult,,audio/211_肤质.mp3
-business-212,皮肤状态,pí fū zhuàng tài,"skin; CL:層|层[ceng2],塊|块[kuai4]; condition; state; state of affairs",All,adult,,audio/212_皮肤状态.mp3
-business-213,皮肤健康,pí fū jiàn kāng,"skin; CL:層|层[ceng2],塊|块[kuai4]; health; healthy",All,adult,,audio/213_皮肤健康.mp3
-business-214,敏感皮肤,mǐn gǎn pí fū,"sensitive; susceptible; skin; CL:層|层[ceng2],塊|块[kuai4]",All,adult,,audio/214_敏感皮肤.mp3
-business-215,油性皮肤,yóu xìng pí fū,"oil; fat; nature; character; skin; CL:層|层[ceng2],塊|块[kuai4]",All,adult,,audio/215_油性皮肤.mp3
-business-216,干性皮肤,gān xìng pí fū,"old variant of 乾|干[gan1]; nature; character; skin; CL:層|层[ceng2],塊|块[kuai4]",All,adult,,audio/216_干性皮肤.mp3
-business-217,混合性皮肤,hùn hé xìng pí fū,"to mix; to blend; hybrid; composite; nature; character; skin; CL:層|层[ceng2],塊|块[kuai4]",All,adult,,audio/217_混合性皮肤.mp3
-business-218,正常皮肤,zhèng cháng pí fū,"normal; regular; skin; CL:層|层[ceng2],塊|块[kuai4]",All,adult,,audio/218_正常皮肤.mp3
-business-219,光滑度,guāng huá dù,smooth; to pass; to spend (time),All,adult,,audio/219_光滑度.mp3
-business-220,刺激,cì jī,to provoke; to irritate; to upset; to stimulate; to excite; irritant,All,adult,,audio/220_刺激.mp3
-business-221,发红,fā hóng,to turn red; to blush,All,adult,,audio/221_发红.mp3
-business-222,红肿,hóng zhǒng,inflamed; red and swollen,All,adult,,audio/222_红肿.mp3
-business-223,摩擦,mó cā,friction; rubbing,All,adult,,audio/223_摩擦.mp3
-business-224,拉扯,lā che,to drag; to pull,All,adult,,audio/224_拉扯.mp3
-business-225,保湿,bǎo shī,to moisturize; moisturizing,All,adult,,audio/225_保湿.mp3
-business-226,滋润,zī rùn,moist; humid,All,adult,,audio/226_滋润.mp3
-business-227,护理,hù lǐ,to nurse; to care for,All,adult,,audio/227_护理.mp3
-business-228,毛发,máo fà,hair,All,adult,,audio/228_毛发.mp3
-business-229,毛囊,máo náng,hair follicle,All,adult,,audio/229_毛囊.mp3
-business-230,毛孔,máo kǒng,pore,All,adult,,audio/230_毛孔.mp3
-business-231,体毛,tǐ máo,body hair,All,adult,,audio/231_体毛.mp3
-business-232,毛发生长,máo fà shēng zhǎng,hair; to grow; to grow up,All,adult,,audio/232_毛发生长.mp3
-business-233,毛发生长方向,máo fà shēng zhǎng fāng xiàng,hair; to grow; to grow up; direction; orientation,All,adult,,audio/233_毛发生长方向.mp3
-business-234,皮肤表面,pí fū biǎo miàn,"skin; CL:層|层[ceng2],塊|块[kuai4]; surface; face",All,adult,,audio/234_皮肤表面.mp3
-business-235,皮肤纹理,pí fū wén lǐ,"skin; CL:層|层[ceng2],塊|块[kuai4]; vein lines (in marble or fingerprint); grain (in wood etc)",All,adult,,audio/235_皮肤纹理.mp3
-business-236,压力,yā lì,pressure,All,adult,,audio/236_压力.mp3
-business-237,力量,lì liang,power; force; strength,All,adult,,audio/237_力量.mp3
-business-238,作用力,zuò yòng lì,(physics) action force,All,adult,,audio/238_作用力.mp3
-business-239,压力传感,yā lì chuán gǎn,pressure; sensing (electronics); telepathy,All,adult,,audio/239_压力传感.mp3
-business-240,力传感,lì chuán gǎn,surname Li; sensing (electronics); telepathy,All,adult,,audio/240_力传感.mp3
-business-241,传感器,chuán gǎn qì,sensor; transducer,All,adult,,audio/241_传感器.mp3
-business-242,检测,jiǎn cè,to test; to detect,All,adult,,audio/242_检测.mp3
-business-243,测量,cè liáng,survey; to measure,All,adult,,audio/243_测量.mp3
-business-244,监测,jiān cè,to monitor,All,adult,,audio/244_监测.mp3
-business-245,信号,xìn hào,signal,All,adult,,audio/245_信号.mp3
-business-246,数据,shù jù,data,All,adult,,audio/246_数据.mp3
-business-247,数据采集,shù jù cǎi jí,data; to gather; to collect,All,adult,,audio/247_数据采集.mp3
-business-248,数据分析,shù jù fēn xī,data; to analyze; analysis,All,adult,,audio/248_数据分析.mp3
-business-249,算法,suàn fǎ,arithmetic; algorithm,All,adult,,audio/249_算法.mp3
-business-250,模型,mó xíng,model; mold,All,adult,,audio/250_模型.mp3
-business-251,校准,jiào zhǔn,to calibrate,All,adult,,audio/251_校准.mp3
-business-252,准确性,zhǔn què xìng,accuracy,All,adult,,audio/252_准确性.mp3
-business-253,精度,jīng dù,precision,All,adult,,audio/253_精度.mp3
-business-254,可靠性,kě kào xìng,reliability,All,adult,,audio/254_可靠性.mp3
-business-255,握持,wò chí,to hold in one's hand; to grip,All,adult,,audio/255_握持.mp3
-business-256,握持方式,wò chí fāng shì,to hold in one's hand; to grip; way; method; manner; mode; pattern (of behavior etc) (CL:種|种[zhong3]),All,adult,,audio/256_握持方式.mp3
-business-257,握持姿势,wò chí zī shì,to hold in one's hand; to grip; posture; position,All,adult,,audio/257_握持姿势.mp3
-business-258,握持习惯,wò chí xí guàn,to hold in one's hand; to grip; habit; custom,All,adult,,audio/258_握持习惯.mp3
-business-259,抓握,zhuā wò,to grab; to catch; to hold; to grasp; to clench (one's fist),All,adult,,audio/259_抓握.mp3
-business-260,抓握力,zhuā wò lì,to grab; to catch; (strength of one's) grip,All,adult,,audio/260_抓握力.mp3
-business-261,施力,shī lì,surname Shi; surname Li,All,adult,,audio/261_施力.mp3
-business-262,压力分布,yā lì fēn bù,pressure; to scatter; to distribute,All,adult,,audio/262_压力分布.mp3
-business-263,力传递,lì chuán dì,mechanical transmission,All,adult,,audio/263_力传递.mp3
-business-264,力传递路径,lì chuán dì lù jìng,mechanical transmission; path; route,All,adult,,audio/264_力传递路径.mp3
-business-265,接触面积,jiē chù miàn jī,"to touch; to contact; area (of a floor, piece of land etc); surface area",All,adult,,audio/265_接触面积.mp3
-business-266,接触压力,jiē chù yā lì,to touch; to contact; pressure,All,adult,,audio/266_接触压力.mp3
-business-267,感应技术,gǎn yìng jì shù,"response; reaction; technology; technique; skill (CL:門|门[men2],種|种[zhong3],項|项[xiang4])",All,adult,,audio/267_感应技术.mp3
-business-268,智能感应,zhì néng gǎn yìng,intelligent; able; response; reaction,All,adult,,audio/268_智能感应.mp3
-business-269,动态调整,dòng tài tiáo zhěng,movement; motion; to adjust; to revise; to reorganize,All,adult,,audio/269_动态调整.mp3
-business-270,实时反馈,shí shí fǎn kuì,(in) real time; instantaneous; to send back information; feedback,All,adult,,audio/270_实时反馈.mp3
-business-271,用户,yòng hù,user; consumer,All,adult,,audio/271_用户.mp3
-business-272,消费者,xiāo fèi zhě,consumer,All,adult,,audio/272_消费者.mp3
-business-273,用户行为,yòng hù xíng wéi,user; consumer; action; conduct; behavior; activity,All,adult,,audio/273_用户行为.mp3
-business-274,消费者行为,xiāo fèi zhě xíng wéi,consumer; action; conduct; behavior; activity,All,adult,,audio/274_消费者行为.mp3
-business-275,使用行为,shǐ yòng xíng wéi,to use; to employ; action; conduct; behavior; activity,All,adult,,audio/275_使用行为.mp3
-business-276,使用方式,shǐ yòng fāng shì,to use; to employ; way; method; manner; mode; pattern (of behavior etc) (CL:種|种[zhong3]),All,adult,,audio/276_使用方式.mp3
-business-277,使用习惯,shǐ yòng xí guàn,to use; to employ; habit; custom,All,adult,,audio/277_使用习惯.mp3
-business-278,使用体验,shǐ yòng tǐ yàn,to use; to employ; to experience for oneself,All,adult,,audio/278_使用体验.mp3
-business-279,用户体验,yòng hù tǐ yàn,user; consumer; to experience for oneself,All,adult,,audio/279_用户体验.mp3
-business-280,用户需求,yòng hù xū qiú,user; consumer; requirement; to require,All,adult,,audio/280_用户需求.mp3
-business-281,用户期望,yòng hù qī wàng,user; consumer; to have expectations; to earnestly hope,All,adult,,audio/281_用户期望.mp3
-business-282,用户价值,yòng hù jià zhí,"user; consumer; value; worth; (ethical, cultural etc) values",All,adult,,audio/282_用户价值.mp3
-business-283,用户反馈,yòng hù fǎn kuì,user; consumer; to send back information; feedback,All,adult,,audio/283_用户反馈.mp3
-business-284,消费者测试,xiāo fèi zhě cè shì,consumer; to test (machinery etc); to test (a person's skill in a particular area),All,adult,,audio/284_消费者测试.mp3
-business-285,用户研究,yòng hù yán jiū,user; consumer; research; a study,All,adult,,audio/285_用户研究.mp3
-business-286,消费者研究,xiāo fèi zhě yán jiū,consumer; research; a study,All,adult,,audio/286_消费者研究.mp3
-business-287,消费者洞察,xiāo fèi zhě dòng chá,consumer; to see clearly,All,adult,,audio/287_消费者洞察.mp3
-business-288,用户画像,yòng hù huà xiàng,user; consumer; portrait; to do a portrait of sb,All,adult,,audio/288_用户画像.mp3
-business-289,行为识别,xíng wéi shí bié,action; conduct; behavior; activity; to distinguish; to discern; to identify; to recognize,All,adult,,audio/289_行为识别.mp3
-business-290,模式识别,mó shì shí bié,mode; pattern; model; to distinguish; to discern; to identify; to recognize,All,adult,,audio/290_模式识别.mp3
-business-291,人工智能,rén gōng zhì néng,artificial intelligence (AI),All,adult,,audio/291_人工智能.mp3
-business-292,智能,zhì néng,intelligent; able,All,adult,,audio/292_智能.mp3
-business-293,智能化,zhì néng huā,intelligent; able; variant of 花[hua1],All,adult,,audio/293_智能化.mp3
-business-294,个性化,gè xìng huà,to personalize; to customize,All,adult,,audio/294_个性化.mp3
-business-295,个人化,gè rén huā,an individual; oneself; (attributive) personal; one's own; variant of 花[hua1],All,adult,,audio/295_个人化.mp3
-business-296,自适应,zì shì yìng,adaptive,All,adult,,audio/296_自适应.mp3
-business-297,推荐,tuī jiàn,to recommend,All,adult,,audio/297_推荐.mp3
-business-298,预测,yù cè,to forecast; to predict,All,adult,,audio/298_预测.mp3
-business-299,学习模型,xué xí mó xíng,to learn; to study; model; mold,All,adult,,audio/299_学习模型.mp3
-business-300,机器学习,jī qì xué xí,(computing) machine learning,All,adult,,audio/300_机器学习.mp3
-business-301,数据驱动,shù jù qū dòng,data; to drive; to propel,All,adult,,audio/301_数据驱动.mp3
-business-302,智能感知,zhì néng gǎn zhī,intelligent; able; perception (the process of perceiving sth with the senses); to sense; to feel; to detect; to be aware of,All,adult,,audio/302_智能感知.mp3
-business-303,创新,chuàng xīn,to bring forth new ideas; to blaze new trails; innovation,All,adult,,audio/303_创新.mp3
-business-304,技术,jì shù,"technology; technique; skill (CL:門|门[men2],種|种[zhong3],項|项[xiang4])",All,adult,,audio/304_技术.mp3
-business-305,研发,yán fā,research and development (R&D); to research and develop,All,adult,,audio/305_研发.mp3
-business-306,开发,kāi fā,to exploit (a resource); to open up (for development); to develop,All,adult,,audio/306_开发.mp3
-business-307,探索,tàn suǒ,to explore; to probe,All,adult,,audio/307_探索.mp3
-business-308,验证,yàn zhèng,to inspect and verify; experimental verification,All,adult,,audio/308_验证.mp3
-business-309,测试,cè shì,to test (machinery etc); to test (a person's skill in a particular area),All,adult,,audio/309_测试.mp3
-business-310,原型,yuán xíng,model; prototype,All,adult,,audio/310_原型.mp3
-business-311,概念验证,gài niàn yàn zhèng,proof of concept,All,adult,,audio/311_概念验证.mp3
-business-312,可行性,kě xíng xìng,feasibility,All,adult,,audio/312_可行性.mp3
-business-313,技术可行性,jì shù kě xíng xìng,"technology; technique; skill (CL:門|门[men2],種|种[zhong3],項|项[xiang4]); feasibility",All,adult,,audio/313_技术可行性.mp3
-business-314,个性化建议,gè xìng huà jiàn yì,to personalize; to customize; to propose; to suggest; to recommend; proposal; suggestion; recommendation (CL:點|点[dian3]),All,adult,,audio/314_个性化建议.mp3
-business-315,智能优化,zhì néng yōu huà,intelligent; able; to optimize; (corporate euphemism) to lay off staff,All,adult,,audio/315_智能优化.mp3
-business-316,SkinIQ,SkinIQ,SkinIQ product name,All,adult,,audio/316_SkinIQ.mp3
-business-317,SkinIQ技术,SkinIQ jì shù,"technology; technique; skill (CL:門|门[men2],種|种[zhong3],項|项[xiang4])",All,adult,,audio/317_SkinIQ技术.mp3
-business-318,目前项目进展正常。,mù qián xiàng mù jìn zhǎn zhèng cháng 。,at the present time; currently; item; project; (sports) event; to make headway; to make progress; normal; regular,All,adult,,audio/318_sentence.mp3
-business-319,目前项目有一些风险。,mù qián xiàng mù yǒu yī xiē fēng xiǎn 。,at the present time; currently; item; project; (sports) event; somewhat; rather; risk; hazard,All,adult,,audio/319_sentence.mp3
-business-320,这个风险需要进一步评估。,zhè ge fēng xiǎn xū yào jìn yī bù píng gū 。,"(pronoun) this; (adjective) this; risk; hazard; to need; to want; to demand; to require; needs; to go a step further; (develop, understand, improve etc) more; further; to evaluate; to assess",All,adult,,audio/320_sentence.mp3
-business-321,这个问题已经解决了。,zhè ge wèn tí yǐ jīng jiě jué le 。,"(pronoun) this; (adjective) this; question; problem; already; to solve; to resolve; to settle (a problem); to eliminate; to wipe out (an enemy, bandits etc); (completed action marker); (modal particle indicating change of state, situation now)",All,adult,,audio/321_sentence.mp3
-business-322,我们还在寻找解决方案。,wǒ men huán zài xún zhǎo jiě jué fāng àn 。,"we; us; ourselves; surname Huan; to exist; to be alive; (of sb or sth) to be (located) at; to seek; to look for; to solve; to resolve; to settle (a problem); to eliminate; to wipe out (an enemy, bandits etc); plan; program (for action etc)",All,adult,,audio/322_sentence.mp3
-business-323,这个行动项谁负责？,zhè ge xíng dòng xiàng shéi fù zé ？,(pronoun) this; (adjective) this; operation; action; surname Xiang; who; also pr. [shui2]; to be responsible for; to be in charge of; to bear responsibility for; conscientious,All,adult,,audio/323_sentence.mp3
-business-324,下周我们再跟进。,xià zhōu wǒ men zài gēn jìn 。,next week; we; us; ourselves; again; once more; re-; further; beyond this point of time; to follow; to follow up,All,adult,,audio/324_sentence.mp3
-business-325,这个决定已经确认了。,zhè ge jué dìng yǐ jīng què rèn le 。,"(pronoun) this; (adjective) this; to decide; to determine; to make up one's mind; decision (CL:個|个[ge4],項|项[xiang4]); already; to confirm; to verify; (completed action marker); (modal particle indicating change of state, situation now)",All,adult,,audio/325_sentence.mp3
-business-326,目前还没有最终决定。,mù qián huán méi yǒu zuì zhōng jué dìng 。,"at the present time; currently; surname Huan; haven't; hasn't; final; ultimate; to decide; to determine; to make up one's mind; decision (CL:個|个[ge4],項|项[xiang4])",All,adult,,audio/326_sentence.mp3
-business-327,我们需要更多数据支持。,wǒ men xū yào gēng duō shù jù zhī chí 。,we; us; ourselves; to need; to want; to demand; to require; needs; to change or replace; to experience; majority; most; variant of 據|据[ju4]; to be in favor of; to support,All,adult,,audio/327_sentence.mp3
-business-328,这个假设需要验证。,zhè ge jiǎ shè xū yào yàn zhèng 。,(pronoun) this; (adjective) this; to suppose; to presume; to need; to want; to demand; to require; needs; to inspect and verify; experimental verification,All,adult,,audio/328_sentence.mp3
-business-329,请确认下一步计划。,qǐng què rèn xià yī bù jì huà 。,to ask; to invite; to confirm; to verify; the next step; plan; project,All,adult,,audio/329_sentence.mp3
-business-330,我们需要尽快行动。,wǒ men xū yào jǐn kuài xíng dòng 。,we; us; ourselves; to need; to want; to demand; to require; needs; as quickly as possible; as soon as possible; operation; action,All,adult,,audio/330_sentence.mp3
-business-331,资源有些不足。,zī yuán yǒu xiē bù zú 。,see 資源縣|资源县[Zi1 yuan2 Xian4]; some; somewhat; rather; a bit; insufficient; lacking,All,adult,,audio/331_sentence.mp3
-business-332,项目时间比较紧。,xiàng mù shí jiān bǐ jiào jǐn 。,item; project; (sports) event; (concept of) time; (duration of) time; to compare; to contrast; tight; strict,All,adult,,audio/332_sentence.mp3
-business-333,预算目前没有问题。,yù suàn mù qián méi yǒu wèn tí 。,budget; at the present time; currently; haven't; hasn't; question; problem,All,adult,,audio/333_sentence.mp3
-business-334,项目范围需要澄清。,xiàng mù fàn wéi xū yào chéng qīng 。,item; project; (sports) event; range; scope; to need; to want; to demand; to require; needs; clear (of liquid); limpid,All,adult,,audio/334_sentence.mp3
-business-335,这个需求是谁提出的？,zhè ge xū qiú shì shéi tí chū de ？,(pronoun) this; (adjective) this; requirement; to require; to be (followed by substantives only); correct; right; true; who; also pr. [shui2]; to raise (an issue); to propose; of; ~'s (possessive particle); (used after an attribute when it modifies a noun),All,adult,,audio/335_sentence.mp3
-business-336,客户需求发生了变化。,kè hù xū qiú fā shēng le biàn huà 。,"client; customer; requirement; to require; to happen; to occur; to take place; to arise (e.g. 發生問題|发生问题[fa1 sheng1 wen4 ti2] ""a problem arises""); (completed action marker); (modal particle indicating change of state, situation now); (intransitive) to change; to vary; change; variation",All,adult,,audio/336_sentence.mp3
-business-337,用户需求还不明确。,yòng hù xū qiú huán bù míng què 。,user; consumer; requirement; to require; surname Huan; indefinite; unclear,All,adult,,audio/337_sentence.mp3
-business-338,请更新项目状态。,qǐng gēng xīn xiàng mù zhuàng tài 。,to ask; to invite; to replace the old with new; to renew; item; project; (sports) event; condition; state; state of affairs,All,adult,,audio/338_sentence.mp3
-business-339,目前没有重大问题。,mù qián méi yǒu zhòng dà wèn tí 。,at the present time; currently; haven't; hasn't; great; important; question; problem,All,adult,,audio/339_sentence.mp3
-business-340,请分享最新进展。,qǐng fēn xiǎng zuì xīn jìn zhǎn 。,"to ask; to invite; to share (esp. sth enjoyable, useful or beneficial); latest; newest; to make headway; to make progress",All,adult,,audio/340_sentence.mp3
-business-341,项目已经进入下一阶段。,xiàng mù yǐ jīng jìn rù xià yī jiē duàn 。,item; project; (sports) event; already; to enter; to go into; down; downwards; one; single; stage; section,All,adult,,audio/341_sentence.mp3
-business-342,这个里程碑已经完成。,zhè ge lǐ chéng bēi yǐ jīng wán chéng 。,(pronoun) this; (adjective) this; milestone; already; to complete; to accomplish,All,adult,,audio/342_sentence.mp3
-business-343,下一个里程碑是什么？,xià yī ge lǐ chéng bēi shì shén me ？,the next one; milestone; to be (followed by substantives only); correct; right; true; what?; something; anything,All,adult,,audio/343_sentence.mp3
-business-344,我们需要领导支持。,wǒ men xū yào lǐng dǎo zhī chí 。,we; us; ourselves; to need; to want; to demand; to require; needs; lead; leading; to be in favor of; to support,All,adult,,audio/344_sentence.mp3
-business-345,团队需要更多资源。,tuán duì xū yào gēng duō zī yuán 。,team; to need; to want; to demand; to require; needs; to change or replace; to experience; many; much; more; a lot of; too many; in excess; see 資源縣|资源县[Zi1 yuan2 Xian4],All,adult,,audio/345_sentence.mp3
-business-346,这项工作优先级很高。,zhè xiàng gōng zuò yōu xiān jí hěn gāo 。,"(pronoun) this; these; (bound form) this; the (followed by a noun); surname Xiang; to work; (of a machine) to operate; (computing) priority level; (computing) precedence (of operators); very; quite; (also, often used before an adjective without intensifying its meaning, i.e. as a meaningless syntactic element); surname Gao",All,adult,,audio/346_sentence.mp3
-business-347,这项工作优先级不高。,zhè xiàng gōng zuò yōu xiān jí bù gāo 。,(pronoun) this; these; (bound form) this; the (followed by a noun); surname Xiang; to work; (of a machine) to operate; (computing) priority level; (computing) precedence (of operators); no; not so; (bound form) not; un-; surname Gao,All,adult,,audio/347_sentence.mp3
-business-348,请安排相关会议。,qǐng ān pái xiāng guān huì yì 。,to pay respects; to wish good health; to arrange in order; to line up; to exclude; to eliminate; to repel; to expel; to discharge; related; relevant; meeting; conference,All,adult,,audio/348_sentence.mp3
-business-349,会议结束后更新行动项。,huì yì jié shù hòu gēng xīn xíng dòng xiàng 。,meeting; conference; to end; to finish; to conclude; surname Hou; to replace the old with new; to renew; operation; action; surname Xiang,All,adult,,audio/349_sentence.mp3
-business-350,这个决定会影响项目进度。,zhè ge jué dìng huì yǐng xiǎng xiàng mù jìn dù 。,"(pronoun) this; (adjective) this; to decide; to determine; to make up one's mind; decision (CL:個|个[ge4],項|项[xiang4]); can; to have the skill; to know how to; to be likely to; to be sure to; influence; effect; item; project; (sports) event; rate of progress",All,adult,,audio/350_sentence.mp3
-business-351,这个问题影响比较大。,zhè ge wèn tí yǐng xiǎng bǐ jiào dà 。,(pronoun) this; (adjective) this; question; problem; influence; effect; to compare; to contrast; big; large; great; older (than another person),All,adult,,audio/351_sentence.mp3
-business-352,风险正在增加。,fēng xiǎn zhèng zài zēng jiā 。,risk; hazard; to be in the process of (doing sth); to be currently ...-ing; to raise; to increase,All,adult,,audio/352_sentence.mp3
-business-353,风险已经降低了。,fēng xiǎn yǐ jīng jiàng dī le 。,"risk; hazard; already; to reduce; to lower; to bring down; (completed action marker); (modal particle indicating change of state, situation now)",All,adult,,audio/353_sentence.mp3
-business-354,我们需要风险缓解计划。,wǒ men xū yào fēng xiǎn huǎn jiě jì huà 。,we; us; ourselves; to need; to want; to demand; to require; needs; risk; hazard; to bring relief; to alleviate (a crisis); plan; project,All,adult,,audio/354_sentence.mp3
-business-355,项目目标没有变化。,xiàng mù mù biāo méi yǒu biàn huà 。,item; project; (sports) event; target; goal; haven't; hasn't; (intransitive) to change; to vary; change; variation,All,adult,,audio/355_sentence.mp3
-business-356,请确认项目目标。,qǐng què rèn xiàng mù mù biāo 。,to ask; to invite; to confirm; to verify; item; project; (sports) event; target; goal,All,adult,,audio/356_sentence.mp3
-business-357,目前状态是绿色。,mù qián zhuàng tài shì lǜ sè 。,at the present time; currently; condition; state; state of affairs; to be (followed by substantives only); correct; right; true; green,All,adult,,audio/357_sentence.mp3
-business-358,目前状态是黄色。,mù qián zhuàng tài shì huáng sè 。,at the present time; currently; condition; state; state of affairs; to be (followed by substantives only); correct; right; true; yellow; vulgar; lewd; pornographic,All,adult,,audio/358_sentence.mp3
-business-359,目前状态是红色。,mù qián zhuàng tài shì hóng sè 。,at the present time; currently; condition; state; state of affairs; to be (followed by substantives only); correct; right; true; red (color); revolutionary,All,adult,,audio/359_sentence.mp3
-business-360,我们正在研究用户行为。,wǒ men zhèng zài yán jiū yòng hù xíng wéi 。,we; us; ourselves; to be in the process of (doing sth); to be currently ...-ing; research; a study; user; consumer; action; conduct; behavior; activity,All,adult,,audio/360_sentence.mp3
-business-361,我们需要更多消费者洞察。,wǒ men xū yào gēng duō xiāo fèi zhě dòng chá 。,we; us; ourselves; to need; to want; to demand; to require; needs; to change or replace; to experience; many; much; more; a lot of; too many; in excess; consumer; to see clearly,All,adult,,audio/361_sentence.mp3
-business-362,用户反馈非常积极。,yòng hù fǎn kuì fēi cháng jī jí 。,user; consumer; to send back information; feedback; very; really; unusual; extraordinary; active; energetic,All,adult,,audio/362_sentence.mp3
-business-363,用户更关注舒适度。,yòng hù gēng guān zhù shū shì dù 。,user; consumer; to change or replace; to experience; to pay attention to; to follow sth closely; to follow (on social media); concern; interest; attention; cozy; snug; to pass; to spend (time),All,adult,,audio/363_sentence.mp3
-business-364,用户希望获得更贴面的剃须效果。,yòng hù xī wàng huò dé gēng tiē miàn dī tì xū xiào guǒ 。,user; consumer; to hope; a hope; a wish; to obtain; to receive; to get; to change or replace; to experience; to stick; to paste; abbr. of 麵包車的士|面包车的士[mian4 bao1 che1 di1 shi4]; minivan taxi; to shave (facial hair); result; effect,All,adult,,audio/364_sentence.mp3
-business-365,这款剃须刀的剃净度更高。,zhè kuǎn tì xū dāo de tì jìng dù gēng gāo 。,(pronoun) this; these; (bound form) this; the (followed by a noun); section; paragraph; shaver; razor; of; ~'s (possessive particle); (used after an attribute when it modifies a noun); to shave; variant of 淨|净[jing4]; to pass; to spend (time); to change or replace; to experience; surname Gao,All,adult,,audio/365_sentence.mp3
-business-366,该产品适用于干湿两用。,gāi chǎn pǐn shì yòng yú gān shī liǎng yòng 。,should; ought to; product (manufactured or developed); to be applicable; surname Yu; old variant of 乾|干[gan1]; variant of 濕|湿[shi1]; dual-use,All,adult,,audio/366_sentence.mp3
-business-367,这项技术能够改善剃须体验。,zhè xiàng jì shù néng gòu gǎi shàn tì xū tǐ yàn 。,"(pronoun) this; these; (bound form) this; the (followed by a noun); surname Xiang; technology; technique; skill (CL:門|门[men2],種|种[zhong3],項|项[xiang4]); to be capable of; to be able to; to make better; to improve; to shave (facial hair); to experience for oneself",All,adult,,audio/367_sentence.mp3
-business-368,用户在颈部区域施加更大压力。,yòng hù zài jǐng bù qū yù shī jiā gēng dà yā lì 。,user; consumer; to exist; to be alive; (of sb or sth) to be (located) at; neck; area; region; to exert (effort or pressure); to change or replace; to experience; big; large; great; older (than another person); pressure,All,adult,,audio/368_sentence.mp3
-business-369,胡须密度会影响剃须表现。,hú xū mì dù huì yǐng xiǎng tì xū biǎo xiàn 。,"beard; CL:根[gen1],綹|绺[liu3]; density; concentration; can; to have the skill; to know how to; to be likely to; to be sure to; influence; effect; to shave (facial hair); to show; to show off",All,adult,,audio/369_sentence.mp3
-business-370,我们正在验证压力传感方案。,wǒ men zhèng zài yàn zhèng yā lì chuán gǎn fāng àn 。,we; us; ourselves; to be in the process of (doing sth); to be currently ...-ing; to inspect and verify; experimental verification; pressure; sensing (electronics); telepathy; plan; program (for action etc),All,adult,,audio/370_sentence.mp3
-business-371,压力传感器能够检测用户施加的力。,yā lì chuán gǎn qì néng gòu jiǎn cè yòng hù shī jiā de lì 。,pressure; sensor; transducer; to be capable of; to be able to; to test; to detect; user; consumer; to exert (effort or pressure); of; ~'s (possessive particle); (used after an attribute when it modifies a noun); surname Li,All,adult,,audio/371_sentence.mp3
-business-372,力传递路径与现有产品不同。,lì chuán dì lù jìng yú xiàn yǒu chǎn pǐn bù tóng 。,mechanical transmission; path; route; variant of 歟|欤[yu2]; currently existing; currently available; product (manufactured or developed); different; distinct,All,adult,,audio/372_sentence.mp3
-business-373,我们需要了解真实使用场景。,wǒ men xū yào liǎo jiě zhēn shí shǐ yòng chǎng jǐng 。,we; us; ourselves; to need; to want; to demand; to require; needs; to understand; to know about; to learn about; to find out; true; real; to use; to employ; scene; scenario; situation; setting,All,adult,,audio/373_sentence.mp3
-business-374,当前数据表明传感精度足够。,dāng qián shù jù biǎo míng chuán gǎn jīng dù zú gòu 。,the present time; to be faced with; data; to make clear; to make known; sensing (electronics); telepathy; precision; enough; sufficient,All,adult,,audio/374_sentence.mp3
-business-375,这是一个高不确定性的创新项目。,zhè shì yī ge gāo bù què dìng xìng de chuàng xīn xiàng mù 。,"(pronoun) this; these; (bound form) this; the (followed by a noun); to be (followed by substantives only); correct; right; true; a; an; one; the whole (afternoon, summer vacation etc); surname Gao; no; not so; (bound form) not; un-; determinacy; of; ~'s (possessive particle); (used after an attribute when it modifies a noun); to bring forth new ideas; to blaze new trails; innovation; item; project; (sports) event",All,adult,,audio/375_sentence.mp3
-business-376,我们仍处于学习阶段。,wǒ men réng chǔ yú xué xí jiē duàn 。,"we; us; ourselves; still; yet; to remain; to be in (some state, position, or condition); to learn; to study; stage; section",All,adult,,audio/376_sentence.mp3
-business-377,技术可行性已经得到验证。,jì shù kě xíng xìng yǐ jīng dé dào yàn zhèng 。,"technology; technique; skill (CL:門|门[men2],種|种[zhong3],項|项[xiang4]); feasibility; already; to get; to obtain; to receive; to inspect and verify; experimental verification",All,adult,,audio/377_sentence.mp3
-business-378,下一步是消费者验证。,xià yī bù shì xiāo fèi zhě yàn zhèng 。,the next step; to be (followed by substantives only); correct; right; true; consumer; to inspect and verify; experimental verification,All,adult,,audio/378_sentence.mp3
-business-379,我们需要降低项目风险。,wǒ men xū yào jiàng dī xiàng mù fēng xiǎn 。,we; us; ourselves; to need; to want; to demand; to require; needs; to reduce; to lower; to bring down; item; project; (sports) event; risk; hazard,All,adult,,audio/379_sentence.mp3
-business-380,这是本季度最重要的里程碑。,zhè shì běn jì dù zuì zhòng yào de lǐ chéng bēi 。,(pronoun) this; these; (bound form) this; the (followed by a noun); to be (followed by substantives only); correct; right; true; (bound form) root; stem; (bound form) origin; source; quarter of a year; season (sports); variant of 最[zui4]; important; significant; major; of; ~'s (possessive particle); (used after an attribute when it modifies a noun); milestone,All,adult,,audio/380_sentence.mp3
-business-381,我们需要对齐项目目标。,wǒ men xū yào duì qí xiàng mù mù biāo 。,we; us; ourselves; to need; to want; to demand; to require; needs; to align; (typography) to justify; item; project; (sports) event; target; goal,All,adult,,audio/381_sentence.mp3
-business-382,团队已经完成主要交付物。,tuán duì yǐ jīng wán chéng zhǔ yào jiāo fù wù 。,team; already; to complete; to accomplish; main; principal; major; primary; to hand over; to deliver; (bound form) thing; (literary) the outside world as distinct from oneself; people other than oneself,All,adult,,audio/382_sentence.mp3
-business-383,风险已经纳入跟踪。,fēng xiǎn yǐ jīng nà rù gēn zōng 。,risk; hazard; already; to bring into; to channel into; to follow sb's tracks; to tail,All,adult,,audio/383_sentence.mp3
-business-384,下一阶段将聚焦学习目标。,xià yī jiē duàn jiāng jù jiāo xué xí mù biāo 。,"down; downwards; one; single; stage; section; will; shall; to focus (light, electron beam etc); to focus attention; to learn; to study; target; goal",All,adult,,audio/384_sentence.mp3
-business-385,请描述你的握持习惯。,qǐng miáo shù nǐ de wò chí xí guàn 。,"to ask; to invite; to describe; description; you (informal, as opposed to courteous 您[nin2]); of; ~'s (possessive particle); (used after an attribute when it modifies a noun); to hold in one's hand; to grip; habit; custom",All,adult,,audio/385_sentence.mp3
-business-386,请说明你的使用方式。,qǐng shuō míng nǐ de shǐ yòng fāng shì 。,"to ask; to invite; to explain; to illustrate; you (informal, as opposed to courteous 您[nin2]); of; ~'s (possessive particle); (used after an attribute when it modifies a noun); to use; to employ; way; method; manner; mode; pattern (of behavior etc) (CL:種|种[zhong3])",All,adult,,audio/386_sentence.mp3
-business-387,用户如何握持产品？,yòng hù rú hé wò chí chǎn pǐn ？,user; consumer; how; what way; to hold in one's hand; to grip; product (manufactured or developed),All,adult,,audio/387_sentence.mp3
-business-388,消费者为什么改变握持方式？,xiāo fèi zhě wèi shén me gǎi biàn wò chí fāng shì ？,consumer; why?; for what reason?; to change; to alter; to hold in one's hand; to grip; way; method; manner; mode; pattern (of behavior etc) (CL:種|种[zhong3]),All,adult,,audio/388_sentence.mp3
-business-389,这种行为反映了什么需求？,zhè zhǒng xíng wéi fǎn yìng le shén me xū qiú ？,"this kind of; action; conduct; behavior; activity; to mirror; to reflect; (completed action marker); (modal particle indicating change of state, situation now); what?; something; anything; requirement; to require",All,adult,,audio/389_sentence.mp3
-business-390,我们正在探索新的解决方案。,wǒ men zhèng zài tàn suǒ xīn de jiě jué fāng àn 。,"we; us; ourselves; to be in the process of (doing sth); to be currently ...-ing; to explore; to probe; abbr. for Xinjiang 新疆[Xin1 jiang1]; abbr. for Singapore 新加坡[Xin1 jia1 po1]; of; ~'s (possessive particle); (used after an attribute when it modifies a noun); to solve; to resolve; to settle (a problem); to eliminate; to wipe out (an enemy, bandits etc); plan; program (for action etc)",All,adult,,audio/390_sentence.mp3
-business-391,我们需要收集更多数据。,wǒ men xū yào shōu jí gēng duō shù jù 。,we; us; ourselves; to need; to want; to demand; to require; needs; to gather; to collect; to change or replace; to experience; majority; most; variant of 據|据[ju4],All,adult,,audio/391_sentence.mp3
-business-392,创新需要持续学习。,chuàng xīn xū yào chí xù xué xí 。,to bring forth new ideas; to blaze new trails; innovation; to need; to want; to demand; to require; needs; to continue; to last; to persist; to learn; to study,All,adult,,audio/392_sentence.mp3
-business-393,消费者价值已经得到验证。,xiāo fèi zhě jià zhí yǐ jīng dé dào yàn zhèng 。,"consumer; value; worth; (ethical, cultural etc) values; already; to get; to obtain; to receive; to inspect and verify; experimental verification",All,adult,,audio/393_sentence.mp3
-business-394,用户体验需要进一步优化。,yòng hù tǐ yàn xū yào jìn yī bù yōu huà 。,"user; consumer; to experience for oneself; to need; to want; to demand; to require; needs; to go a step further; (develop, understand, improve etc) more; further; to optimize; (corporate euphemism) to lay off staff",All,adult,,audio/394_sentence.mp3
+id,word,phonetic,translation,example,level,category,icon,audio_file
+business-001,需要,xū yào,to need; to want; to demand; to require; needs,我们需要更多数据。,All,adult,,audio/001_需要.mp3
+business-002,想,xiǎng,to think (about); to think of; to devise,我想了解这个方案。,All,adult,,audio/002_想.mp3
+business-003,可以,kě yǐ,can; may; to be able to; possible; permissible,我们可以明天讨论。,All,adult,,audio/003_可以.mp3
+business-004,能够,néng gòu,to be capable of; to be able to,这个传感器能够测量力。,All,adult,,audio/004_能够.mp3
+business-005,应该,yīng gāi,ought to; should; must,我们应该先验证。,All,adult,,audio/005_应该.mp3
+business-006,必须,bì xū,must; to have to,我们必须降低风险。,All,adult,,audio/006_必须.mp3
+business-007,觉得,jué de,to think that ...; to feel that ...; to feel (uncomfortable etc),我觉得这个方案可行。,All,adult,,audio/007_觉得.mp3
+business-008,认为,rèn wéi,to believe; to think; to consider; to feel,团队认为需要测试。,All,adult,,audio/008_认为.mp3
+business-009,知道,zhī dào,to know; to become aware of; also pr. [zhi1dao5],我知道这个问题。,All,adult,,audio/009_知道.mp3
+business-010,了解,liǎo jiě,to understand; to know about; to learn about; to find out,我们需要了解用户。,All,adult,,audio/010_了解.mp3
+business-011,学习,xué xí,to learn; to study,我们还在学习。,All,adult,,audio/011_学习.mp3
+business-012,使用,shǐ yòng,to use; to employ,请正确使用产品。,All,adult,,audio/012_使用.mp3
+business-013,开始,kāi shǐ,to begin; to start; beginning; start,测试现在开始。,All,adult,,audio/013_开始.mp3
+business-014,结束,jié shù,to end; to finish; to conclude,会议五点结束。,All,adult,,audio/014_结束.mp3
+business-015,继续,jì xù,to continue; to proceed with; to go on with,我们继续推进项目。,All,adult,,audio/015_继续.mp3
+business-016,停止,tíng zhǐ,to stop; to halt; to cease,请先停止测试。,All,adult,,audio/016_停止.mp3
+business-017,完成,wán chéng,to complete; to accomplish,团队已经完成测试。,All,adult,,audio/017_完成.mp3
+business-018,确认,què rèn,to confirm; to verify,请确认下一步。,All,adult,,audio/018_确认.mp3
+business-019,检查,jiǎn chá,inspection; to examine,请检查传感器。,All,adult,,audio/019_检查.mp3
+business-020,发现,fā xiàn,to notice; to become aware of; to discover; to find; to detect,我们发现了一个问题。,All,adult,,audio/020_发现.mp3
+business-021,找到,zhǎo dào,to find,我们找到了原因。,All,adult,,audio/021_找到.mp3
+business-022,解决,jiě jué,"to solve; to resolve; to settle (a problem); to eliminate; to wipe out (an enemy, bandits etc)",这个方案可以解决问题。,All,adult,,audio/022_解决.mp3
+business-023,处理,chǔ lǐ,to handle; to deal with; to punish,团队正在处理问题。,All,adult,,audio/023_处理.mp3
+business-024,帮助,bāng zhù,assistance; aid; to help; to assist,这些数据能帮助决策。,All,adult,,audio/024_帮助.mp3
+business-025,支持,zhī chí,to be in favor of; to support,数据支持这个结论。,All,adult,,audio/025_支持.mp3
+business-026,推动,tuī dòng,to push (e.g. for acceptance of a plan); to promote; to give impetus to,我们会推动项目。,All,adult,,audio/026_推动.mp3
+business-027,提高,tí gāo,to raise; to increase,这个设计能提高精度。,All,adult,,audio/027_提高.mp3
+business-028,增加,zēng jiā,to raise; to increase,压力正在增加。,All,adult,,audio/028_增加.mp3
+business-029,减少,jiǎn shǎo,to lessen; to decrease; to reduce; to lower,我们需要减少误差。,All,adult,,audio/029_减少.mp3
+business-030,改变,gǎi biàn,to change; to alter,用户会改变握持方式。,All,adult,,audio/030_改变.mp3
+business-031,优化,yōu huà,to optimize; (corporate euphemism) to lay off staff,我们需要优化设计。,All,adult,,audio/031_优化.mp3
+business-032,影响,yǐng xiǎng,influence; effect,握持方式会影响测量。,All,adult,,audio/032_影响.mp3
+business-033,决定,jué dìng,"to decide; to determine; to make up one's mind; decision (CL:個|个[ge4],項|项[xiang4])",我们明天做决定。,All,adult,,audio/033_决定.mp3
+business-034,讨论,tǎo lùn,to discuss; to talk over,我们下午讨论方案。,All,adult,,audio/034_讨论.mp3
+business-035,沟通,gōu tōng,to join; to connect; to link up; to communicate,请和团队沟通。,All,adult,,audio/035_沟通.mp3
+business-036,汇报,huì bào,to report (on sth); to give an account of; report,我明天汇报进展。,All,adult,,audio/036_汇报.mp3
+business-037,说明,shuō míng,to explain; to illustrate,请说明测试结果。,All,adult,,audio/037_说明.mp3
+business-038,介绍,jiè shào,to introduce (sb to sb); to give a presentation,我来介绍这个项目。,All,adult,,audio/038_介绍.mp3
+business-039,分享,fēn xiǎng,"to share (esp. sth enjoyable, useful or beneficial)",请分享最新数据。,All,adult,,audio/039_分享.mp3
+business-040,提出,tí chū,to raise (an issue); to propose,团队提出了新方案。,All,adult,,audio/040_提出.mp3
+business-041,建议,jiàn yì,to propose; to suggest; to recommend; proposal; suggestion; recommendation (CL:點|点[dian3]),我的建议是先测试。,All,adult,,audio/041_建议.mp3
+business-042,同意,tóng yì,to agree; to consent,我同意这个计划。,All,adult,,audio/042_同意.mp3
+business-043,接受,jiē shòu,"to accept (a suggestion, punishment, bribe etc); to acquiesce",用户接受这个概念。,All,adult,,audio/043_接受.mp3
+business-044,拒绝,jù jué,to refuse; to decline; to reject,用户拒绝了这个方案。,All,adult,,audio/044_拒绝.mp3
+business-045,安排,ān pái,to arrange; to plan,请安排一次评审。,All,adult,,audio/045_安排.mp3
+business-046,计划,jì huà,plan; project,我们需要更新计划。,All,adult,,audio/046_计划.mp3
+business-047,准备,zhǔn bèi,preparation; to prepare,团队正在准备测试。,All,adult,,audio/047_准备.mp3
+business-048,跟进,gēn jìn,to follow; to follow up,我会跟进这个问题。,All,adult,,audio/048_跟进.mp3
+business-049,推进,tuī jìn,to impel; to carry forward,项目正在推进。,All,adult,,audio/049_推进.mp3
+business-050,协调,xié tiáo,to coordinate; to harmonize,我来协调资源。,All,adult,,audio/050_协调.mp3
+business-051,管理,guǎn lǐ,to supervise; to manage,我们需要管理风险。,All,adult,,audio/051_管理.mp3
+business-052,领导,lǐng dǎo,lead; leading,领导支持这个方向。,All,adult,,audio/052_领导.mp3
+business-053,负责,fù zé,to be responsible for; to be in charge of; to bear responsibility for; conscientious,我负责项目管理。,All,adult,,audio/053_负责.mp3
+business-054,参与,cān yù,to participate (in sth),工程团队参与测试。,All,adult,,audio/054_参与.mp3
+business-055,合作,hé zuò,to cooperate; to collaborate; to work together,我们和研究团队合作。,All,adult,,audio/055_合作.mp3
+business-056,开发,kāi fā,to exploit (a resource); to open up (for development); to develop,团队正在开发原型。,All,adult,,audio/056_开发.mp3
+business-057,设计,shè jì,to design; to plan; design; plan,这个设计更紧凑。,All,adult,,audio/057_设计.mp3
+business-058,测试,cè shì,to test (machinery etc); to test (a person's skill in a particular area),我们明天开始测试。,All,adult,,audio/058_测试.mp3
+business-059,验证,yàn zhèng,to inspect and verify; experimental verification,我们需要验证假设。,All,adult,,audio/059_验证.mp3
+business-060,评估,píng gū,to evaluate; to assess,请评估技术风险。,All,adult,,audio/060_评估.mp3
+business-061,分析,fēn xī,to analyze; analysis,我们正在分析数据。,All,adult,,audio/061_分析.mp3
+business-062,研究,yán jiū,research; a study,我们正在研究用户行为。,All,adult,,audio/062_研究.mp3
+business-063,观察,guān chá,to observe; to watch; to survey,请观察用户动作。,All,adult,,audio/063_观察.mp3
+business-064,记录,jì lù,to record; record (esp. a written account),请记录测试结果。,All,adult,,audio/064_记录.mp3
+business-065,收集,shōu jí,to gather; to collect,我们需要收集数据。,All,adult,,audio/065_收集.mp3
+business-066,建立,jiàn lì,to establish; to set up,我们需要建立模型。,All,adult,,audio/066_建立.mp3
+business-067,创建,chuàng jiàn,to found; to establish,请创建测试计划。,All,adult,,audio/067_创建.mp3
+business-068,更新,gēng xīn,to replace the old with new; to renew,请更新项目状态。,All,adult,,audio/068_更新.mp3
+business-069,修改,xiū gǎi,to amend; to alter,我们需要修改设计。,All,adult,,audio/069_修改.mp3
+business-070,改善,gǎi shàn,to make better; to improve,这个方案能改善体验。,All,adult,,audio/070_改善.mp3
+business-071,实现,shí xiàn,to achieve; to implement; to realize; to bring about,这个概念可以实现。,All,adult,,audio/071_实现.mp3
+business-072,满足,mǎn zú,to satisfy; to meet (the needs of),方案需要满足需求。,All,adult,,audio/072_满足.mp3
+business-073,达成,dá chéng,to reach (an agreement); to accomplish,团队达成了目标。,All,adult,,audio/073_达成.mp3
+business-074,交付,jiāo fù,to hand over; to deliver,我们按时交付原型。,All,adult,,audio/074_交付.mp3
+business-075,批准,pī zhǔn,to approve; to ratify,这个计划已经批准。,All,adult,,audio/075_批准.mp3
+business-076,签字,qiān zì,to sign (one's name); signature,请在这里签字。,All,adult,,audio/076_签字.mp3
+business-077,通知,tōng zhī,to notify; to inform,请通知项目团队。,All,adult,,audio/077_通知.mp3
+business-078,提醒,tí xǐng,to remind; to call attention to,请提醒我明天跟进。,All,adult,,audio/078_提醒.mp3
+business-079,等待,děng dài,to wait; to wait for,我们正在等待结果。,All,adult,,audio/079_等待.mp3
+business-080,参加,cān jiā,to participate; to take part; to join,我会参加评审。,All,adult,,audio/080_参加.mp3
+business-081,主持,zhǔ chí,to take charge of; to manage or direct,我来主持会议。,All,adult,,audio/081_主持.mp3
+business-082,倾听,qīng tīng,to listen attentively,我们需要倾听用户。,All,adult,,audio/082_倾听.mp3
+business-083,表达,biǎo dá,to express; to convey,用户很难表达压力感受。,All,adult,,audio/083_表达.mp3
+business-084,比较,bǐ jiào,to compare; to contrast,我们需要比较两个方案。,All,adult,,audio/084_比较.mp3
+business-085,选择,xuǎn zé,to select; to pick; choice; option; alternative,团队选择了方案二。,All,adult,,audio/085_选择.mp3
+business-086,保留,bǎo liú,to keep; to retain,我们先保留这个选项。,All,adult,,audio/086_保留.mp3
+business-087,取消,qǔ xiāo,to cancel; to call off; to revoke; to rescind,今天的会议取消了。,All,adult,,audio/087_取消.mp3
+business-088,上线,shàng xiàn,to go online; to put sth online; to reach a specific standard,新功能下周上线。,All,adult,,audio/088_上线.mp3
+business-089,发布,fā bù,variant of 發布|发布[fa1 bu4],团队准备发布结果。,All,adult,,audio/089_发布.mp3
+business-090,采用,cǎi yòng,to adopt; to employ,我们决定采用这个方案。,All,adult,,audio/090_采用.mp3
+business-091,确定,què dìng,definite; certain,我们还没有确定方向。,All,adult,,audio/091_确定.mp3
+business-092,定义,dìng yì,definition; to define,请先定义需求。,All,adult,,audio/092_定义.mp3
+business-093,澄清,chéng qīng,clear (of liquid); limpid,我们需要澄清范围。,All,adult,,audio/093_澄清.mp3
+business-094,预测,yù cè,to forecast; to predict,模型可以预测行为。,All,adult,,audio/094_预测.mp3
+business-095,估算,gū suàn,assessment; evaluation,请估算开发时间。,All,adult,,audio/095_估算.mp3
+business-096,衡量,héng liáng,to weigh; to examine,我们需要衡量用户价值。,All,adult,,audio/096_衡量.mp3
+business-097,监控,jiān kòng,to monitor,系统会监控压力。,All,adult,,audio/097_监控.mp3
+business-098,追踪,zhuī zōng,"to track; to trace; to follow up; (HK, Tw) to follow (on social media)",我们会追踪这个风险。,All,adult,,audio/098_追踪.mp3
+business-099,审查,shěn chá,to examine; to investigate,团队正在审查数据。,All,adult,,audio/099_审查.mp3
+business-100,审核,shěn hé,to audit; to investigate thoroughly,项目正在等待审核。,All,adult,,audio/100_审核.mp3
+business-101,项目,xiàng mù,item; project; (sports) event,这个项目还在学习阶段。,All,adult,,audio/101_项目.mp3
+business-102,项目管理,xiàng mù guǎn lǐ,project management,我负责项目管理。,All,adult,,audio/102_项目管理.mp3
+business-103,项目目标,xiàng mù mù biāo,item; project; (sports) event; target; goal,项目目标已经明确。,All,adult,,audio/103_项目目标.mp3
+business-104,项目范围,xiàng mù fàn wéi,item; project; (sports) event; range; scope,项目范围需要澄清。,All,adult,,audio/104_项目范围.mp3
+business-105,项目计划,xiàng mù jì huà,item; project; (sports) event; plan; project,请更新项目计划。,All,adult,,audio/105_项目计划.mp3
+business-106,项目团队,xiàng mù tuán duì,item; project; (sports) event; team,项目团队明天开会。,All,adult,,audio/106_项目团队.mp3
+business-107,项目章程,xiàng mù zhāng chéng,item; project; (sports) event; rules; regulations,项目章程已经批准。,All,adult,,audio/107_项目章程.mp3
+business-108,里程碑,lǐ chéng bēi,milestone,下个里程碑是原型测试。,All,adult,,audio/108_里程碑.mp3
+business-109,阶段评审,jiē duàn píng shěn,stage; section; to appraise; to evaluate,阶段评审安排在周五。,All,adult,,audio/109_阶段评审.mp3
+business-110,技术评审,jì shù píng shěn,"technology; technique; skill (CL:門|门[men2],種|种[zhong3],項|项[xiang4]); to appraise; to evaluate",我们需要一次技术评审。,All,adult,,audio/110_技术评审.mp3
+business-111,风险评审,fēng xiǎn píng shěn,risk; hazard; to appraise; to evaluate,风险评审每月进行。,All,adult,,audio/111_风险评审.mp3
+business-112,行动项,xíng dòng xiàng,operation; action; surname Xiang,请更新行动项。,All,adult,,audio/112_行动项.mp3
+business-113,决策,jué cè,strategic decision; decision-making,数据支持这个决策。,All,adult,,audio/113_决策.mp3
+business-114,优先级,yōu xiān jí,(computing) priority level; (computing) precedence (of operators),这个任务优先级很高。,All,adult,,audio/114_优先级.mp3
+business-115,资源,zī yuán,see 資源縣|资源县[Zi1 yuan2 Xian4],项目需要更多资源。,All,adult,,audio/115_资源.mp3
+business-116,交付物,jiāo fù wù,to hand over; to deliver; (bound form) thing; (literary) the outside world as distinct from oneself; people other than oneself,主要交付物已经完成。,All,adult,,audio/116_交付物.mp3
+business-117,时间表,shí jiān biǎo,schedule; timetable,时间表比较紧。,All,adult,,audio/117_时间表.mp3
+business-118,路线图,lù xiàn tú,route map; (lit. and fig.) roadmap,我们需要更新路线图。,All,adult,,audio/118_路线图.mp3
+business-119,学习计划,xué xí jì huà,to learn; to study; plan; project,学习计划聚焦用户行为。,All,adult,,audio/119_学习计划.mp3
+business-120,需求,xū qiú,requirement; to require,这个需求还不明确。,All,adult,,audio/120_需求.mp3
+business-121,用户需求,yòng hù xū qiú,user; consumer; requirement; to require,我们先了解用户需求。,All,adult,,audio/121_用户需求.mp3
+business-122,系统需求,xì tǒng xū qiú,system; CL:個|个[ge4]; requirement; to require,系统需求需要验证。,All,adult,,audio/122_系统需求.mp3
+business-123,功能需求,gōng néng xū qiú,function; capability; requirement; to require,功能需求已经确认。,All,adult,,audio/123_功能需求.mp3
+business-124,方案,fāng àn,plan; program (for action etc),我们正在比较两个方案。,All,adult,,audio/124_方案.mp3
+business-125,解决方案,jiě jué fāng àn,"to solve; to resolve; to settle (a problem); to eliminate; to wipe out (an enemy, bandits etc); plan; program (for action etc)",这个解决方案需要测试。,All,adult,,audio/125_解决方案.mp3
+business-126,产品定义,chǎn pǐn dìng yì,product (manufactured or developed); definition; to define,数据会支持产品定义。,All,adult,,audio/126_产品定义.mp3
+business-127,风险,fēng xiǎn,risk; hazard,这个风险正在增加。,All,adult,,audio/127_风险.mp3
+business-128,不确定性,bù què dìng xìng,no; not so; (bound form) not; un-; determinacy,项目仍有较高不确定性。,All,adult,,audio/128_不确定性.mp3
+business-129,机会,jī huì,opportunity; chance,这是一个新的机会。,All,adult,,audio/129_机会.mp3
+business-130,可行性,kě xíng xìng,feasibility,我们正在评估可行性。,All,adult,,audio/130_可行性.mp3
+business-131,技术可行性,jì shù kě xíng xìng,"technology; technique; skill (CL:門|门[men2],種|种[zhong3],項|项[xiang4]); feasibility",技术可行性已经验证。,All,adult,,audio/131_技术可行性.mp3
+business-132,个人护理,gè rén hù lǐ,an individual; oneself; (attributive) personal; one's own; to nurse; to care for,用户关注个人护理体验。,All,adult,,audio/132_个人护理.mp3
+business-133,男士护理,nán shì hù lǐ,man; gentleman; to nurse; to care for,用户关注男士护理体验。,All,adult,,audio/133_男士护理.mp3
+business-134,美容,měi róng,to improve one's appearance (using cosmetics or cosmetic surgery); to make oneself more attractive,用户关注美容体验。,All,adult,,audio/134_美容.mp3
+business-135,美姿,měi zī,(bound form) the Americas (abbr. for 美洲[Mei3 zhou1]); (bound form) USA (abbr. for 美國|美国[Mei3 guo2]); beauty; disposition,用户关注美姿体验。,All,adult,,audio/135_美姿.mp3
+business-136,美容仪,měi róng yí,to improve one's appearance (using cosmetics or cosmetic surgery); to make oneself more attractive; apparatus; rites,这款美容仪使用很方便。,All,adult,,audio/136_美容仪.mp3
+business-137,美容护理,měi róng hù lǐ,to improve one's appearance (using cosmetics or cosmetic surgery); to make oneself more attractive; to nurse; to care for,用户关注美容护理体验。,All,adult,,audio/137_美容护理.mp3
+business-138,护肤,hù fū,skincare,用户关注护肤体验。,All,adult,,audio/138_护肤.mp3
+business-139,护发,hù fā,(bound form) to protect; to guard; to defend (sb) out of partiality; to send out; to show (one's feeling),用户关注护发体验。,All,adult,,audio/139_护发.mp3
+business-140,头发护理,tóu fa hù lǐ,hair (on the head); to nurse; to care for,用户关注头发护理体验。,All,adult,,audio/140_头发护理.mp3
+business-141,身体护理,shēn tǐ hù lǐ,the body; one's health; to nurse; to care for,用户关注身体护理体验。,All,adult,,audio/141_身体护理.mp3
+business-142,面部护理,miàn bù hù lǐ,face (body part); to nurse; to care for,用户关注面部护理体验。,All,adult,,audio/142_面部护理.mp3
+business-143,健康护理,jiàn kāng hù lǐ,health; healthy; to nurse; to care for,用户关注健康护理体验。,All,adult,,audio/143_健康护理.mp3
+business-144,剃须刀,tì xū dāo,shaver; razor,这款剃须刀使用很方便。,All,adult,,audio/144_剃须刀.mp3
+business-145,电动剃须刀,diàn dòng tì xū dāo,electric-powered; (Tw) video game; shaver; razor,这款电动剃须刀使用很方便。,All,adult,,audio/145_电动剃须刀.mp3
+business-146,旋转式剃须刀,xuán zhuǎn shì tì xū dāo,to rotate; to revolve; type; form; shaver; razor,这款旋转式剃须刀使用很方便。,All,adult,,audio/146_旋转式剃须刀.mp3
+business-147,往复式剃须刀,wǎng fù shì tì xū dāo,to go and come back; to make a return trip; type; form; shaver; razor,这款往复式剃须刀使用很方便。,All,adult,,audio/147_往复式剃须刀.mp3
+business-148,身体剃须刀,shēn tǐ tì xū dāo,the body; one's health; shaver; razor,这款身体剃须刀使用很方便。,All,adult,,audio/148_身体剃须刀.mp3
+business-149,胡须修剪器,hú xū xiū jiǎn qì,"beard; CL:根[gen1],綹|绺[liu3]; to prune; to trim; device; tool",这款胡须修剪器使用很方便。,All,adult,,audio/149_胡须修剪器.mp3
+business-150,修剪器,xiū jiǎn qì,to prune; to trim; device; tool,这款修剪器使用很方便。,All,adult,,audio/150_修剪器.mp3
+business-151,理容器,lǐ róng qì,texture; grain (of wood); receptacle; vessel,这款理容器使用很方便。,All,adult,,audio/151_理容器.mp3
+business-152,理发器,lǐ fà qì,hair clippers,这款理发器使用很方便。,All,adult,,audio/152_理发器.mp3
+business-153,电吹风,diàn chuī fēng,hair dryer,用户关注电吹风体验。,All,adult,,audio/153_电吹风.mp3
+business-154,卷发器,juǎn fà qì,hair curler,这款卷发器使用很方便。,All,adult,,audio/154_卷发器.mp3
+business-155,直发器,zhí fà qì,hair straightener,这款直发器使用很方便。,All,adult,,audio/155_直发器.mp3
+business-156,洁面仪,jié miàn yí,clean; face; side; apparatus; rites,这款洁面仪使用很方便。,All,adult,,audio/156_洁面仪.mp3
+business-157,脱毛仪,tuō máo yí,to lose hair or feathers; to molt; apparatus; rites,这款脱毛仪使用很方便。,All,adult,,audio/157_脱毛仪.mp3
+business-158,IPL脱毛仪,IPL tuō máo yí,to lose hair or feathers; to molt; apparatus; rites,这款IPL脱毛仪使用很方便。,All,adult,,audio/158_IPL脱毛仪.mp3
+business-159,剃须,tì xū,to shave (facial hair),用户正在进行剃须。,All,adult,,audio/159_剃须.mp3
+business-160,干剃,gān tì,old variant of 乾|干[gan1]; to shave,用户正在进行干剃。,All,adult,,audio/160_干剃.mp3
+business-161,湿剃,shī tì,variant of 濕|湿[shi1]; to shave,用户正在进行湿剃。,All,adult,,audio/161_湿剃.mp3
+business-162,干湿两用,gān shī liǎng yòng,old variant of 乾|干[gan1]; variant of 濕|湿[shi1]; dual-use,用户正在进行干湿两用。,All,adult,,audio/162_干湿两用.mp3
+business-163,贴面剃须,tiē miàn tì xū,to stick; to paste; face; side; to shave (facial hair),用户正在进行贴面剃须。,All,adult,,audio/163_贴面剃须.mp3
+business-164,舒适剃须,shū shì tì xū,cozy; snug; to shave (facial hair),用户正在进行舒适剃须。,All,adult,,audio/164_舒适剃须.mp3
+business-165,深度剃净,shēn dù tì jìng,depth; (of a speech etc) profundity; to shave; variant of 淨|净[jing4],用户正在进行深度剃净。,All,adult,,audio/165_深度剃净.mp3
+business-166,修剪,xiū jiǎn,to prune; to trim,用户正在进行修剪。,All,adult,,audio/166_修剪.mp3
+business-167,造型,zào xíng,to model; to shape; appearance; style; design; form; pose,用户正在进行造型。,All,adult,,audio/167_造型.mp3
+business-168,顺剃,shùn tì,to obey; to follow; to shave,用户正在进行顺剃。,All,adult,,audio/168_顺剃.mp3
+business-169,逆剃,nì tì,contrary; opposite; to shave,用户正在进行逆剃。,All,adult,,audio/169_逆剃.mp3
+business-170,快速剃须,kuài sù tì xū,fast; high-speed; rapid; to shave (facial hair),用户正在进行快速剃须。,All,adult,,audio/170_快速剃须.mp3
+business-171,精准修剪,jīng zhǔn xiū jiǎn,accurate; exact; to prune; to trim,用户正在进行精准修剪。,All,adult,,audio/171_精准修剪.mp3
+business-172,轮廓修剪,lún kuò xiū jiǎn,outline; silhouette; to prune; to trim,用户正在进行轮廓修剪。,All,adult,,audio/172_轮廓修剪.mp3
+business-173,胡须,hú xū,"beard; CL:根[gen1],綹|绺[liu3]",用户的胡须比较明显。,All,adult,,audio/173_胡须.mp3
+business-174,胡茬,hú chá,beard stubble,用户的胡茬比较明显。,All,adult,,audio/174_胡茬.mp3
+business-175,短胡须,duǎn hú xū,"short; brief; beard; CL:根[gen1],綹|绺[liu3]",用户的短胡须比较明显。,All,adult,,audio/175_短胡须.mp3
+business-176,长胡须,cháng hú xū,"long; (bound form) length; beard; CL:根[gen1],綹|绺[liu3]",用户的长胡须比较明显。,All,adult,,audio/176_长胡须.mp3
+business-177,浓密胡须,nóng mì hú xū,"thick; murky; beard; CL:根[gen1],綹|绺[liu3]",用户的浓密胡须比较明显。,All,adult,,audio/177_浓密胡须.mp3
+business-178,稀疏胡须,xī shū hú xū,"sparse; infrequent; beard; CL:根[gen1],綹|绺[liu3]",用户的稀疏胡须比较明显。,All,adult,,audio/178_稀疏胡须.mp3
+business-179,胡须长度,hú xū cháng dù,"beard; CL:根[gen1],綹|绺[liu3]; length",用户的胡须长度比较明显。,All,adult,,audio/179_胡须长度.mp3
+business-180,胡须密度,hú xū mì dù,"beard; CL:根[gen1],綹|绺[liu3]; density; concentration",用户的胡须密度比较明显。,All,adult,,audio/180_胡须密度.mp3
+business-181,胡须生长方向,hú xū shēng zhǎng fāng xiàng,"beard; CL:根[gen1],綹|绺[liu3]; to grow; to grow up; direction; orientation",用户的胡须生长方向比较明显。,All,adult,,audio/181_胡须生长方向.mp3
+business-182,胡须类型,hú xū lèi xíng,"beard; CL:根[gen1],綹|绺[liu3]; type; kind; category; (computer programming) type",用户的胡须类型比较明显。,All,adult,,audio/182_胡须类型.mp3
+business-183,剃须体验,tì xū tǐ yàn,to shave (facial hair); to experience for oneself,我们正在评估剃须体验。,All,adult,,audio/183_剃须体验.mp3
+business-184,剃须表现,tì xū biǎo xiàn,to shave (facial hair); to show; to show off,我们正在评估剃须表现。,All,adult,,audio/184_剃须表现.mp3
+business-185,剃净度,tì jìng dù,to shave; variant of 淨|净[jing4]; to pass; to spend (time),我们需要提高剃净度。,All,adult,,audio/185_剃净度.mp3
+business-186,舒适度,shū shì dù,cozy; snug; to pass; to spend (time),我们需要提高舒适度。,All,adult,,audio/186_舒适度.mp3
+business-187,皮肤保护,pí fū bǎo hù,"skin; CL:層|层[ceng2],塊|块[kuai4]; to protect; to defend",用户正在进行皮肤保护。,All,adult,,audio/187_皮肤保护.mp3
+business-188,贴面效果,tiē miàn xiào guǒ,to stick; to paste; face; side; result; effect,我们正在评估贴面效果。,All,adult,,audio/188_贴面效果.mp3
+business-189,操作便利性,cāo zuò biàn lì xìng,to work; to operate; convenience,我们需要提高操作便利性。,All,adult,,audio/189_操作便利性.mp3
+business-190,使用便利性,shǐ yòng biàn lì xìng,to use; to employ; convenience,我们需要提高使用便利性。,All,adult,,audio/190_使用便利性.mp3
+business-191,用户满意度,yòng hù mǎn yì dù,user; consumer; degree of satisfaction,我们需要提高用户满意度。,All,adult,,audio/191_用户满意度.mp3
+business-192,产品性能,chǎn pǐn xìng néng,product (manufactured or developed); function; performance; behavior,我们正在评估产品性能。,All,adult,,audio/192_产品性能.mp3
+business-193,整体体验,zhěng tǐ tǐ yàn,whole; entirety; overall; whole; general; to experience for oneself,我们正在评估整体体验。,All,adult,,audio/193_整体体验.mp3
+business-194,头发,tóu fa,hair (on the head),我们需要观察头发。,All,adult,,audio/194_头发.mp3
+business-195,发丝,fà sī,hair (on the head),我们需要观察发丝。,All,adult,,audio/195_发丝.mp3
+business-196,发根,fā gēn,to send out; to show (one's feeling); root; basis,我们需要观察发根。,All,adult,,audio/196_发根.mp3
+business-197,发量,fà liàng,hair volume,我们需要观察发量。,All,adult,,audio/197_发量.mp3
+business-198,发质,fā zhì,to send out; to show (one's feeling); character; nature,我们需要观察发质。,All,adult,,audio/198_发质.mp3
+business-199,发型,fà xíng,hairstyle; coiffure; hairdo,我们需要观察发型。,All,adult,,audio/199_发型.mp3
+business-200,短发,duǎn fà,short hair,我们需要观察短发。,All,adult,,audio/200_短发.mp3
+business-201,长发,cháng fà,long hair,我们需要观察长发。,All,adult,,audio/201_长发.mp3
+business-202,卷发,juǎn fà,curly hair; to curl hair,我们需要观察卷发。,All,adult,,audio/202_卷发.mp3
+business-203,直发,zhí fà,straight hair,我们需要观察直发。,All,adult,,audio/203_直发.mp3
+business-204,浓密头发,nóng mì tóu fa,thick; murky; hair (on the head),我们需要观察浓密头发。,All,adult,,audio/204_浓密头发.mp3
+business-205,稀疏头发,xī shū tóu fa,sparse; infrequent; hair (on the head),我们需要观察稀疏头发。,All,adult,,audio/205_稀疏头发.mp3
+business-206,吹干,chuī gān,to blow-dry,用户每天进行吹干。,All,adult,,audio/206_吹干.mp3
+business-207,定型,dìng xíng,to finalize (a design etc); stereotype,用户每天进行定型。,All,adult,,audio/207_定型.mp3
+business-208,顺滑,shùn huá,smooth,我们需要观察顺滑。,All,adult,,audio/208_顺滑.mp3
+business-209,蓬松,péng sōng,fluffy,我们需要观察蓬松。,All,adult,,audio/209_蓬松.mp3
+business-210,皮肤,pí fū,"skin; CL:層|层[ceng2],塊|块[kuai4]",我们需要观察皮肤。,All,adult,,audio/210_皮肤.mp3
+business-211,肤质,fū zhì,skin; character; nature,我们需要观察肤质。,All,adult,,audio/211_肤质.mp3
+business-212,皮肤状态,pí fū zhuàng tài,"skin; CL:層|层[ceng2],塊|块[kuai4]; condition; state; state of affairs",我们需要观察皮肤状态。,All,adult,,audio/212_皮肤状态.mp3
+business-213,皮肤健康,pí fū jiàn kāng,"skin; CL:層|层[ceng2],塊|块[kuai4]; health; healthy",我们需要观察皮肤健康。,All,adult,,audio/213_皮肤健康.mp3
+business-214,敏感皮肤,mǐn gǎn pí fū,"sensitive; susceptible; skin; CL:層|层[ceng2],塊|块[kuai4]",我们需要观察敏感皮肤。,All,adult,,audio/214_敏感皮肤.mp3
+business-215,油性皮肤,yóu xìng pí fū,"oil; fat; nature; character; skin; CL:層|层[ceng2],塊|块[kuai4]",我们需要观察油性皮肤。,All,adult,,audio/215_油性皮肤.mp3
+business-216,干性皮肤,gān xìng pí fū,"old variant of 乾|干[gan1]; nature; character; skin; CL:層|层[ceng2],塊|块[kuai4]",我们需要观察干性皮肤。,All,adult,,audio/216_干性皮肤.mp3
+business-217,混合性皮肤,hùn hé xìng pí fū,"to mix; to blend; hybrid; composite; nature; character; skin; CL:層|层[ceng2],塊|块[kuai4]",我们需要观察混合性皮肤。,All,adult,,audio/217_混合性皮肤.mp3
+business-218,正常皮肤,zhèng cháng pí fū,"normal; regular; skin; CL:層|层[ceng2],塊|块[kuai4]",我们需要观察正常皮肤。,All,adult,,audio/218_正常皮肤.mp3
+business-219,光滑度,guāng huá dù,smooth; to pass; to spend (time),我们需要观察光滑度。,All,adult,,audio/219_光滑度.mp3
+business-220,刺激,cì jī,to provoke; to irritate; to upset; to stimulate; to excite; irritant,测试中没有明显刺激。,All,adult,,audio/220_刺激.mp3
+business-221,发红,fā hóng,to turn red; to blush,测试中没有明显发红。,All,adult,,audio/221_发红.mp3
+business-222,红肿,hóng zhǒng,inflamed; red and swollen,测试中没有明显红肿。,All,adult,,audio/222_红肿.mp3
+business-223,摩擦,mó cā,friction; rubbing,测试中没有明显摩擦。,All,adult,,audio/223_摩擦.mp3
+business-224,拉扯,lā che,to drag; to pull,测试中没有明显拉扯。,All,adult,,audio/224_拉扯.mp3
+business-225,保湿,bǎo shī,to moisturize; moisturizing,用户每天进行保湿。,All,adult,,audio/225_保湿.mp3
+business-226,滋润,zī rùn,moist; humid,用户每天进行滋润。,All,adult,,audio/226_滋润.mp3
+business-227,护理,hù lǐ,to nurse; to care for,用户每天进行护理。,All,adult,,audio/227_护理.mp3
+business-228,毛发,máo fà,hair,我们需要观察毛发。,All,adult,,audio/228_毛发.mp3
+business-229,毛囊,máo náng,hair follicle,我们需要观察毛囊。,All,adult,,audio/229_毛囊.mp3
+business-230,毛孔,máo kǒng,pore,我们需要观察毛孔。,All,adult,,audio/230_毛孔.mp3
+business-231,体毛,tǐ máo,body hair,我们需要观察体毛。,All,adult,,audio/231_体毛.mp3
+business-232,毛发生长,máo fà shēng zhǎng,hair; to grow; to grow up,我们需要观察毛发生长。,All,adult,,audio/232_毛发生长.mp3
+business-233,毛发生长方向,máo fà shēng zhǎng fāng xiàng,hair; to grow; to grow up; direction; orientation,我们需要观察毛发生长方向。,All,adult,,audio/233_毛发生长方向.mp3
+business-234,皮肤表面,pí fū biǎo miàn,"skin; CL:層|层[ceng2],塊|块[kuai4]; surface; face",我们需要观察皮肤表面。,All,adult,,audio/234_皮肤表面.mp3
+business-235,皮肤纹理,pí fū wén lǐ,"skin; CL:層|层[ceng2],塊|块[kuai4]; vein lines (in marble or fingerprint); grain (in wood etc)",我们需要观察皮肤纹理。,All,adult,,audio/235_皮肤纹理.mp3
+business-236,压力,yā lì,pressure,系统可以记录压力。,All,adult,,audio/236_压力.mp3
+business-237,力量,lì liang,power; force; strength,系统可以记录力量。,All,adult,,audio/237_力量.mp3
+business-238,作用力,zuò yòng lì,(physics) action force,系统可以记录作用力。,All,adult,,audio/238_作用力.mp3
+business-239,压力传感,yā lì chuán gǎn,pressure; sensing (electronics); telepathy,系统可以记录压力传感。,All,adult,,audio/239_压力传感.mp3
+business-240,力传感,lì chuán gǎn,surname Li; sensing (electronics); telepathy,系统可以记录力传感。,All,adult,,audio/240_力传感.mp3
+business-241,传感器,chuán gǎn qì,sensor; transducer,系统可以记录传感器。,All,adult,,audio/241_传感器.mp3
+business-242,检测,jiǎn cè,to test; to detect,我们需要进行检测。,All,adult,,audio/242_检测.mp3
+business-243,测量,cè liáng,survey; to measure,我们需要进行测量。,All,adult,,audio/243_测量.mp3
+business-244,监测,jiān cè,to monitor,我们需要进行监测。,All,adult,,audio/244_监测.mp3
+business-245,信号,xìn hào,signal,系统可以记录信号。,All,adult,,audio/245_信号.mp3
+business-246,数据,shù jù,data,系统可以记录数据。,All,adult,,audio/246_数据.mp3
+business-247,数据采集,shù jù cǎi jí,data; to gather; to collect,我们需要进行数据采集。,All,adult,,audio/247_数据采集.mp3
+business-248,数据分析,shù jù fēn xī,data; to analyze; analysis,我们需要进行数据分析。,All,adult,,audio/248_数据分析.mp3
+business-249,算法,suàn fǎ,arithmetic; algorithm,系统可以记录算法。,All,adult,,audio/249_算法.mp3
+business-250,模型,mó xíng,model; mold,系统可以记录模型。,All,adult,,audio/250_模型.mp3
+business-251,校准,jiào zhǔn,to calibrate,我们需要进行校准。,All,adult,,audio/251_校准.mp3
+business-252,准确性,zhǔn què xìng,accuracy,我们需要提高准确性。,All,adult,,audio/252_准确性.mp3
+business-253,精度,jīng dù,precision,我们需要提高精度。,All,adult,,audio/253_精度.mp3
+business-254,可靠性,kě kào xìng,reliability,我们需要提高可靠性。,All,adult,,audio/254_可靠性.mp3
+business-255,握持,wò chí,to hold in one's hand; to grip,系统可以记录握持。,All,adult,,audio/255_握持.mp3
+business-256,握持方式,wò chí fāng shì,to hold in one's hand; to grip; way; method; manner; mode; pattern (of behavior etc) (CL:種|种[zhong3]),系统可以记录握持方式。,All,adult,,audio/256_握持方式.mp3
+business-257,握持姿势,wò chí zī shì,to hold in one's hand; to grip; posture; position,系统可以记录握持姿势。,All,adult,,audio/257_握持姿势.mp3
+business-258,握持习惯,wò chí xí guàn,to hold in one's hand; to grip; habit; custom,系统可以记录握持习惯。,All,adult,,audio/258_握持习惯.mp3
+business-259,抓握,zhuā wò,to grab; to catch; to hold; to grasp; to clench (one's fist),系统可以记录抓握。,All,adult,,audio/259_抓握.mp3
+business-260,抓握力,zhuā wò lì,to grab; to catch; (strength of one's) grip,系统可以记录抓握力。,All,adult,,audio/260_抓握力.mp3
+business-261,施力,shī lì,surname Shi; surname Li,系统可以记录施力。,All,adult,,audio/261_施力.mp3
+business-262,压力分布,yā lì fēn bù,pressure; to scatter; to distribute,系统可以记录压力分布。,All,adult,,audio/262_压力分布.mp3
+business-263,力传递,lì chuán dì,mechanical transmission,系统可以记录力传递。,All,adult,,audio/263_力传递.mp3
+business-264,力传递路径,lì chuán dì lù jìng,mechanical transmission; path; route,系统可以记录力传递路径。,All,adult,,audio/264_力传递路径.mp3
+business-265,接触面积,jiē chù miàn jī,"to touch; to contact; area (of a floor, piece of land etc); surface area",系统可以记录接触面积。,All,adult,,audio/265_接触面积.mp3
+business-266,接触压力,jiē chù yā lì,to touch; to contact; pressure,系统可以记录接触压力。,All,adult,,audio/266_接触压力.mp3
+business-267,感应技术,gǎn yìng jì shù,"response; reaction; technology; technique; skill (CL:門|门[men2],種|种[zhong3],項|项[xiang4])",系统可以记录感应技术。,All,adult,,audio/267_感应技术.mp3
+business-268,智能感应,zhì néng gǎn yìng,intelligent; able; response; reaction,系统可以记录智能感应。,All,adult,,audio/268_智能感应.mp3
+business-269,动态调整,dòng tài tiáo zhěng,movement; motion; to adjust; to revise; to reorganize,系统可以记录动态调整。,All,adult,,audio/269_动态调整.mp3
+business-270,实时反馈,shí shí fǎn kuì,(in) real time; instantaneous; to send back information; feedback,系统可以记录实时反馈。,All,adult,,audio/270_实时反馈.mp3
+business-271,用户,yòng hù,user; consumer,我们需要听取用户的反馈。,All,adult,,audio/271_用户.mp3
+business-272,消费者,xiāo fèi zhě,consumer,我们需要听取消费者的反馈。,All,adult,,audio/272_消费者.mp3
+business-273,用户行为,yòng hù xíng wéi,user; consumer; action; conduct; behavior; activity,我们需要了解用户行为。,All,adult,,audio/273_用户行为.mp3
+business-274,消费者行为,xiāo fèi zhě xíng wéi,consumer; action; conduct; behavior; activity,我们需要了解消费者行为。,All,adult,,audio/274_消费者行为.mp3
+business-275,使用行为,shǐ yòng xíng wéi,to use; to employ; action; conduct; behavior; activity,我们需要了解使用行为。,All,adult,,audio/275_使用行为.mp3
+business-276,使用方式,shǐ yòng fāng shì,to use; to employ; way; method; manner; mode; pattern (of behavior etc) (CL:種|种[zhong3]),我们需要了解使用方式。,All,adult,,audio/276_使用方式.mp3
+business-277,使用习惯,shǐ yòng xí guàn,to use; to employ; habit; custom,我们需要了解使用习惯。,All,adult,,audio/277_使用习惯.mp3
+business-278,使用体验,shǐ yòng tǐ yàn,to use; to employ; to experience for oneself,我们需要了解使用体验。,All,adult,,audio/278_使用体验.mp3
+business-279,用户体验,yòng hù tǐ yàn,user; consumer; to experience for oneself,我们需要了解用户体验。,All,adult,,audio/279_用户体验.mp3
+business-280,用户需求,yòng hù xū qiú,user; consumer; requirement; to require,我们先了解用户需求。,All,adult,,audio/280_用户需求.mp3
+business-281,用户期望,yòng hù qī wàng,user; consumer; to have expectations; to earnestly hope,我们需要了解用户期望。,All,adult,,audio/281_用户期望.mp3
+business-282,用户价值,yòng hù jià zhí,"user; consumer; value; worth; (ethical, cultural etc) values",我们需要了解用户价值。,All,adult,,audio/282_用户价值.mp3
+business-283,用户反馈,yòng hù fǎn kuì,user; consumer; to send back information; feedback,我们需要了解用户反馈。,All,adult,,audio/283_用户反馈.mp3
+business-284,消费者测试,xiāo fèi zhě cè shì,consumer; to test (machinery etc); to test (a person's skill in a particular area),我们正在开展消费者测试。,All,adult,,audio/284_消费者测试.mp3
+business-285,用户研究,yòng hù yán jiū,user; consumer; research; a study,我们正在开展用户研究。,All,adult,,audio/285_用户研究.mp3
+business-286,消费者研究,xiāo fèi zhě yán jiū,consumer; research; a study,我们正在开展消费者研究。,All,adult,,audio/286_消费者研究.mp3
+business-287,消费者洞察,xiāo fèi zhě dòng chá,consumer; to see clearly,我们需要了解消费者洞察。,All,adult,,audio/287_消费者洞察.mp3
+business-288,用户画像,yòng hù huà xiàng,user; consumer; portrait; to do a portrait of sb,我们需要了解用户画像。,All,adult,,audio/288_用户画像.mp3
+business-289,行为识别,xíng wéi shí bié,action; conduct; behavior; activity; to distinguish; to discern; to identify; to recognize,我们需要了解行为识别。,All,adult,,audio/289_行为识别.mp3
+business-290,模式识别,mó shì shí bié,mode; pattern; model; to distinguish; to discern; to identify; to recognize,我们需要了解模式识别。,All,adult,,audio/290_模式识别.mp3
+business-291,人工智能,rén gōng zhì néng,artificial intelligence (AI),我们正在探索人工智能的应用。,All,adult,,audio/291_人工智能.mp3
+business-292,智能,zhì néng,intelligent; able,我们正在探索智能的应用。,All,adult,,audio/292_智能.mp3
+business-293,智能化,zhì néng huā,intelligent; able; variant of 花[hua1],我们正在探索智能化的应用。,All,adult,,audio/293_智能化.mp3
+business-294,个性化,gè xìng huà,to personalize; to customize,我们正在探索个性化的应用。,All,adult,,audio/294_个性化.mp3
+business-295,个人化,gè rén huā,an individual; oneself; (attributive) personal; one's own; variant of 花[hua1],我们正在探索个人化的应用。,All,adult,,audio/295_个人化.mp3
+business-296,自适应,zì shì yìng,adaptive,我们正在探索自适应的应用。,All,adult,,audio/296_自适应.mp3
+business-297,推荐,tuī jiàn,to recommend,我们正在探索推荐的应用。,All,adult,,audio/297_推荐.mp3
+business-298,预测,yù cè,to forecast; to predict,模型可以预测行为。,All,adult,,audio/298_预测.mp3
+business-299,学习模型,xué xí mó xíng,to learn; to study; model; mold,我们正在探索学习模型的应用。,All,adult,,audio/299_学习模型.mp3
+business-300,机器学习,jī qì xué xí,(computing) machine learning,我们正在探索机器学习的应用。,All,adult,,audio/300_机器学习.mp3
+business-301,数据驱动,shù jù qū dòng,data; to drive; to propel,我们正在探索数据驱动的应用。,All,adult,,audio/301_数据驱动.mp3
+business-302,智能感知,zhì néng gǎn zhī,intelligent; able; perception (the process of perceiving sth with the senses); to sense; to feel; to detect; to be aware of,我们正在探索智能感知的应用。,All,adult,,audio/302_智能感知.mp3
+business-303,创新,chuàng xīn,to bring forth new ideas; to blaze new trails; innovation,我们正在探索创新的应用。,All,adult,,audio/303_创新.mp3
+business-304,技术,jì shù,"technology; technique; skill (CL:門|门[men2],種|种[zhong3],項|项[xiang4])",我们正在探索技术的应用。,All,adult,,audio/304_技术.mp3
+business-305,研发,yán fā,research and development (R&D); to research and develop,团队正在进行研发。,All,adult,,audio/305_研发.mp3
+business-306,开发,kāi fā,to exploit (a resource); to open up (for development); to develop,团队正在开发原型。,All,adult,,audio/306_开发.mp3
+business-307,探索,tàn suǒ,to explore; to probe,团队正在进行探索。,All,adult,,audio/307_探索.mp3
+business-308,验证,yàn zhèng,to inspect and verify; experimental verification,我们需要验证假设。,All,adult,,audio/308_验证.mp3
+business-309,测试,cè shì,to test (machinery etc); to test (a person's skill in a particular area),我们明天开始测试。,All,adult,,audio/309_测试.mp3
+business-310,原型,yuán xíng,model; prototype,我们正在探索原型的应用。,All,adult,,audio/310_原型.mp3
+business-311,概念验证,gài niàn yàn zhèng,proof of concept,我们正在探索概念验证的应用。,All,adult,,audio/311_概念验证.mp3
+business-312,可行性,kě xíng xìng,feasibility,我们正在评估可行性。,All,adult,,audio/312_可行性.mp3
+business-313,技术可行性,jì shù kě xíng xìng,"technology; technique; skill (CL:門|门[men2],種|种[zhong3],項|项[xiang4]); feasibility",技术可行性已经验证。,All,adult,,audio/313_技术可行性.mp3
+business-314,个性化建议,gè xìng huà jiàn yì,to personalize; to customize; to propose; to suggest; to recommend; proposal; suggestion; recommendation (CL:點|点[dian3]),我们正在探索个性化建议的应用。,All,adult,,audio/314_个性化建议.mp3
+business-315,智能优化,zhì néng yōu huà,intelligent; able; to optimize; (corporate euphemism) to lay off staff,我们正在探索智能优化的应用。,All,adult,,audio/315_智能优化.mp3
+business-316,SkinIQ,SkinIQ,SkinIQ product name,我们正在探索SkinIQ的应用。,All,adult,,audio/316_SkinIQ.mp3
+business-317,SkinIQ技术,SkinIQ jì shù,"technology; technique; skill (CL:門|门[men2],種|种[zhong3],項|项[xiang4])",我们正在探索SkinIQ技术的应用。,All,adult,,audio/317_SkinIQ技术.mp3
+business-318,目前项目进展正常。,mù qián xiàng mù jìn zhǎn zhèng cháng 。,at the present time; currently; item; project; (sports) event; to make headway; to make progress; normal; regular,,All,adult,,audio/318_sentence.mp3
+business-319,目前项目有一些风险。,mù qián xiàng mù yǒu yī xiē fēng xiǎn 。,at the present time; currently; item; project; (sports) event; somewhat; rather; risk; hazard,,All,adult,,audio/319_sentence.mp3
+business-320,这个风险需要进一步评估。,zhè ge fēng xiǎn xū yào jìn yī bù píng gū 。,"(pronoun) this; (adjective) this; risk; hazard; to need; to want; to demand; to require; needs; to go a step further; (develop, understand, improve etc) more; further; to evaluate; to assess",,All,adult,,audio/320_sentence.mp3
+business-321,这个问题已经解决了。,zhè ge wèn tí yǐ jīng jiě jué le 。,"(pronoun) this; (adjective) this; question; problem; already; to solve; to resolve; to settle (a problem); to eliminate; to wipe out (an enemy, bandits etc); (completed action marker); (modal particle indicating change of state, situation now)",,All,adult,,audio/321_sentence.mp3
+business-322,我们还在寻找解决方案。,wǒ men huán zài xún zhǎo jiě jué fāng àn 。,"we; us; ourselves; surname Huan; to exist; to be alive; (of sb or sth) to be (located) at; to seek; to look for; to solve; to resolve; to settle (a problem); to eliminate; to wipe out (an enemy, bandits etc); plan; program (for action etc)",,All,adult,,audio/322_sentence.mp3
+business-323,这个行动项谁负责？,zhè ge xíng dòng xiàng shéi fù zé ？,(pronoun) this; (adjective) this; operation; action; surname Xiang; who; also pr. [shui2]; to be responsible for; to be in charge of; to bear responsibility for; conscientious,,All,adult,,audio/323_sentence.mp3
+business-324,下周我们再跟进。,xià zhōu wǒ men zài gēn jìn 。,next week; we; us; ourselves; again; once more; re-; further; beyond this point of time; to follow; to follow up,,All,adult,,audio/324_sentence.mp3
+business-325,这个决定已经确认了。,zhè ge jué dìng yǐ jīng què rèn le 。,"(pronoun) this; (adjective) this; to decide; to determine; to make up one's mind; decision (CL:個|个[ge4],項|项[xiang4]); already; to confirm; to verify; (completed action marker); (modal particle indicating change of state, situation now)",,All,adult,,audio/325_sentence.mp3
+business-326,目前还没有最终决定。,mù qián huán méi yǒu zuì zhōng jué dìng 。,"at the present time; currently; surname Huan; haven't; hasn't; final; ultimate; to decide; to determine; to make up one's mind; decision (CL:個|个[ge4],項|项[xiang4])",,All,adult,,audio/326_sentence.mp3
+business-327,我们需要更多数据支持。,wǒ men xū yào gēng duō shù jù zhī chí 。,we; us; ourselves; to need; to want; to demand; to require; needs; to change or replace; to experience; majority; most; variant of 據|据[ju4]; to be in favor of; to support,,All,adult,,audio/327_sentence.mp3
+business-328,这个假设需要验证。,zhè ge jiǎ shè xū yào yàn zhèng 。,(pronoun) this; (adjective) this; to suppose; to presume; to need; to want; to demand; to require; needs; to inspect and verify; experimental verification,,All,adult,,audio/328_sentence.mp3
+business-329,请确认下一步计划。,qǐng què rèn xià yī bù jì huà 。,to ask; to invite; to confirm; to verify; the next step; plan; project,,All,adult,,audio/329_sentence.mp3
+business-330,我们需要尽快行动。,wǒ men xū yào jǐn kuài xíng dòng 。,we; us; ourselves; to need; to want; to demand; to require; needs; as quickly as possible; as soon as possible; operation; action,,All,adult,,audio/330_sentence.mp3
+business-331,资源有些不足。,zī yuán yǒu xiē bù zú 。,see 資源縣|资源县[Zi1 yuan2 Xian4]; some; somewhat; rather; a bit; insufficient; lacking,,All,adult,,audio/331_sentence.mp3
+business-332,项目时间比较紧。,xiàng mù shí jiān bǐ jiào jǐn 。,item; project; (sports) event; (concept of) time; (duration of) time; to compare; to contrast; tight; strict,,All,adult,,audio/332_sentence.mp3
+business-333,预算目前没有问题。,yù suàn mù qián méi yǒu wèn tí 。,budget; at the present time; currently; haven't; hasn't; question; problem,,All,adult,,audio/333_sentence.mp3
+business-334,项目范围需要澄清。,xiàng mù fàn wéi xū yào chéng qīng 。,item; project; (sports) event; range; scope; to need; to want; to demand; to require; needs; clear (of liquid); limpid,,All,adult,,audio/334_sentence.mp3
+business-335,这个需求是谁提出的？,zhè ge xū qiú shì shéi tí chū de ？,(pronoun) this; (adjective) this; requirement; to require; to be (followed by substantives only); correct; right; true; who; also pr. [shui2]; to raise (an issue); to propose; of; ~'s (possessive particle); (used after an attribute when it modifies a noun),,All,adult,,audio/335_sentence.mp3
+business-336,客户需求发生了变化。,kè hù xū qiú fā shēng le biàn huà 。,"client; customer; requirement; to require; to happen; to occur; to take place; to arise (e.g. 發生問題|发生问题[fa1 sheng1 wen4 ti2] ""a problem arises""); (completed action marker); (modal particle indicating change of state, situation now); (intransitive) to change; to vary; change; variation",,All,adult,,audio/336_sentence.mp3
+business-337,用户需求还不明确。,yòng hù xū qiú huán bù míng què 。,user; consumer; requirement; to require; surname Huan; indefinite; unclear,,All,adult,,audio/337_sentence.mp3
+business-338,请更新项目状态。,qǐng gēng xīn xiàng mù zhuàng tài 。,to ask; to invite; to replace the old with new; to renew; item; project; (sports) event; condition; state; state of affairs,,All,adult,,audio/338_sentence.mp3
+business-339,目前没有重大问题。,mù qián méi yǒu zhòng dà wèn tí 。,at the present time; currently; haven't; hasn't; great; important; question; problem,,All,adult,,audio/339_sentence.mp3
+business-340,请分享最新进展。,qǐng fēn xiǎng zuì xīn jìn zhǎn 。,"to ask; to invite; to share (esp. sth enjoyable, useful or beneficial); latest; newest; to make headway; to make progress",,All,adult,,audio/340_sentence.mp3
+business-341,项目已经进入下一阶段。,xiàng mù yǐ jīng jìn rù xià yī jiē duàn 。,item; project; (sports) event; already; to enter; to go into; down; downwards; one; single; stage; section,,All,adult,,audio/341_sentence.mp3
+business-342,这个里程碑已经完成。,zhè ge lǐ chéng bēi yǐ jīng wán chéng 。,(pronoun) this; (adjective) this; milestone; already; to complete; to accomplish,,All,adult,,audio/342_sentence.mp3
+business-343,下一个里程碑是什么？,xià yī ge lǐ chéng bēi shì shén me ？,the next one; milestone; to be (followed by substantives only); correct; right; true; what?; something; anything,,All,adult,,audio/343_sentence.mp3
+business-344,我们需要领导支持。,wǒ men xū yào lǐng dǎo zhī chí 。,we; us; ourselves; to need; to want; to demand; to require; needs; lead; leading; to be in favor of; to support,,All,adult,,audio/344_sentence.mp3
+business-345,团队需要更多资源。,tuán duì xū yào gēng duō zī yuán 。,team; to need; to want; to demand; to require; needs; to change or replace; to experience; many; much; more; a lot of; too many; in excess; see 資源縣|资源县[Zi1 yuan2 Xian4],,All,adult,,audio/345_sentence.mp3
+business-346,这项工作优先级很高。,zhè xiàng gōng zuò yōu xiān jí hěn gāo 。,"(pronoun) this; these; (bound form) this; the (followed by a noun); surname Xiang; to work; (of a machine) to operate; (computing) priority level; (computing) precedence (of operators); very; quite; (also, often used before an adjective without intensifying its meaning, i.e. as a meaningless syntactic element); surname Gao",,All,adult,,audio/346_sentence.mp3
+business-347,这项工作优先级不高。,zhè xiàng gōng zuò yōu xiān jí bù gāo 。,(pronoun) this; these; (bound form) this; the (followed by a noun); surname Xiang; to work; (of a machine) to operate; (computing) priority level; (computing) precedence (of operators); no; not so; (bound form) not; un-; surname Gao,,All,adult,,audio/347_sentence.mp3
+business-348,请安排相关会议。,qǐng ān pái xiāng guān huì yì 。,to pay respects; to wish good health; to arrange in order; to line up; to exclude; to eliminate; to repel; to expel; to discharge; related; relevant; meeting; conference,,All,adult,,audio/348_sentence.mp3
+business-349,会议结束后更新行动项。,huì yì jié shù hòu gēng xīn xíng dòng xiàng 。,meeting; conference; to end; to finish; to conclude; surname Hou; to replace the old with new; to renew; operation; action; surname Xiang,,All,adult,,audio/349_sentence.mp3
+business-350,这个决定会影响项目进度。,zhè ge jué dìng huì yǐng xiǎng xiàng mù jìn dù 。,"(pronoun) this; (adjective) this; to decide; to determine; to make up one's mind; decision (CL:個|个[ge4],項|项[xiang4]); can; to have the skill; to know how to; to be likely to; to be sure to; influence; effect; item; project; (sports) event; rate of progress",,All,adult,,audio/350_sentence.mp3
+business-351,这个问题影响比较大。,zhè ge wèn tí yǐng xiǎng bǐ jiào dà 。,(pronoun) this; (adjective) this; question; problem; influence; effect; to compare; to contrast; big; large; great; older (than another person),,All,adult,,audio/351_sentence.mp3
+business-352,风险正在增加。,fēng xiǎn zhèng zài zēng jiā 。,risk; hazard; to be in the process of (doing sth); to be currently ...-ing; to raise; to increase,,All,adult,,audio/352_sentence.mp3
+business-353,风险已经降低了。,fēng xiǎn yǐ jīng jiàng dī le 。,"risk; hazard; already; to reduce; to lower; to bring down; (completed action marker); (modal particle indicating change of state, situation now)",,All,adult,,audio/353_sentence.mp3
+business-354,我们需要风险缓解计划。,wǒ men xū yào fēng xiǎn huǎn jiě jì huà 。,we; us; ourselves; to need; to want; to demand; to require; needs; risk; hazard; to bring relief; to alleviate (a crisis); plan; project,,All,adult,,audio/354_sentence.mp3
+business-355,项目目标没有变化。,xiàng mù mù biāo méi yǒu biàn huà 。,item; project; (sports) event; target; goal; haven't; hasn't; (intransitive) to change; to vary; change; variation,,All,adult,,audio/355_sentence.mp3
+business-356,请确认项目目标。,qǐng què rèn xiàng mù mù biāo 。,to ask; to invite; to confirm; to verify; item; project; (sports) event; target; goal,,All,adult,,audio/356_sentence.mp3
+business-357,目前状态是绿色。,mù qián zhuàng tài shì lǜ sè 。,at the present time; currently; condition; state; state of affairs; to be (followed by substantives only); correct; right; true; green,,All,adult,,audio/357_sentence.mp3
+business-358,目前状态是黄色。,mù qián zhuàng tài shì huáng sè 。,at the present time; currently; condition; state; state of affairs; to be (followed by substantives only); correct; right; true; yellow; vulgar; lewd; pornographic,,All,adult,,audio/358_sentence.mp3
+business-359,目前状态是红色。,mù qián zhuàng tài shì hóng sè 。,at the present time; currently; condition; state; state of affairs; to be (followed by substantives only); correct; right; true; red (color); revolutionary,,All,adult,,audio/359_sentence.mp3
+business-360,我们正在研究用户行为。,wǒ men zhèng zài yán jiū yòng hù xíng wéi 。,we; us; ourselves; to be in the process of (doing sth); to be currently ...-ing; research; a study; user; consumer; action; conduct; behavior; activity,,All,adult,,audio/360_sentence.mp3
+business-361,我们需要更多消费者洞察。,wǒ men xū yào gēng duō xiāo fèi zhě dòng chá 。,we; us; ourselves; to need; to want; to demand; to require; needs; to change or replace; to experience; many; much; more; a lot of; too many; in excess; consumer; to see clearly,,All,adult,,audio/361_sentence.mp3
+business-362,用户反馈非常积极。,yòng hù fǎn kuì fēi cháng jī jí 。,user; consumer; to send back information; feedback; very; really; unusual; extraordinary; active; energetic,,All,adult,,audio/362_sentence.mp3
+business-363,用户更关注舒适度。,yòng hù gēng guān zhù shū shì dù 。,user; consumer; to change or replace; to experience; to pay attention to; to follow sth closely; to follow (on social media); concern; interest; attention; cozy; snug; to pass; to spend (time),,All,adult,,audio/363_sentence.mp3
+business-364,用户希望获得更贴面的剃须效果。,yòng hù xī wàng huò dé gēng tiē miàn dī tì xū xiào guǒ 。,user; consumer; to hope; a hope; a wish; to obtain; to receive; to get; to change or replace; to experience; to stick; to paste; abbr. of 麵包車的士|面包车的士[mian4 bao1 che1 di1 shi4]; minivan taxi; to shave (facial hair); result; effect,,All,adult,,audio/364_sentence.mp3
+business-365,这款剃须刀的剃净度更高。,zhè kuǎn tì xū dāo de tì jìng dù gēng gāo 。,(pronoun) this; these; (bound form) this; the (followed by a noun); section; paragraph; shaver; razor; of; ~'s (possessive particle); (used after an attribute when it modifies a noun); to shave; variant of 淨|净[jing4]; to pass; to spend (time); to change or replace; to experience; surname Gao,,All,adult,,audio/365_sentence.mp3
+business-366,该产品适用于干湿两用。,gāi chǎn pǐn shì yòng yú gān shī liǎng yòng 。,should; ought to; product (manufactured or developed); to be applicable; surname Yu; old variant of 乾|干[gan1]; variant of 濕|湿[shi1]; dual-use,,All,adult,,audio/366_sentence.mp3
+business-367,这项技术能够改善剃须体验。,zhè xiàng jì shù néng gòu gǎi shàn tì xū tǐ yàn 。,"(pronoun) this; these; (bound form) this; the (followed by a noun); surname Xiang; technology; technique; skill (CL:門|门[men2],種|种[zhong3],項|项[xiang4]); to be capable of; to be able to; to make better; to improve; to shave (facial hair); to experience for oneself",,All,adult,,audio/367_sentence.mp3
+business-368,用户在颈部区域施加更大压力。,yòng hù zài jǐng bù qū yù shī jiā gēng dà yā lì 。,user; consumer; to exist; to be alive; (of sb or sth) to be (located) at; neck; area; region; to exert (effort or pressure); to change or replace; to experience; big; large; great; older (than another person); pressure,,All,adult,,audio/368_sentence.mp3
+business-369,胡须密度会影响剃须表现。,hú xū mì dù huì yǐng xiǎng tì xū biǎo xiàn 。,"beard; CL:根[gen1],綹|绺[liu3]; density; concentration; can; to have the skill; to know how to; to be likely to; to be sure to; influence; effect; to shave (facial hair); to show; to show off",,All,adult,,audio/369_sentence.mp3
+business-370,我们正在验证压力传感方案。,wǒ men zhèng zài yàn zhèng yā lì chuán gǎn fāng àn 。,we; us; ourselves; to be in the process of (doing sth); to be currently ...-ing; to inspect and verify; experimental verification; pressure; sensing (electronics); telepathy; plan; program (for action etc),,All,adult,,audio/370_sentence.mp3
+business-371,压力传感器能够检测用户施加的力。,yā lì chuán gǎn qì néng gòu jiǎn cè yòng hù shī jiā de lì 。,pressure; sensor; transducer; to be capable of; to be able to; to test; to detect; user; consumer; to exert (effort or pressure); of; ~'s (possessive particle); (used after an attribute when it modifies a noun); surname Li,,All,adult,,audio/371_sentence.mp3
+business-372,力传递路径与现有产品不同。,lì chuán dì lù jìng yú xiàn yǒu chǎn pǐn bù tóng 。,mechanical transmission; path; route; variant of 歟|欤[yu2]; currently existing; currently available; product (manufactured or developed); different; distinct,,All,adult,,audio/372_sentence.mp3
+business-373,我们需要了解真实使用场景。,wǒ men xū yào liǎo jiě zhēn shí shǐ yòng chǎng jǐng 。,we; us; ourselves; to need; to want; to demand; to require; needs; to understand; to know about; to learn about; to find out; true; real; to use; to employ; scene; scenario; situation; setting,,All,adult,,audio/373_sentence.mp3
+business-374,当前数据表明传感精度足够。,dāng qián shù jù biǎo míng chuán gǎn jīng dù zú gòu 。,the present time; to be faced with; data; to make clear; to make known; sensing (electronics); telepathy; precision; enough; sufficient,,All,adult,,audio/374_sentence.mp3
+business-375,这是一个高不确定性的创新项目。,zhè shì yī ge gāo bù què dìng xìng de chuàng xīn xiàng mù 。,"(pronoun) this; these; (bound form) this; the (followed by a noun); to be (followed by substantives only); correct; right; true; a; an; one; the whole (afternoon, summer vacation etc); surname Gao; no; not so; (bound form) not; un-; determinacy; of; ~'s (possessive particle); (used after an attribute when it modifies a noun); to bring forth new ideas; to blaze new trails; innovation; item; project; (sports) event",,All,adult,,audio/375_sentence.mp3
+business-376,我们仍处于学习阶段。,wǒ men réng chǔ yú xué xí jiē duàn 。,"we; us; ourselves; still; yet; to remain; to be in (some state, position, or condition); to learn; to study; stage; section",,All,adult,,audio/376_sentence.mp3
+business-377,技术可行性已经得到验证。,jì shù kě xíng xìng yǐ jīng dé dào yàn zhèng 。,"technology; technique; skill (CL:門|门[men2],種|种[zhong3],項|项[xiang4]); feasibility; already; to get; to obtain; to receive; to inspect and verify; experimental verification",,All,adult,,audio/377_sentence.mp3
+business-378,下一步是消费者验证。,xià yī bù shì xiāo fèi zhě yàn zhèng 。,the next step; to be (followed by substantives only); correct; right; true; consumer; to inspect and verify; experimental verification,,All,adult,,audio/378_sentence.mp3
+business-379,我们需要降低项目风险。,wǒ men xū yào jiàng dī xiàng mù fēng xiǎn 。,we; us; ourselves; to need; to want; to demand; to require; needs; to reduce; to lower; to bring down; item; project; (sports) event; risk; hazard,,All,adult,,audio/379_sentence.mp3
+business-380,这是本季度最重要的里程碑。,zhè shì běn jì dù zuì zhòng yào de lǐ chéng bēi 。,(pronoun) this; these; (bound form) this; the (followed by a noun); to be (followed by substantives only); correct; right; true; (bound form) root; stem; (bound form) origin; source; quarter of a year; season (sports); variant of 最[zui4]; important; significant; major; of; ~'s (possessive particle); (used after an attribute when it modifies a noun); milestone,,All,adult,,audio/380_sentence.mp3
+business-381,我们需要对齐项目目标。,wǒ men xū yào duì qí xiàng mù mù biāo 。,we; us; ourselves; to need; to want; to demand; to require; needs; to align; (typography) to justify; item; project; (sports) event; target; goal,,All,adult,,audio/381_sentence.mp3
+business-382,团队已经完成主要交付物。,tuán duì yǐ jīng wán chéng zhǔ yào jiāo fù wù 。,team; already; to complete; to accomplish; main; principal; major; primary; to hand over; to deliver; (bound form) thing; (literary) the outside world as distinct from oneself; people other than oneself,,All,adult,,audio/382_sentence.mp3
+business-383,风险已经纳入跟踪。,fēng xiǎn yǐ jīng nà rù gēn zōng 。,risk; hazard; already; to bring into; to channel into; to follow sb's tracks; to tail,,All,adult,,audio/383_sentence.mp3
+business-384,下一阶段将聚焦学习目标。,xià yī jiē duàn jiāng jù jiāo xué xí mù biāo 。,"down; downwards; one; single; stage; section; will; shall; to focus (light, electron beam etc); to focus attention; to learn; to study; target; goal",,All,adult,,audio/384_sentence.mp3
+business-385,请描述你的握持习惯。,qǐng miáo shù nǐ de wò chí xí guàn 。,"to ask; to invite; to describe; description; you (informal, as opposed to courteous 您[nin2]); of; ~'s (possessive particle); (used after an attribute when it modifies a noun); to hold in one's hand; to grip; habit; custom",,All,adult,,audio/385_sentence.mp3
+business-386,请说明你的使用方式。,qǐng shuō míng nǐ de shǐ yòng fāng shì 。,"to ask; to invite; to explain; to illustrate; you (informal, as opposed to courteous 您[nin2]); of; ~'s (possessive particle); (used after an attribute when it modifies a noun); to use; to employ; way; method; manner; mode; pattern (of behavior etc) (CL:種|种[zhong3])",,All,adult,,audio/386_sentence.mp3
+business-387,用户如何握持产品？,yòng hù rú hé wò chí chǎn pǐn ？,user; consumer; how; what way; to hold in one's hand; to grip; product (manufactured or developed),,All,adult,,audio/387_sentence.mp3
+business-388,消费者为什么改变握持方式？,xiāo fèi zhě wèi shén me gǎi biàn wò chí fāng shì ？,consumer; why?; for what reason?; to change; to alter; to hold in one's hand; to grip; way; method; manner; mode; pattern (of behavior etc) (CL:種|种[zhong3]),,All,adult,,audio/388_sentence.mp3
+business-389,这种行为反映了什么需求？,zhè zhǒng xíng wéi fǎn yìng le shén me xū qiú ？,"this kind of; action; conduct; behavior; activity; to mirror; to reflect; (completed action marker); (modal particle indicating change of state, situation now); what?; something; anything; requirement; to require",,All,adult,,audio/389_sentence.mp3
+business-390,我们正在探索新的解决方案。,wǒ men zhèng zài tàn suǒ xīn de jiě jué fāng àn 。,"we; us; ourselves; to be in the process of (doing sth); to be currently ...-ing; to explore; to probe; abbr. for Xinjiang 新疆[Xin1 jiang1]; abbr. for Singapore 新加坡[Xin1 jia1 po1]; of; ~'s (possessive particle); (used after an attribute when it modifies a noun); to solve; to resolve; to settle (a problem); to eliminate; to wipe out (an enemy, bandits etc); plan; program (for action etc)",,All,adult,,audio/390_sentence.mp3
+business-391,我们需要收集更多数据。,wǒ men xū yào shōu jí gēng duō shù jù 。,we; us; ourselves; to need; to want; to demand; to require; needs; to gather; to collect; to change or replace; to experience; majority; most; variant of 據|据[ju4],,All,adult,,audio/391_sentence.mp3
+business-392,创新需要持续学习。,chuàng xīn xū yào chí xù xué xí 。,to bring forth new ideas; to blaze new trails; innovation; to need; to want; to demand; to require; needs; to continue; to last; to persist; to learn; to study,,All,adult,,audio/392_sentence.mp3
+business-393,消费者价值已经得到验证。,xiāo fèi zhě jià zhí yǐ jīng dé dào yàn zhèng 。,"consumer; value; worth; (ethical, cultural etc) values; already; to get; to obtain; to receive; to inspect and verify; experimental verification",,All,adult,,audio/393_sentence.mp3
+business-394,用户体验需要进一步优化。,yòng hù tǐ yàn xū yào jìn yī bù yōu huà 。,"user; consumer; to experience for oneself; to need; to want; to demand; to require; needs; to go a step further; (develop, understand, improve etc) more; further; to optimize; (corporate euphemism) to lay off staff",,All,adult,,audio/394_sentence.mp3

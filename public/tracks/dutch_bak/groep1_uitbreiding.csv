@@ -1,0 +1,506 @@
+id,word,phonetic,translation,example,level,category,icon,audio_file
+nl-bak-groep1_uitbreiding-0001,aankomst,,,"Kijk, dit is aankomst.",Groep 1 Uitbreiding,toddler,✈️,audio/dutch_bak/groep1_uitbreiding/0001.mp3
+nl-bak-groep1_uitbreiding-0002,aansteken,,,"Kijk, dit is aansteken.",Groep 1 Uitbreiding,toddler,🎂,audio/dutch_bak/groep1_uitbreiding/0002.mp3
+nl-bak-groep1_uitbreiding-0003,aardbei,,,"Kijk, dit is aardbei.",Groep 1 Uitbreiding,toddler,🍎,audio/dutch_bak/groep1_uitbreiding/0003.mp3
+nl-bak-groep1_uitbreiding-0004,aarde (grond),,,"Kijk, dit is aarde.",Groep 1 Uitbreiding,toddler,🌱,audio/dutch_bak/groep1_uitbreiding/0004.mp3
+nl-bak-groep1_uitbreiding-0005,achterblijven,,,"Kijk, dit is achterblijven.",Groep 1 Uitbreiding,toddler,🏫,audio/dutch_bak/groep1_uitbreiding/0005.mp3
+nl-bak-groep1_uitbreiding-0006,afblijven,,,"Kijk, dit is afblijven.",Groep 1 Uitbreiding,toddler,🧸,audio/dutch_bak/groep1_uitbreiding/0006.mp3
+nl-bak-groep1_uitbreiding-0007,afdrogen,,,"Kijk, dit is afdrogen.",Groep 1 Uitbreiding,toddler,🧼,audio/dutch_bak/groep1_uitbreiding/0007.mp3
+nl-bak-groep1_uitbreiding-0008,afgaan (plaats),,,"Kijk, dit is afgaan.",Groep 1 Uitbreiding,toddler,⚽,audio/dutch_bak/groep1_uitbreiding/0008.mp3
+nl-bak-groep1_uitbreiding-0009,afkloppen (zand),,,"Kijk, dit is afkloppen.",Groep 1 Uitbreiding,toddler,⚽,audio/dutch_bak/groep1_uitbreiding/0009.mp3
+nl-bak-groep1_uitbreiding-0010,afpakken,,,"Kijk, dit is afpakken.",Groep 1 Uitbreiding,toddler,🤝,audio/dutch_bak/groep1_uitbreiding/0010.mp3
+nl-bak-groep1_uitbreiding-0011,afvallen (plaats),,,"Kijk, dit is afvallen.",Groep 1 Uitbreiding,toddler,⚽,audio/dutch_bak/groep1_uitbreiding/0011.mp3
+nl-bak-groep1_uitbreiding-0012,afvegen,,,"Kijk, dit is afvegen.",Groep 1 Uitbreiding,toddler,🧼,audio/dutch_bak/groep1_uitbreiding/0012.mp3
+nl-bak-groep1_uitbreiding-0013,afwassen,,,"Kijk, dit is afwassen.",Groep 1 Uitbreiding,toddler,🧹,audio/dutch_bak/groep1_uitbreiding/0013.mp3
+nl-bak-groep1_uitbreiding-0014,alledrie,,,"Kijk, dit is alledrie.",Groep 1 Uitbreiding,toddler,🤝,audio/dutch_bak/groep1_uitbreiding/0014.mp3
+nl-bak-groep1_uitbreiding-0015,alletwee,,,"Kijk, dit is alletwee.",Groep 1 Uitbreiding,toddler,🤝,audio/dutch_bak/groep1_uitbreiding/0015.mp3
+nl-bak-groep1_uitbreiding-0016,anders (anders ga ik …),,,"Kijk, dit is anders.",Groep 1 Uitbreiding,toddler,⚖️,audio/dutch_bak/groep1_uitbreiding/0016.mp3
+nl-bak-groep1_uitbreiding-0017,appelmoes,,,"Kijk, dit is appelmoes.",Groep 1 Uitbreiding,toddler,🍽️,audio/dutch_bak/groep1_uitbreiding/0017.mp3
+nl-bak-groep1_uitbreiding-0018,armband,,,"Kijk, dit is armband.",Groep 1 Uitbreiding,toddler,👕,audio/dutch_bak/groep1_uitbreiding/0018.mp3
+nl-bak-groep1_uitbreiding-0019,aspirine,,,"Kijk, dit is aspirine.",Groep 1 Uitbreiding,toddler,🤒,audio/dutch_bak/groep1_uitbreiding/0019.mp3
+nl-bak-groep1_uitbreiding-0020,autoweg,,,"Kijk, dit is autoweg.",Groep 1 Uitbreiding,toddler,✈️,audio/dutch_bak/groep1_uitbreiding/0020.mp3
+nl-bak-groep1_uitbreiding-0021,avondeten,,,"Kijk, dit is avondeten.",Groep 1 Uitbreiding,toddler,🍽️,audio/dutch_bak/groep1_uitbreiding/0021.mp3
+nl-bak-groep1_uitbreiding-0022,badkamer,,,"Kijk, dit is badkamer.",Groep 1 Uitbreiding,toddler,🏠,audio/dutch_bak/groep1_uitbreiding/0022.mp3
+nl-bak-groep1_uitbreiding-0023,badpak,,,"Kijk, dit is badpak.",Groep 1 Uitbreiding,toddler,⚽,audio/dutch_bak/groep1_uitbreiding/0023.mp3
+nl-bak-groep1_uitbreiding-0024,bakken,,,"Kijk, dit is bakken.",Groep 1 Uitbreiding,toddler,🍳,audio/dutch_bak/groep1_uitbreiding/0024.mp3
+nl-bak-groep1_uitbreiding-0025,bakker,,,"Kijk, dit is bakker.",Groep 1 Uitbreiding,toddler,🛒,audio/dutch_bak/groep1_uitbreiding/0025.mp3
+nl-bak-groep1_uitbreiding-0026,balk,,,"Kijk, dit is balk.",Groep 1 Uitbreiding,toddler,⚽,audio/dutch_bak/groep1_uitbreiding/0026.mp3
+nl-bak-groep1_uitbreiding-0027,ballon,,,"Kijk, dit is ballon.",Groep 1 Uitbreiding,toddler,🎂,audio/dutch_bak/groep1_uitbreiding/0027.mp3
+nl-bak-groep1_uitbreiding-0028,band (auto,,,"Kijk, dit is band (auto.",Groep 1 Uitbreiding,toddler,,audio/dutch_bak/groep1_uitbreiding/0028.mp3
+nl-bak-groep1_uitbreiding-0029,fiets),,,"Kijk, dit is fiets).",Groep 1 Uitbreiding,toddler,,audio/dutch_bak/groep1_uitbreiding/0029.mp3
+nl-bak-groep1_uitbreiding-0030,bedankt!,,,"Kijk, dit is bedankt!.",Groep 1 Uitbreiding,toddler,🎂,audio/dutch_bak/groep1_uitbreiding/0030.mp3
+nl-bak-groep1_uitbreiding-0031,behangen,,,"Kijk, dit is behangen.",Groep 1 Uitbreiding,toddler,🧹,audio/dutch_bak/groep1_uitbreiding/0031.mp3
+nl-bak-groep1_uitbreiding-0032,bekeuren,,,"Kijk, dit is bekeuren.",Groep 1 Uitbreiding,toddler,🚦,audio/dutch_bak/groep1_uitbreiding/0032.mp3
+nl-bak-groep1_uitbreiding-0033,bekeuring,,,"Kijk, dit is bekeuring.",Groep 1 Uitbreiding,toddler,🚦,audio/dutch_bak/groep1_uitbreiding/0033.mp3
+nl-bak-groep1_uitbreiding-0034,bekijken,,,"Kijk, dit is bekijken.",Groep 1 Uitbreiding,toddler,🏃,audio/dutch_bak/groep1_uitbreiding/0034.mp3
+nl-bak-groep1_uitbreiding-0035,beter (hersteld),,,"Kijk, dit is beter.",Groep 1 Uitbreiding,toddler,🤒,audio/dutch_bak/groep1_uitbreiding/0035.mp3
+nl-bak-groep1_uitbreiding-0036,bezem,,,"Kijk, dit is bezem.",Groep 1 Uitbreiding,toddler,🏠,audio/dutch_bak/groep1_uitbreiding/0036.mp3
+nl-bak-groep1_uitbreiding-0037,bezemsteel,,,"Kijk, dit is bezemsteel.",Groep 1 Uitbreiding,toddler,🧚,audio/dutch_bak/groep1_uitbreiding/0037.mp3
+nl-bak-groep1_uitbreiding-0038,biefstuk,,,"Kijk, dit is biefstuk.",Groep 1 Uitbreiding,toddler,🍽️,audio/dutch_bak/groep1_uitbreiding/0038.mp3
+nl-bak-groep1_uitbreiding-0039,bier,,,"Kijk, dit is bier.",Groep 1 Uitbreiding,toddler,🥤,audio/dutch_bak/groep1_uitbreiding/0039.mp3
+nl-bak-groep1_uitbreiding-0040,big,,,"Kijk, dit is big.",Groep 1 Uitbreiding,toddler,🚜,audio/dutch_bak/groep1_uitbreiding/0040.mp3
+nl-bak-groep1_uitbreiding-0041,bikini,,,"Kijk, dit is bikini.",Groep 1 Uitbreiding,toddler,⚽,audio/dutch_bak/groep1_uitbreiding/0041.mp3
+nl-bak-groep1_uitbreiding-0042,blik (doos),,,"Kijk, dit is blik.",Groep 1 Uitbreiding,toddler,✂️,audio/dutch_bak/groep1_uitbreiding/0042.mp3
+nl-bak-groep1_uitbreiding-0043,bloeien,,,"Kijk, dit is bloeien.",Groep 1 Uitbreiding,toddler,,audio/dutch_bak/groep1_uitbreiding/0043.mp3
+nl-bak-groep1_uitbreiding-0044,blouse,,,"Kijk, dit is blouse.",Groep 1 Uitbreiding,toddler,,audio/dutch_bak/groep1_uitbreiding/0044.mp3
+nl-bak-groep1_uitbreiding-0045,boekenkast,,,"Kijk, dit is boekenkast.",Groep 1 Uitbreiding,toddler,🏠,audio/dutch_bak/groep1_uitbreiding/0045.mp3
+nl-bak-groep1_uitbreiding-0046,boekenrek,,,"Kijk, dit is boekenrek.",Groep 1 Uitbreiding,toddler,,audio/dutch_bak/groep1_uitbreiding/0046.mp3
+nl-bak-groep1_uitbreiding-0047,boerin,,,"Kijk, dit is boerin.",Groep 1 Uitbreiding,toddler,🚜,audio/dutch_bak/groep1_uitbreiding/0047.mp3
+nl-bak-groep1_uitbreiding-0048,bok (dier),,,"Kijk, dit is bok.",Groep 1 Uitbreiding,toddler,🚜,audio/dutch_bak/groep1_uitbreiding/0048.mp3
+nl-bak-groep1_uitbreiding-0049,boodschappenkar,,,"Kijk, dit is boodschappenkar.",Groep 1 Uitbreiding,toddler,🛒,audio/dutch_bak/groep1_uitbreiding/0049.mp3
+nl-bak-groep1_uitbreiding-0050,boodschappentas,,,"Kijk, dit is boodschappentas.",Groep 1 Uitbreiding,toddler,🛒,audio/dutch_bak/groep1_uitbreiding/0050.mp3
+nl-bak-groep1_uitbreiding-0051,boon,,,"Kijk, dit is boon.",Groep 1 Uitbreiding,toddler,🍽️,audio/dutch_bak/groep1_uitbreiding/0051.mp3
+nl-bak-groep1_uitbreiding-0052,borst,,,"Kijk, dit is borst.",Groep 1 Uitbreiding,toddler,🧍,audio/dutch_bak/groep1_uitbreiding/0052.mp3
+nl-bak-groep1_uitbreiding-0053,borstel,,,"Kijk, dit is borstel.",Groep 1 Uitbreiding,toddler,🧼,audio/dutch_bak/groep1_uitbreiding/0053.mp3
+nl-bak-groep1_uitbreiding-0054,bos (bloemen),,,"Kijk, dit is bos.",Groep 1 Uitbreiding,toddler,🚜,audio/dutch_bak/groep1_uitbreiding/0054.mp3
+nl-bak-groep1_uitbreiding-0055,bot,,,"Kijk, dit is bot.",Groep 1 Uitbreiding,toddler,🧍,audio/dutch_bak/groep1_uitbreiding/0055.mp3
+nl-bak-groep1_uitbreiding-0056,botsing,,,"Kijk, dit is botsing.",Groep 1 Uitbreiding,toddler,⚽,audio/dutch_bak/groep1_uitbreiding/0056.mp3
+nl-bak-groep1_uitbreiding-0057,bovenin,,,"Kijk, dit is bovenin.",Groep 1 Uitbreiding,toddler,🌌,audio/dutch_bak/groep1_uitbreiding/0057.mp3
+nl-bak-groep1_uitbreiding-0058,branden,,,"Kijk, dit is branden.",Groep 1 Uitbreiding,toddler,🎂,audio/dutch_bak/groep1_uitbreiding/0058.mp3
+nl-bak-groep1_uitbreiding-0059,breekbaar,,,"Kijk, dit is breekbaar.",Groep 1 Uitbreiding,toddler,🧸,audio/dutch_bak/groep1_uitbreiding/0059.mp3
+nl-bak-groep1_uitbreiding-0060,brievenbus,,,"Kijk, dit is brievenbus.",Groep 1 Uitbreiding,toddler,🏠,audio/dutch_bak/groep1_uitbreiding/0060.mp3
+nl-bak-groep1_uitbreiding-0061,broekspijp,,,"Kijk, dit is broekspijp.",Groep 1 Uitbreiding,toddler,👕,audio/dutch_bak/groep1_uitbreiding/0061.mp3
+nl-bak-groep1_uitbreiding-0062,brommer,,,"Kijk, dit is brommer.",Groep 1 Uitbreiding,toddler,🚦,audio/dutch_bak/groep1_uitbreiding/0062.mp3
+nl-bak-groep1_uitbreiding-0063,brug,,,"Kijk, dit is brug.",Groep 1 Uitbreiding,toddler,🧸,audio/dutch_bak/groep1_uitbreiding/0063.mp3
+nl-bak-groep1_uitbreiding-0064,buitenland,,,"Kijk, dit is buitenland.",Groep 1 Uitbreiding,toddler,✈️,audio/dutch_bak/groep1_uitbreiding/0064.mp3
+nl-bak-groep1_uitbreiding-0065,buren,,,"Kijk, dit is buren.",Groep 1 Uitbreiding,toddler,🏘️,audio/dutch_bak/groep1_uitbreiding/0065.mp3
+nl-bak-groep1_uitbreiding-0066,bushalte,,,"Kijk, dit is bushalte.",Groep 1 Uitbreiding,toddler,🚦,audio/dutch_bak/groep1_uitbreiding/0066.mp3
+nl-bak-groep1_uitbreiding-0067,buurjongen,,,"Kijk, dit is buurjongen.",Groep 1 Uitbreiding,toddler,🏘️,audio/dutch_bak/groep1_uitbreiding/0067.mp3
+nl-bak-groep1_uitbreiding-0068,buurman,,,"Kijk, dit is buurman.",Groep 1 Uitbreiding,toddler,🏘️,audio/dutch_bak/groep1_uitbreiding/0068.mp3
+nl-bak-groep1_uitbreiding-0069,buurmeisje,,,"Kijk, dit is buurmeisje.",Groep 1 Uitbreiding,toddler,🏘️,audio/dutch_bak/groep1_uitbreiding/0069.mp3
+nl-bak-groep1_uitbreiding-0070,buurvrouw,,,"Kijk, dit is buurvrouw.",Groep 1 Uitbreiding,toddler,🏘️,audio/dutch_bak/groep1_uitbreiding/0070.mp3
+nl-bak-groep1_uitbreiding-0071,cake,,,"Kijk, dit is cake.",Groep 1 Uitbreiding,toddler,🍬,audio/dutch_bak/groep1_uitbreiding/0071.mp3
+nl-bak-groep1_uitbreiding-0072,cavia,,,"Kijk, dit is cavia.",Groep 1 Uitbreiding,toddler,🐾,audio/dutch_bak/groep1_uitbreiding/0072.mp3
+nl-bak-groep1_uitbreiding-0073,cd,,,"Kijk, dit is cd.",Groep 1 Uitbreiding,toddler,,audio/dutch_bak/groep1_uitbreiding/0073.mp3
+nl-bak-groep1_uitbreiding-0074,dvd,,,"Kijk, dit is dvd.",Groep 1 Uitbreiding,toddler,,audio/dutch_bak/groep1_uitbreiding/0074.mp3
+nl-bak-groep1_uitbreiding-0075,circustent,,,"Kijk, dit is circustent.",Groep 1 Uitbreiding,toddler,🎡,audio/dutch_bak/groep1_uitbreiding/0075.mp3
+nl-bak-groep1_uitbreiding-0076,citroen,,,"Kijk, dit is citroen.",Groep 1 Uitbreiding,toddler,🍎,audio/dutch_bak/groep1_uitbreiding/0076.mp3
+nl-bak-groep1_uitbreiding-0077,clownsneus,,,"Kijk, dit is clownsneus.",Groep 1 Uitbreiding,toddler,🎡,audio/dutch_bak/groep1_uitbreiding/0077.mp3
+nl-bak-groep1_uitbreiding-0078,cola,,,"Kijk, dit is cola.",Groep 1 Uitbreiding,toddler,🥤,audio/dutch_bak/groep1_uitbreiding/0078.mp3
+nl-bak-groep1_uitbreiding-0079,daarvoor,,,"Kijk, dit is daarvoor.",Groep 1 Uitbreiding,toddler,🕒,audio/dutch_bak/groep1_uitbreiding/0079.mp3
+nl-bak-groep1_uitbreiding-0080,deftig,,,"Kijk, dit is deftig.",Groep 1 Uitbreiding,toddler,❤️,audio/dutch_bak/groep1_uitbreiding/0080.mp3
+nl-bak-groep1_uitbreiding-0081,dekbed,,,"Kijk, dit is dekbed.",Groep 1 Uitbreiding,toddler,🏠,audio/dutch_bak/groep1_uitbreiding/0081.mp3
+nl-bak-groep1_uitbreiding-0082,dennenappel,,,"Kijk, dit is dennenappel.",Groep 1 Uitbreiding,toddler,🌦️,audio/dutch_bak/groep1_uitbreiding/0082.mp3
+nl-bak-groep1_uitbreiding-0083,dennenboom,,,"Kijk, dit is dennenboom.",Groep 1 Uitbreiding,toddler,🌦️,audio/dutch_bak/groep1_uitbreiding/0083.mp3
+nl-bak-groep1_uitbreiding-0084,derde,,,"Kijk, dit is derde.",Groep 1 Uitbreiding,toddler,🔢,audio/dutch_bak/groep1_uitbreiding/0084.mp3
+nl-bak-groep1_uitbreiding-0085,dichtdoen,,,"Kijk, dit is dichtdoen.",Groep 1 Uitbreiding,toddler,👕,audio/dutch_bak/groep1_uitbreiding/0085.mp3
+nl-bak-groep1_uitbreiding-0086,dichtmaken,,,"Kijk, dit is dichtmaken.",Groep 1 Uitbreiding,toddler,✂️,audio/dutch_bak/groep1_uitbreiding/0086.mp3
+nl-bak-groep1_uitbreiding-0087,dief,,,"Kijk, dit is dief.",Groep 1 Uitbreiding,toddler,🧚,audio/dutch_bak/groep1_uitbreiding/0087.mp3
+nl-bak-groep1_uitbreiding-0088,directeur,,,"Kijk, dit is directeur.",Groep 1 Uitbreiding,toddler,🧚,audio/dutch_bak/groep1_uitbreiding/0088.mp3
+nl-bak-groep1_uitbreiding-0089,doen alsof,,,"Kijk, dit is doen alsof.",Groep 1 Uitbreiding,toddler,🧚,audio/dutch_bak/groep1_uitbreiding/0089.mp3
+nl-bak-groep1_uitbreiding-0090,dokterstas,,,"Kijk, dit is dokterstas.",Groep 1 Uitbreiding,toddler,🤒,audio/dutch_bak/groep1_uitbreiding/0090.mp3
+nl-bak-groep1_uitbreiding-0091,dom,,,"Kijk, dit is dom.",Groep 1 Uitbreiding,toddler,🤝,audio/dutch_bak/groep1_uitbreiding/0091.mp3
+nl-bak-groep1_uitbreiding-0092,douchen,,,"Kijk, dit is douchen.",Groep 1 Uitbreiding,toddler,🧼,audio/dutch_bak/groep1_uitbreiding/0092.mp3
+nl-bak-groep1_uitbreiding-0093,draaimolen,,,"Kijk, dit is draaimolen.",Groep 1 Uitbreiding,toddler,⚽,audio/dutch_bak/groep1_uitbreiding/0093.mp3
+nl-bak-groep1_uitbreiding-0094,draak,,,"Kijk, dit is draak.",Groep 1 Uitbreiding,toddler,🧚,audio/dutch_bak/groep1_uitbreiding/0094.mp3
+nl-bak-groep1_uitbreiding-0095,drankje,,,"Kijk, dit is drankje.",Groep 1 Uitbreiding,toddler,,audio/dutch_bak/groep1_uitbreiding/0095.mp3
+nl-bak-groep1_uitbreiding-0096,draven,,,"Kijk, dit is draven.",Groep 1 Uitbreiding,toddler,🚜,audio/dutch_bak/groep1_uitbreiding/0096.mp3
+nl-bak-groep1_uitbreiding-0097,drijven,,,"Kijk, dit is drijven.",Groep 1 Uitbreiding,toddler,💧,audio/dutch_bak/groep1_uitbreiding/0097.mp3
+nl-bak-groep1_uitbreiding-0098,droogmaken,,,"Kijk, dit is droogmaken.",Groep 1 Uitbreiding,toddler,✂️,audio/dutch_bak/groep1_uitbreiding/0098.mp3
+nl-bak-groep1_uitbreiding-0099,druif,,,"Kijk, dit is druif.",Groep 1 Uitbreiding,toddler,🍎,audio/dutch_bak/groep1_uitbreiding/0099.mp3
+nl-bak-groep1_uitbreiding-0100,druppel,,,"Kijk, dit is druppel.",Groep 1 Uitbreiding,toddler,💧,audio/dutch_bak/groep1_uitbreiding/0100.mp3
+nl-bak-groep1_uitbreiding-0101,dwarrelen,,,"Kijk, dit is dwarrelen.",Groep 1 Uitbreiding,toddler,🌦️,audio/dutch_bak/groep1_uitbreiding/0101.mp3
+nl-bak-groep1_uitbreiding-0102,dwerg,,,"Kijk, dit is dwerg.",Groep 1 Uitbreiding,toddler,🧚,audio/dutch_bak/groep1_uitbreiding/0102.mp3
+nl-bak-groep1_uitbreiding-0103,eekhoorn,,,"Kijk, dit is eekhoorn.",Groep 1 Uitbreiding,toddler,🚜,audio/dutch_bak/groep1_uitbreiding/0103.mp3
+nl-bak-groep1_uitbreiding-0104,een voor een,,,"Kijk, dit is een voor een.",Groep 1 Uitbreiding,toddler,🤝,audio/dutch_bak/groep1_uitbreiding/0104.mp3
+nl-bak-groep1_uitbreiding-0105,egel,,,"Kijk, dit is egel.",Groep 1 Uitbreiding,toddler,🌳,audio/dutch_bak/groep1_uitbreiding/0105.mp3
+nl-bak-groep1_uitbreiding-0106,eikel,,,"Kijk, dit is eikel.",Groep 1 Uitbreiding,toddler,🌦️,audio/dutch_bak/groep1_uitbreiding/0106.mp3
+nl-bak-groep1_uitbreiding-0107,elleboog,,,"Kijk, dit is elleboog.",Groep 1 Uitbreiding,toddler,🧍,audio/dutch_bak/groep1_uitbreiding/0107.mp3
+nl-bak-groep1_uitbreiding-0108,engel,,,"Kijk, dit is engel.",Groep 1 Uitbreiding,toddler,🎄,audio/dutch_bak/groep1_uitbreiding/0108.mp3
+nl-bak-groep1_uitbreiding-0109,erbij horen,,,"Kijk, dit is erbij horen.",Groep 1 Uitbreiding,toddler,🤝,audio/dutch_bak/groep1_uitbreiding/0109.mp3
+nl-bak-groep1_uitbreiding-0110,erbij kunnen,,,"Kijk, dit is erbij kunnen.",Groep 1 Uitbreiding,toddler,🌌,audio/dutch_bak/groep1_uitbreiding/0110.mp3
+nl-bak-groep1_uitbreiding-0111,eten maken,,,"Kijk, dit is eten maken.",Groep 1 Uitbreiding,toddler,🍳,audio/dutch_bak/groep1_uitbreiding/0111.mp3
+nl-bak-groep1_uitbreiding-0112,ezel,,,"Kijk, dit is ezel.",Groep 1 Uitbreiding,toddler,🚜,audio/dutch_bak/groep1_uitbreiding/0112.mp3
+nl-bak-groep1_uitbreiding-0113,fee,,,"Kijk, dit is fee.",Groep 1 Uitbreiding,toddler,🧚,audio/dutch_bak/groep1_uitbreiding/0113.mp3
+nl-bak-groep1_uitbreiding-0114,feesthoed,,,"Kijk, dit is feesthoed.",Groep 1 Uitbreiding,toddler,🎂,audio/dutch_bak/groep1_uitbreiding/0114.mp3
+nl-bak-groep1_uitbreiding-0115,fietspad,,,"Kijk, dit is fietspad.",Groep 1 Uitbreiding,toddler,🚦,audio/dutch_bak/groep1_uitbreiding/0115.mp3
+nl-bak-groep1_uitbreiding-0116,fietspomp,,,"Kijk, dit is fietspomp.",Groep 1 Uitbreiding,toddler,⚽,audio/dutch_bak/groep1_uitbreiding/0116.mp3
+nl-bak-groep1_uitbreiding-0117,flat,,,"Kijk, dit is flat.",Groep 1 Uitbreiding,toddler,🏠,audio/dutch_bak/groep1_uitbreiding/0117.mp3
+nl-bak-groep1_uitbreiding-0118,flauw,,,"Kijk, dit is flauw.",Groep 1 Uitbreiding,toddler,🤝,audio/dutch_bak/groep1_uitbreiding/0118.mp3
+nl-bak-groep1_uitbreiding-0119,fornuis,,,"Kijk, dit is fornuis.",Groep 1 Uitbreiding,toddler,,audio/dutch_bak/groep1_uitbreiding/0119.mp3
+nl-bak-groep1_uitbreiding-0120,framboos,,,"Kijk, dit is framboos.",Groep 1 Uitbreiding,toddler,🍎,audio/dutch_bak/groep1_uitbreiding/0120.mp3
+nl-bak-groep1_uitbreiding-0121,fruit,,,"Kijk, dit is fruit.",Groep 1 Uitbreiding,toddler,,audio/dutch_bak/groep1_uitbreiding/0121.mp3
+nl-bak-groep1_uitbreiding-0122,gans,,,"Kijk, dit is gans.",Groep 1 Uitbreiding,toddler,🌳,audio/dutch_bak/groep1_uitbreiding/0122.mp3
+nl-bak-groep1_uitbreiding-0123,geboren,,,"Kijk, dit is geboren.",Groep 1 Uitbreiding,toddler,🎄,audio/dutch_bak/groep1_uitbreiding/0123.mp3
+nl-bak-groep1_uitbreiding-0124,gehakt,,,"Kijk, dit is gehakt.",Groep 1 Uitbreiding,toddler,🍽️,audio/dutch_bak/groep1_uitbreiding/0124.mp3
+nl-bak-groep1_uitbreiding-0125,geluk hebben,,,"Kijk, dit is geluk hebben.",Groep 1 Uitbreiding,toddler,❤️,audio/dutch_bak/groep1_uitbreiding/0125.mp3
+nl-bak-groep1_uitbreiding-0126,gevaar,,,"Kijk, dit is gevaar.",Groep 1 Uitbreiding,toddler,🚦,audio/dutch_bak/groep1_uitbreiding/0126.mp3
+nl-bak-groep1_uitbreiding-0127,gevangenis,,,"Kijk, dit is gevangenis.",Groep 1 Uitbreiding,toddler,🧚,audio/dutch_bak/groep1_uitbreiding/0127.mp3
+nl-bak-groep1_uitbreiding-0128,gezond,,,"Kijk, dit is gezond.",Groep 1 Uitbreiding,toddler,🤒,audio/dutch_bak/groep1_uitbreiding/0128.mp3
+nl-bak-groep1_uitbreiding-0129,giechelen,,,"Kijk, dit is giechelen.",Groep 1 Uitbreiding,toddler,🤝,audio/dutch_bak/groep1_uitbreiding/0129.mp3
+nl-bak-groep1_uitbreiding-0130,gieten,,,"Kijk, dit is gieten.",Groep 1 Uitbreiding,toddler,🏫,audio/dutch_bak/groep1_uitbreiding/0130.mp3
+nl-bak-groep1_uitbreiding-0131,gitaar,,,"Kijk, dit is gitaar.",Groep 1 Uitbreiding,toddler,🎵,audio/dutch_bak/groep1_uitbreiding/0131.mp3
+nl-bak-groep1_uitbreiding-0132,glad,,,"Kijk, dit is glad.",Groep 1 Uitbreiding,toddler,👀,audio/dutch_bak/groep1_uitbreiding/0132.mp3
+nl-bak-groep1_uitbreiding-0133,glimmen,,,"Kijk, dit is glimmen.",Groep 1 Uitbreiding,toddler,✂️,audio/dutch_bak/groep1_uitbreiding/0133.mp3
+nl-bak-groep1_uitbreiding-0134,gloeiend,,,"Kijk, dit is gloeiend.",Groep 1 Uitbreiding,toddler,🧼,audio/dutch_bak/groep1_uitbreiding/0134.mp3
+nl-bak-groep1_uitbreiding-0135,goedemiddag,,,"Kijk, dit is goedemiddag.",Groep 1 Uitbreiding,toddler,👋,audio/dutch_bak/groep1_uitbreiding/0135.mp3
+nl-bak-groep1_uitbreiding-0136,goedemorgen,,,"Kijk, dit is goedemorgen.",Groep 1 Uitbreiding,toddler,👋,audio/dutch_bak/groep1_uitbreiding/0136.mp3
+nl-bak-groep1_uitbreiding-0137,goedmaken,,,"Kijk, dit is goedmaken.",Groep 1 Uitbreiding,toddler,🤝,audio/dutch_bak/groep1_uitbreiding/0137.mp3
+nl-bak-groep1_uitbreiding-0138,golf,,,"Kijk, dit is golf.",Groep 1 Uitbreiding,toddler,🌦️,audio/dutch_bak/groep1_uitbreiding/0138.mp3
+nl-bak-groep1_uitbreiding-0139,gordel,,,"Kijk, dit is gordel.",Groep 1 Uitbreiding,toddler,🚦,audio/dutch_bak/groep1_uitbreiding/0139.mp3
+nl-bak-groep1_uitbreiding-0140,graafmachine,,,"Kijk, dit is graafmachine.",Groep 1 Uitbreiding,toddler,🚦,audio/dutch_bak/groep1_uitbreiding/0140.mp3
+nl-bak-groep1_uitbreiding-0141,grasveld,,,"Kijk, dit is grasveld.",Groep 1 Uitbreiding,toddler,🌦️,audio/dutch_bak/groep1_uitbreiding/0141.mp3
+nl-bak-groep1_uitbreiding-0142,groente,,,"Kijk, dit is groente.",Groep 1 Uitbreiding,toddler,🍽️,audio/dutch_bak/groep1_uitbreiding/0142.mp3
+nl-bak-groep1_uitbreiding-0143,grond (aarde),,,"Kijk, dit is grond.",Groep 1 Uitbreiding,toddler,🌱,audio/dutch_bak/groep1_uitbreiding/0143.mp3
+nl-bak-groep1_uitbreiding-0144,grootmoeder,,,"Kijk, dit is grootmoeder.",Groep 1 Uitbreiding,toddler,👨‍👩‍👧‍👦,audio/dutch_bak/groep1_uitbreiding/0144.mp3
+nl-bak-groep1_uitbreiding-0145,grootvader,,,"Kijk, dit is grootvader.",Groep 1 Uitbreiding,toddler,👨‍👩‍👧‍👦,audio/dutch_bak/groep1_uitbreiding/0145.mp3
+nl-bak-groep1_uitbreiding-0146,grote mensen,,,"Kijk, dit is grote mensen.",Groep 1 Uitbreiding,toddler,👨‍👩‍👧‍👦,audio/dutch_bak/groep1_uitbreiding/0146.mp3
+nl-bak-groep1_uitbreiding-0147,gum,,,"Kijk, dit is gum.",Groep 1 Uitbreiding,toddler,🎨,audio/dutch_bak/groep1_uitbreiding/0147.mp3
+nl-bak-groep1_uitbreiding-0148,gym / gymnastiek,,,"Kijk, dit is gym / gymnastiek.",Groep 1 Uitbreiding,toddler,,audio/dutch_bak/groep1_uitbreiding/0148.mp3
+nl-bak-groep1_uitbreiding-0149,gymmen,,,"Kijk, dit is gymmen.",Groep 1 Uitbreiding,toddler,⚽,audio/dutch_bak/groep1_uitbreiding/0149.mp3
+nl-bak-groep1_uitbreiding-0150,gymspullen,,,"Kijk, dit is gymspullen.",Groep 1 Uitbreiding,toddler,⚽,audio/dutch_bak/groep1_uitbreiding/0150.mp3
+nl-bak-groep1_uitbreiding-0151,haas,,,"Kijk, dit is haas.",Groep 1 Uitbreiding,toddler,🌳,audio/dutch_bak/groep1_uitbreiding/0151.mp3
+nl-bak-groep1_uitbreiding-0152,hagelslag,,,"Kijk, dit is hagelslag.",Groep 1 Uitbreiding,toddler,🍽️,audio/dutch_bak/groep1_uitbreiding/0152.mp3
+nl-bak-groep1_uitbreiding-0153,hals,,,"Kijk, dit is hals.",Groep 1 Uitbreiding,toddler,🧍,audio/dutch_bak/groep1_uitbreiding/0153.mp3
+nl-bak-groep1_uitbreiding-0154,hand / handje geven,,,"Kijk, dit is hand / handje geven.",Groep 1 Uitbreiding,toddler,👋,audio/dutch_bak/groep1_uitbreiding/0154.mp3
+nl-bak-groep1_uitbreiding-0155,heks,,,"Kijk, dit is heks.",Groep 1 Uitbreiding,toddler,🧚,audio/dutch_bak/groep1_uitbreiding/0155.mp3
+nl-bak-groep1_uitbreiding-0156,herder,,,"Kijk, dit is herder.",Groep 1 Uitbreiding,toddler,🎄,audio/dutch_bak/groep1_uitbreiding/0156.mp3
+nl-bak-groep1_uitbreiding-0157,herrie,,,"Kijk, dit is herrie.",Groep 1 Uitbreiding,toddler,🎵,audio/dutch_bak/groep1_uitbreiding/0157.mp3
+nl-bak-groep1_uitbreiding-0158,het stormt,,,"Kijk, dit is het stormt.",Groep 1 Uitbreiding,toddler,,audio/dutch_bak/groep1_uitbreiding/0158.mp3
+nl-bak-groep1_uitbreiding-0159,honger,,,"Kijk, dit is honger.",Groep 1 Uitbreiding,toddler,🍽️,audio/dutch_bak/groep1_uitbreiding/0159.mp3
+nl-bak-groep1_uitbreiding-0160,hoofdpijn,,,"Kijk, dit is hoofdpijn.",Groep 1 Uitbreiding,toddler,🤒,audio/dutch_bak/groep1_uitbreiding/0160.mp3
+nl-bak-groep1_uitbreiding-0161,hooi,,,"Kijk, dit is hooi.",Groep 1 Uitbreiding,toddler,🚜,audio/dutch_bak/groep1_uitbreiding/0161.mp3
+nl-bak-groep1_uitbreiding-0162,huid,,,"Kijk, dit is huid.",Groep 1 Uitbreiding,toddler,🧍,audio/dutch_bak/groep1_uitbreiding/0162.mp3
+nl-bak-groep1_uitbreiding-0163,hulp / hulpje,,,"Kijk, dit is hulp / hulpje.",Groep 1 Uitbreiding,toddler,⭕,audio/dutch_bak/groep1_uitbreiding/0163.mp3
+nl-bak-groep1_uitbreiding-0164,huppelen,,,"Kijk, dit is huppelen.",Groep 1 Uitbreiding,toddler,⚽,audio/dutch_bak/groep1_uitbreiding/0164.mp3
+nl-bak-groep1_uitbreiding-0165,ijsbeer,,,"Kijk, dit is ijsbeer.",Groep 1 Uitbreiding,toddler,🦁,audio/dutch_bak/groep1_uitbreiding/0165.mp3
+nl-bak-groep1_uitbreiding-0166,ijzer,,,"Kijk, dit is ijzer.",Groep 1 Uitbreiding,toddler,✂️,audio/dutch_bak/groep1_uitbreiding/0166.mp3
+nl-bak-groep1_uitbreiding-0167,in ‘t echt,,,"Kijk, dit is in ‘t echt.",Groep 1 Uitbreiding,toddler,🧚,audio/dutch_bak/groep1_uitbreiding/0167.mp3
+nl-bak-groep1_uitbreiding-0168,in de buurt,,,"Kijk, dit is in de buurt.",Groep 1 Uitbreiding,toddler,🚦,audio/dutch_bak/groep1_uitbreiding/0168.mp3
+nl-bak-groep1_uitbreiding-0169,in je blootje,,,"Kijk, dit is in je blootje.",Groep 1 Uitbreiding,toddler,👕,audio/dutch_bak/groep1_uitbreiding/0169.mp3
+nl-bak-groep1_uitbreiding-0170,ineens,,,"Kijk, dit is ineens.",Groep 1 Uitbreiding,toddler,🕒,audio/dutch_bak/groep1_uitbreiding/0170.mp3
+nl-bak-groep1_uitbreiding-0171,inpakken,,,"Kijk, dit is inpakken.",Groep 1 Uitbreiding,toddler,🛒,audio/dutch_bak/groep1_uitbreiding/0171.mp3
+nl-bak-groep1_uitbreiding-0172,instappen,,,"Kijk, dit is instappen.",Groep 1 Uitbreiding,toddler,🚦,audio/dutch_bak/groep1_uitbreiding/0172.mp3
+nl-bak-groep1_uitbreiding-0173,jarige job,,,"Kijk, dit is jarige job.",Groep 1 Uitbreiding,toddler,🎂,audio/dutch_bak/groep1_uitbreiding/0173.mp3
+nl-bak-groep1_uitbreiding-0174,kaal,,,"Kijk, dit is kaal.",Groep 1 Uitbreiding,toddler,👕,audio/dutch_bak/groep1_uitbreiding/0174.mp3
+nl-bak-groep1_uitbreiding-0175,kaft,,,"Kijk, dit is kaft.",Groep 1 Uitbreiding,toddler,🧸,audio/dutch_bak/groep1_uitbreiding/0175.mp3
+nl-bak-groep1_uitbreiding-0176,kalender,,,"Kijk, dit is kalender.",Groep 1 Uitbreiding,toddler,🕒,audio/dutch_bak/groep1_uitbreiding/0176.mp3
+nl-bak-groep1_uitbreiding-0177,kalf,,,"Kijk, dit is kalf.",Groep 1 Uitbreiding,toddler,🚜,audio/dutch_bak/groep1_uitbreiding/0177.mp3
+nl-bak-groep1_uitbreiding-0178,kapster,,,"Kijk, dit is kapster.",Groep 1 Uitbreiding,toddler,,audio/dutch_bak/groep1_uitbreiding/0178.mp3
+nl-bak-groep1_uitbreiding-0179,kassa,,,"Kijk, dit is kassa.",Groep 1 Uitbreiding,toddler,🧸,audio/dutch_bak/groep1_uitbreiding/0179.mp3
+nl-bak-groep1_uitbreiding-0180,kastanje,,,"Kijk, dit is kastanje.",Groep 1 Uitbreiding,toddler,🌦️,audio/dutch_bak/groep1_uitbreiding/0180.mp3
+nl-bak-groep1_uitbreiding-0181,kasteel,,,"Kijk, dit is kasteel.",Groep 1 Uitbreiding,toddler,🧸,audio/dutch_bak/groep1_uitbreiding/0181.mp3
+nl-bak-groep1_uitbreiding-0182,kater,,,"Kijk, dit is kater.",Groep 1 Uitbreiding,toddler,🐾,audio/dutch_bak/groep1_uitbreiding/0182.mp3
+nl-bak-groep1_uitbreiding-0183,kauwen,,,"Kijk, dit is kauwen.",Groep 1 Uitbreiding,toddler,🍽️,audio/dutch_bak/groep1_uitbreiding/0183.mp3
+nl-bak-groep1_uitbreiding-0184,keelpijn,,,"Kijk, dit is keelpijn.",Groep 1 Uitbreiding,toddler,🤒,audio/dutch_bak/groep1_uitbreiding/0184.mp3
+nl-bak-groep1_uitbreiding-0185,kelder,,,"Kijk, dit is kelder.",Groep 1 Uitbreiding,toddler,🏠,audio/dutch_bak/groep1_uitbreiding/0185.mp3
+nl-bak-groep1_uitbreiding-0186,kers,,,"Kijk, dit is kers.",Groep 1 Uitbreiding,toddler,🍎,audio/dutch_bak/groep1_uitbreiding/0186.mp3
+nl-bak-groep1_uitbreiding-0187,kerstbal,,,"Kijk, dit is kerstbal.",Groep 1 Uitbreiding,toddler,🎄,audio/dutch_bak/groep1_uitbreiding/0187.mp3
+nl-bak-groep1_uitbreiding-0188,kerstboom,,,"Kijk, dit is kerstboom.",Groep 1 Uitbreiding,toddler,🎄,audio/dutch_bak/groep1_uitbreiding/0188.mp3
+nl-bak-groep1_uitbreiding-0189,kerstfeest,,,"Kijk, dit is kerstfeest.",Groep 1 Uitbreiding,toddler,🎄,audio/dutch_bak/groep1_uitbreiding/0189.mp3
+nl-bak-groep1_uitbreiding-0190,kerstklok,,,"Kijk, dit is kerstklok.",Groep 1 Uitbreiding,toddler,🎄,audio/dutch_bak/groep1_uitbreiding/0190.mp3
+nl-bak-groep1_uitbreiding-0191,kerstliedje,,,"Kijk, dit is kerstliedje.",Groep 1 Uitbreiding,toddler,🎄,audio/dutch_bak/groep1_uitbreiding/0191.mp3
+nl-bak-groep1_uitbreiding-0192,kerstman,,,"Kijk, dit is kerstman.",Groep 1 Uitbreiding,toddler,🎄,audio/dutch_bak/groep1_uitbreiding/0192.mp3
+nl-bak-groep1_uitbreiding-0193,Kerstmis,,,"Kijk, dit is Kerstmis.",Groep 1 Uitbreiding,toddler,🎄,audio/dutch_bak/groep1_uitbreiding/0193.mp3
+nl-bak-groep1_uitbreiding-0194,ketting rijgen,,,"Kijk, dit is ketting rijgen.",Groep 1 Uitbreiding,toddler,✂️,audio/dutch_bak/groep1_uitbreiding/0194.mp3
+nl-bak-groep1_uitbreiding-0195,kin,,,"Kijk, dit is kin.",Groep 1 Uitbreiding,toddler,🧍,audio/dutch_bak/groep1_uitbreiding/0195.mp3
+nl-bak-groep1_uitbreiding-0196,kinderboerderij,,,"Kijk, dit is kinderboerderij.",Groep 1 Uitbreiding,toddler,🚜,audio/dutch_bak/groep1_uitbreiding/0196.mp3
+nl-bak-groep1_uitbreiding-0197,kiwi,,,"Kijk, dit is kiwi.",Groep 1 Uitbreiding,toddler,🍎,audio/dutch_bak/groep1_uitbreiding/0197.mp3
+nl-bak-groep1_uitbreiding-0198,klaar-over,,,"Kijk, dit is klaar-over.",Groep 1 Uitbreiding,toddler,🚦,audio/dutch_bak/groep1_uitbreiding/0198.mp3
+nl-bak-groep1_uitbreiding-0199,kledingstuk,,,"Kijk, dit is kledingstuk.",Groep 1 Uitbreiding,toddler,👕,audio/dutch_bak/groep1_uitbreiding/0199.mp3
+nl-bak-groep1_uitbreiding-0200,kletsen,,,"Kijk, dit is kletsen.",Groep 1 Uitbreiding,toddler,💬,audio/dutch_bak/groep1_uitbreiding/0200.mp3
+nl-bak-groep1_uitbreiding-0201,kletsnat,,,"Kijk, dit is kletsnat.",Groep 1 Uitbreiding,toddler,🧼,audio/dutch_bak/groep1_uitbreiding/0201.mp3
+nl-bak-groep1_uitbreiding-0202,kleuter,,,"Kijk, dit is kleuter.",Groep 1 Uitbreiding,toddler,🏫,audio/dutch_bak/groep1_uitbreiding/0202.mp3
+nl-bak-groep1_uitbreiding-0203,klimrek,,,"Kijk, dit is klimrek.",Groep 1 Uitbreiding,toddler,⚽,audio/dutch_bak/groep1_uitbreiding/0203.mp3
+nl-bak-groep1_uitbreiding-0204,klittenband,,,"Kijk, dit is klittenband.",Groep 1 Uitbreiding,toddler,👕,audio/dutch_bak/groep1_uitbreiding/0204.mp3
+nl-bak-groep1_uitbreiding-0205,knikkeren,,,"Kijk, dit is knikkeren.",Groep 1 Uitbreiding,toddler,⚽,audio/dutch_bak/groep1_uitbreiding/0205.mp3
+nl-bak-groep1_uitbreiding-0206,knuffel,,,"Kijk, dit is knuffel.",Groep 1 Uitbreiding,toddler,🧸,audio/dutch_bak/groep1_uitbreiding/0206.mp3
+nl-bak-groep1_uitbreiding-0207,koekenpan,,,"Kijk, dit is koekenpan.",Groep 1 Uitbreiding,toddler,🍳,audio/dutch_bak/groep1_uitbreiding/0207.mp3
+nl-bak-groep1_uitbreiding-0208,kom (znw),,,"Kijk, dit is kom.",Groep 1 Uitbreiding,toddler,🍽️,audio/dutch_bak/groep1_uitbreiding/0208.mp3
+nl-bak-groep1_uitbreiding-0209,kooi,,,"Kijk, dit is kooi.",Groep 1 Uitbreiding,toddler,🐾,audio/dutch_bak/groep1_uitbreiding/0209.mp3
+nl-bak-groep1_uitbreiding-0210,kopje duikelen,,,"Kijk, dit is kopje duikelen.",Groep 1 Uitbreiding,toddler,,audio/dutch_bak/groep1_uitbreiding/0210.mp3
+nl-bak-groep1_uitbreiding-0211,krat,,,"Kijk, dit is krat.",Groep 1 Uitbreiding,toddler,🧸,audio/dutch_bak/groep1_uitbreiding/0211.mp3
+nl-bak-groep1_uitbreiding-0212,kribbe,,,"Kijk, dit is kribbe.",Groep 1 Uitbreiding,toddler,🎄,audio/dutch_bak/groep1_uitbreiding/0212.mp3
+nl-bak-groep1_uitbreiding-0213,kroket,,,"Kijk, dit is kroket.",Groep 1 Uitbreiding,toddler,🍽️,audio/dutch_bak/groep1_uitbreiding/0213.mp3
+nl-bak-groep1_uitbreiding-0214,kruispunt,,,"Kijk, dit is kruispunt.",Groep 1 Uitbreiding,toddler,🚦,audio/dutch_bak/groep1_uitbreiding/0214.mp3
+nl-bak-groep1_uitbreiding-0215,kruk,,,"Kijk, dit is kruk.",Groep 1 Uitbreiding,toddler,🏫,audio/dutch_bak/groep1_uitbreiding/0215.mp3
+nl-bak-groep1_uitbreiding-0216,kurk,,,"Kijk, dit is kurk.",Groep 1 Uitbreiding,toddler,✂️,audio/dutch_bak/groep1_uitbreiding/0216.mp3
+nl-bak-groep1_uitbreiding-0217,kwaken,,,"Kijk, dit is kwaken.",Groep 1 Uitbreiding,toddler,🌳,audio/dutch_bak/groep1_uitbreiding/0217.mp3
+nl-bak-groep1_uitbreiding-0218,kwijtraken,,,"Kijk, dit is kwijtraken.",Groep 1 Uitbreiding,toddler,🧸,audio/dutch_bak/groep1_uitbreiding/0218.mp3
+nl-bak-groep1_uitbreiding-0219,laken,,,"Kijk, dit is laken.",Groep 1 Uitbreiding,toddler,🏠,audio/dutch_bak/groep1_uitbreiding/0219.mp3
+nl-bak-groep1_uitbreiding-0220,lauw,,,"Kijk, dit is lauw.",Groep 1 Uitbreiding,toddler,,audio/dutch_bak/groep1_uitbreiding/0220.mp3
+nl-bak-groep1_uitbreiding-0221,legen,,,"Kijk, dit is legen.",Groep 1 Uitbreiding,toddler,⚽,audio/dutch_bak/groep1_uitbreiding/0221.mp3
+nl-bak-groep1_uitbreiding-0222,levend,,,"Kijk, dit is levend.",Groep 1 Uitbreiding,toddler,🤒,audio/dutch_bak/groep1_uitbreiding/0222.mp3
+nl-bak-groep1_uitbreiding-0223,licht,,,"Kijk, dit is licht.",Groep 1 Uitbreiding,toddler,🎨,audio/dutch_bak/groep1_uitbreiding/0223.mp3
+nl-bak-groep1_uitbreiding-0224,lichter,,,"Kijk, dit is lichter.",Groep 1 Uitbreiding,toddler,,audio/dutch_bak/groep1_uitbreiding/0224.mp3
+nl-bak-groep1_uitbreiding-0225,lichtst,,,"Kijk, dit is lichtst.",Groep 1 Uitbreiding,toddler,,audio/dutch_bak/groep1_uitbreiding/0225.mp3
+nl-bak-groep1_uitbreiding-0226,lieveheersbeestje,,,"Kijk, dit is lieveheersbeestje.",Groep 1 Uitbreiding,toddler,🐞,audio/dutch_bak/groep1_uitbreiding/0226.mp3
+nl-bak-groep1_uitbreiding-0227,lijf,,,"Kijk, dit is lijf.",Groep 1 Uitbreiding,toddler,🧍,audio/dutch_bak/groep1_uitbreiding/0227.mp3
+nl-bak-groep1_uitbreiding-0228,links,,,"Kijk, dit is links.",Groep 1 Uitbreiding,toddler,🧭,audio/dutch_bak/groep1_uitbreiding/0228.mp3
+nl-bak-groep1_uitbreiding-0229,lokaal,,,"Kijk, dit is lokaal.",Groep 1 Uitbreiding,toddler,🏫,audio/dutch_bak/groep1_uitbreiding/0229.mp3
+nl-bak-groep1_uitbreiding-0230,los,,,"Kijk, dit is los.",Groep 1 Uitbreiding,toddler,👕,audio/dutch_bak/groep1_uitbreiding/0230.mp3
+nl-bak-groep1_uitbreiding-0231,maat,,,"Kijk, dit is maat.",Groep 1 Uitbreiding,toddler,👕,audio/dutch_bak/groep1_uitbreiding/0231.mp3
+nl-bak-groep1_uitbreiding-0232,macaroni,,,"Kijk, dit is macaroni.",Groep 1 Uitbreiding,toddler,🍽️,audio/dutch_bak/groep1_uitbreiding/0232.mp3
+nl-bak-groep1_uitbreiding-0233,maillot,,,"Kijk, dit is maillot.",Groep 1 Uitbreiding,toddler,,audio/dutch_bak/groep1_uitbreiding/0233.mp3
+nl-bak-groep1_uitbreiding-0234,mandarijn,,,"Kijk, dit is mandarijn.",Groep 1 Uitbreiding,toddler,🍎,audio/dutch_bak/groep1_uitbreiding/0234.mp3
+nl-bak-groep1_uitbreiding-0235,markt,,,"Kijk, dit is markt.",Groep 1 Uitbreiding,toddler,🛒,audio/dutch_bak/groep1_uitbreiding/0235.mp3
+nl-bak-groep1_uitbreiding-0236,marmot,,,"Kijk, dit is marmot.",Groep 1 Uitbreiding,toddler,🐾,audio/dutch_bak/groep1_uitbreiding/0236.mp3
+nl-bak-groep1_uitbreiding-0237,masker,,,"Kijk, dit is masker.",Groep 1 Uitbreiding,toddler,🧚,audio/dutch_bak/groep1_uitbreiding/0237.mp3
+nl-bak-groep1_uitbreiding-0238,mayonaise,,,"Kijk, dit is mayonaise.",Groep 1 Uitbreiding,toddler,🍽️,audio/dutch_bak/groep1_uitbreiding/0238.mp3
+nl-bak-groep1_uitbreiding-0239,meehelpen,,,"Kijk, dit is meehelpen.",Groep 1 Uitbreiding,toddler,🤝,audio/dutch_bak/groep1_uitbreiding/0239.mp3
+nl-bak-groep1_uitbreiding-0240,meezingen,,,"Kijk, dit is meezingen.",Groep 1 Uitbreiding,toddler,🎵,audio/dutch_bak/groep1_uitbreiding/0240.mp3
+nl-bak-groep1_uitbreiding-0241,meel,,,"Kijk, dit is meel.",Groep 1 Uitbreiding,toddler,🍳,audio/dutch_bak/groep1_uitbreiding/0241.mp3
+nl-bak-groep1_uitbreiding-0242,meester,,,"Kijk, dit is meester.",Groep 1 Uitbreiding,toddler,🏫,audio/dutch_bak/groep1_uitbreiding/0242.mp3
+nl-bak-groep1_uitbreiding-0243,meloen,,,"Kijk, dit is meloen.",Groep 1 Uitbreiding,toddler,🍎,audio/dutch_bak/groep1_uitbreiding/0243.mp3
+nl-bak-groep1_uitbreiding-0244,mengen,,,"Kijk, dit is mengen.",Groep 1 Uitbreiding,toddler,🍳,audio/dutch_bak/groep1_uitbreiding/0244.mp3
+nl-bak-groep1_uitbreiding-0245,merel,,,"Kijk, dit is merel.",Groep 1 Uitbreiding,toddler,🌳,audio/dutch_bak/groep1_uitbreiding/0245.mp3
+nl-bak-groep1_uitbreiding-0246,meten,,,"Kijk, dit is meten.",Groep 1 Uitbreiding,toddler,📐,audio/dutch_bak/groep1_uitbreiding/0246.mp3
+nl-bak-groep1_uitbreiding-0247,metro,,,"Kijk, dit is metro.",Groep 1 Uitbreiding,toddler,🚦,audio/dutch_bak/groep1_uitbreiding/0247.mp3
+nl-bak-groep1_uitbreiding-0248,metselen,,,"Kijk, dit is metselen.",Groep 1 Uitbreiding,toddler,🧹,audio/dutch_bak/groep1_uitbreiding/0248.mp3
+nl-bak-groep1_uitbreiding-0249,miauwen,,,"Kijk, dit is miauwen.",Groep 1 Uitbreiding,toddler,🐾,audio/dutch_bak/groep1_uitbreiding/0249.mp3
+nl-bak-groep1_uitbreiding-0250,midden (znw),,,"Kijk, dit is midden.",Groep 1 Uitbreiding,toddler,🌌,audio/dutch_bak/groep1_uitbreiding/0250.mp3
+nl-bak-groep1_uitbreiding-0251,middenin,,,"Kijk, dit is middenin.",Groep 1 Uitbreiding,toddler,🌌,audio/dutch_bak/groep1_uitbreiding/0251.mp3
+nl-bak-groep1_uitbreiding-0252,mier,,,"Kijk, dit is mier.",Groep 1 Uitbreiding,toddler,🐞,audio/dutch_bak/groep1_uitbreiding/0252.mp3
+nl-bak-groep1_uitbreiding-0253,mijter,,,"Kijk, dit is mijter.",Groep 1 Uitbreiding,toddler,🎁,audio/dutch_bak/groep1_uitbreiding/0253.mp3
+nl-bak-groep1_uitbreiding-0254,misselijk,,,"Kijk, dit is misselijk.",Groep 1 Uitbreiding,toddler,🤒,audio/dutch_bak/groep1_uitbreiding/0254.mp3
+nl-bak-groep1_uitbreiding-0255,morsen,,,"Kijk, dit is morsen.",Groep 1 Uitbreiding,toddler,🥤,audio/dutch_bak/groep1_uitbreiding/0255.mp3
+nl-bak-groep1_uitbreiding-0256,mouw,,,"Kijk, dit is mouw.",Groep 1 Uitbreiding,toddler,👕,audio/dutch_bak/groep1_uitbreiding/0256.mp3
+nl-bak-groep1_uitbreiding-0257,mug,,,"Kijk, dit is mug.",Groep 1 Uitbreiding,toddler,🐞,audio/dutch_bak/groep1_uitbreiding/0257.mp3
+nl-bak-groep1_uitbreiding-0258,mus,,,"Kijk, dit is mus.",Groep 1 Uitbreiding,toddler,🌳,audio/dutch_bak/groep1_uitbreiding/0258.mp3
+nl-bak-groep1_uitbreiding-0259,naald,,,"Kijk, dit is naald.",Groep 1 Uitbreiding,toddler,✂️,audio/dutch_bak/groep1_uitbreiding/0259.mp3
+nl-bak-groep1_uitbreiding-0260,naar (vervelend),,,"Kijk, dit is naar.",Groep 1 Uitbreiding,toddler,❤️,audio/dutch_bak/groep1_uitbreiding/0260.mp3
+nl-bak-groep1_uitbreiding-0261,nadat,,,"Kijk, dit is nadat.",Groep 1 Uitbreiding,toddler,🕒,audio/dutch_bak/groep1_uitbreiding/0261.mp3
+nl-bak-groep1_uitbreiding-0262,neef,,,"Kijk, dit is neef.",Groep 1 Uitbreiding,toddler,👨‍👩‍👧‍👦,audio/dutch_bak/groep1_uitbreiding/0262.mp3
+nl-bak-groep1_uitbreiding-0263,nergens,,,"Kijk, dit is nergens.",Groep 1 Uitbreiding,toddler,🌌,audio/dutch_bak/groep1_uitbreiding/0263.mp3
+nl-bak-groep1_uitbreiding-0264,net (pas),,,"Kijk, dit is net.",Groep 1 Uitbreiding,toddler,🐾,audio/dutch_bak/groep1_uitbreiding/0264.mp3
+nl-bak-groep1_uitbreiding-0265,nicht,,,"Kijk, dit is nicht.",Groep 1 Uitbreiding,toddler,👨‍👩‍👧‍👦,audio/dutch_bak/groep1_uitbreiding/0265.mp3
+nl-bak-groep1_uitbreiding-0266,niezen,,,"Kijk, dit is niezen.",Groep 1 Uitbreiding,toddler,🤒,audio/dutch_bak/groep1_uitbreiding/0266.mp3
+nl-bak-groep1_uitbreiding-0267,normaal,,,"Kijk, dit is normaal.",Groep 1 Uitbreiding,toddler,❤️,audio/dutch_bak/groep1_uitbreiding/0267.mp3
+nl-bak-groep1_uitbreiding-0268,om beurten,,,"Kijk, dit is om beurten.",Groep 1 Uitbreiding,toddler,🤝,audio/dutch_bak/groep1_uitbreiding/0268.mp3
+nl-bak-groep1_uitbreiding-0269,omkiepen,,,"Kijk, dit is omkiepen.",Groep 1 Uitbreiding,toddler,⚽,audio/dutch_bak/groep1_uitbreiding/0269.mp3
+nl-bak-groep1_uitbreiding-0270,omlaag,,,"Kijk, dit is omlaag.",Groep 1 Uitbreiding,toddler,🌌,audio/dutch_bak/groep1_uitbreiding/0270.mp3
+nl-bak-groep1_uitbreiding-0271,omver,,,"Kijk, dit is omver.",Groep 1 Uitbreiding,toddler,🧸,audio/dutch_bak/groep1_uitbreiding/0271.mp3
+nl-bak-groep1_uitbreiding-0272,omwaaien,,,"Kijk, dit is omwaaien.",Groep 1 Uitbreiding,toddler,🌿,audio/dutch_bak/groep1_uitbreiding/0272.mp3
+nl-bak-groep1_uitbreiding-0273,onderaan,,,"Kijk, dit is onderaan.",Groep 1 Uitbreiding,toddler,🌌,audio/dutch_bak/groep1_uitbreiding/0273.mp3
+nl-bak-groep1_uitbreiding-0274,ondersteboven,,,"Kijk, dit is ondersteboven.",Groep 1 Uitbreiding,toddler,📐,audio/dutch_bak/groep1_uitbreiding/0274.mp3
+nl-bak-groep1_uitbreiding-0275,ondiep(e),,,"Kijk, dit is ondiep.",Groep 1 Uitbreiding,toddler,,audio/dutch_bak/groep1_uitbreiding/0275.mp3
+nl-bak-groep1_uitbreiding-0276,ongezellig,,,"Kijk, dit is ongezellig.",Groep 1 Uitbreiding,toddler,🤝,audio/dutch_bak/groep1_uitbreiding/0276.mp3
+nl-bak-groep1_uitbreiding-0277,onrustig,,,"Kijk, dit is onrustig.",Groep 1 Uitbreiding,toddler,❤️,audio/dutch_bak/groep1_uitbreiding/0277.mp3
+nl-bak-groep1_uitbreiding-0278,onvoorzichtig,,,"Kijk, dit is onvoorzichtig.",Groep 1 Uitbreiding,toddler,🧸,audio/dutch_bak/groep1_uitbreiding/0278.mp3
+nl-bak-groep1_uitbreiding-0279,oorbel,,,"Kijk, dit is oorbel.",Groep 1 Uitbreiding,toddler,👕,audio/dutch_bak/groep1_uitbreiding/0279.mp3
+nl-bak-groep1_uitbreiding-0280,op bezoek komen,,,"Kijk, dit is op bezoek komen.",Groep 1 Uitbreiding,toddler,👋,audio/dutch_bak/groep1_uitbreiding/0280.mp3
+nl-bak-groep1_uitbreiding-0281,op een rij,,,"Kijk, dit is op een rij.",Groep 1 Uitbreiding,toddler,⚽,audio/dutch_bak/groep1_uitbreiding/0281.mp3
+nl-bak-groep1_uitbreiding-0282,op je beurt wachten,,,"Kijk, dit is op je beurt wachten.",Groep 1 Uitbreiding,toddler,🤝,audio/dutch_bak/groep1_uitbreiding/0282.mp3
+nl-bak-groep1_uitbreiding-0283,op reis gaan,,,"Kijk, dit is op reis gaan.",Groep 1 Uitbreiding,toddler,,audio/dutch_bak/groep1_uitbreiding/0283.mp3
+nl-bak-groep1_uitbreiding-0284,opbergen,,,"Kijk, dit is opbergen.",Groep 1 Uitbreiding,toddler,🏫,audio/dutch_bak/groep1_uitbreiding/0284.mp3
+nl-bak-groep1_uitbreiding-0285,opendoen,,,"Kijk, dit is opendoen.",Groep 1 Uitbreiding,toddler,👋,audio/dutch_bak/groep1_uitbreiding/0285.mp3
+nl-bak-groep1_uitbreiding-0286,oplossen (probleem),,,"Kijk, dit is oplossen.",Groep 1 Uitbreiding,toddler,,audio/dutch_bak/groep1_uitbreiding/0286.mp3
+nl-bak-groep1_uitbreiding-0287,oppassen (uitkijken),,,"Kijk, dit is oppassen.",Groep 1 Uitbreiding,toddler,🧸,audio/dutch_bak/groep1_uitbreiding/0287.mp3
+nl-bak-groep1_uitbreiding-0288,oprapen,,,"Kijk, dit is oprapen.",Groep 1 Uitbreiding,toddler,🧸,audio/dutch_bak/groep1_uitbreiding/0288.mp3
+nl-bak-groep1_uitbreiding-0289,optillen,,,"Kijk, dit is optillen.",Groep 1 Uitbreiding,toddler,⚽,audio/dutch_bak/groep1_uitbreiding/0289.mp3
+nl-bak-groep1_uitbreiding-0290,oranje,,,"Kijk, dit is oranje.",Groep 1 Uitbreiding,toddler,🎨,audio/dutch_bak/groep1_uitbreiding/0290.mp3
+nl-bak-groep1_uitbreiding-0291,os,,,"Kijk, dit is os.",Groep 1 Uitbreiding,toddler,,audio/dutch_bak/groep1_uitbreiding/0291.mp3
+nl-bak-groep1_uitbreiding-0292,overkant,,,"Kijk, dit is overkant.",Groep 1 Uitbreiding,toddler,🚦,audio/dutch_bak/groep1_uitbreiding/0292.mp3
+nl-bak-groep1_uitbreiding-0293,oversteken,,,"Kijk, dit is oversteken.",Groep 1 Uitbreiding,toddler,🏠,audio/dutch_bak/groep1_uitbreiding/0293.mp3
+nl-bak-groep1_uitbreiding-0294,paar (schoenen),,,"Kijk, dit is paar.",Groep 1 Uitbreiding,toddler,👕,audio/dutch_bak/groep1_uitbreiding/0294.mp3
+nl-bak-groep1_uitbreiding-0295,paardebloem,,,"Kijk, dit is paardebloem.",Groep 1 Uitbreiding,toddler,🌦️,audio/dutch_bak/groep1_uitbreiding/0295.mp3
+nl-bak-groep1_uitbreiding-0296,papegaai,,,"Kijk, dit is papegaai.",Groep 1 Uitbreiding,toddler,🦁,audio/dutch_bak/groep1_uitbreiding/0296.mp3
+nl-bak-groep1_uitbreiding-0297,paraplu,,,"Kijk, dit is paraplu.",Groep 1 Uitbreiding,toddler,,audio/dutch_bak/groep1_uitbreiding/0297.mp3
+nl-bak-groep1_uitbreiding-0298,parkeerplaats,,,"Kijk, dit is parkeerplaats.",Groep 1 Uitbreiding,toddler,🚦,audio/dutch_bak/groep1_uitbreiding/0298.mp3
+nl-bak-groep1_uitbreiding-0299,parkeren,,,"Kijk, dit is parkeren.",Groep 1 Uitbreiding,toddler,🚦,audio/dutch_bak/groep1_uitbreiding/0299.mp3
+nl-bak-groep1_uitbreiding-0300,pas op!,,,"Kijk, dit is pas op!.",Groep 1 Uitbreiding,toddler,🧸,audio/dutch_bak/groep1_uitbreiding/0300.mp3
+nl-bak-groep1_uitbreiding-0301,pasgeboren,,,"Kijk, dit is pasgeboren.",Groep 1 Uitbreiding,toddler,🌦️,audio/dutch_bak/groep1_uitbreiding/0301.mp3
+nl-bak-groep1_uitbreiding-0302,pech hebben,,,"Kijk, dit is pech hebben.",Groep 1 Uitbreiding,toddler,❤️,audio/dutch_bak/groep1_uitbreiding/0302.mp3
+nl-bak-groep1_uitbreiding-0303,pepernoot,,,"Kijk, dit is pepernoot.",Groep 1 Uitbreiding,toddler,,audio/dutch_bak/groep1_uitbreiding/0303.mp3
+nl-bak-groep1_uitbreiding-0304,pesten,,,"Kijk, dit is pesten.",Groep 1 Uitbreiding,toddler,🤝,audio/dutch_bak/groep1_uitbreiding/0304.mp3
+nl-bak-groep1_uitbreiding-0305,pestkop,,,"Kijk, dit is pestkop.",Groep 1 Uitbreiding,toddler,🤝,audio/dutch_bak/groep1_uitbreiding/0305.mp3
+nl-bak-groep1_uitbreiding-0306,piano,,,"Kijk, dit is piano.",Groep 1 Uitbreiding,toddler,🎵,audio/dutch_bak/groep1_uitbreiding/0306.mp3
+nl-bak-groep1_uitbreiding-0307,Piet / Zwarte Piet,,,"Kijk, dit is Piet / Zwarte Piet.",Groep 1 Uitbreiding,toddler,🎁,audio/dutch_bak/groep1_uitbreiding/0307.mp3
+nl-bak-groep1_uitbreiding-0308,pijl,,,"Kijk, dit is pijl.",Groep 1 Uitbreiding,toddler,🚦,audio/dutch_bak/groep1_uitbreiding/0308.mp3
+nl-bak-groep1_uitbreiding-0309,pink,,,"Kijk, dit is pink.",Groep 1 Uitbreiding,toddler,🧍,audio/dutch_bak/groep1_uitbreiding/0309.mp3
+nl-bak-groep1_uitbreiding-0310,pistool,,,"Kijk, dit is pistool.",Groep 1 Uitbreiding,toddler,🧚,audio/dutch_bak/groep1_uitbreiding/0310.mp3
+nl-bak-groep1_uitbreiding-0311,pizza,,,"Kijk, dit is pizza.",Groep 1 Uitbreiding,toddler,🍽️,audio/dutch_bak/groep1_uitbreiding/0311.mp3
+nl-bak-groep1_uitbreiding-0312,plaatje,,,"Kijk, dit is plaatje.",Groep 1 Uitbreiding,toddler,🏃,audio/dutch_bak/groep1_uitbreiding/0312.mp3
+nl-bak-groep1_uitbreiding-0313,plakband,,,"Kijk, dit is plakband.",Groep 1 Uitbreiding,toddler,🎨,audio/dutch_bak/groep1_uitbreiding/0313.mp3
+nl-bak-groep1_uitbreiding-0314,plakboek,,,"Kijk, dit is plakboek.",Groep 1 Uitbreiding,toddler,🧸,audio/dutch_bak/groep1_uitbreiding/0314.mp3
+nl-bak-groep1_uitbreiding-0315,plakkertje,,,"Kijk, dit is plakkertje.",Groep 1 Uitbreiding,toddler,🧸,audio/dutch_bak/groep1_uitbreiding/0315.mp3
+nl-bak-groep1_uitbreiding-0316,plakplaatje,,,"Kijk, dit is plakplaatje.",Groep 1 Uitbreiding,toddler,,audio/dutch_bak/groep1_uitbreiding/0316.mp3
+nl-bak-groep1_uitbreiding-0317,plaksel,,,"Kijk, dit is plaksel.",Groep 1 Uitbreiding,toddler,✂️,audio/dutch_bak/groep1_uitbreiding/0317.mp3
+nl-bak-groep1_uitbreiding-0318,plakspullen,,,"Kijk, dit is plakspullen.",Groep 1 Uitbreiding,toddler,✂️,audio/dutch_bak/groep1_uitbreiding/0318.mp3
+nl-bak-groep1_uitbreiding-0319,plastic,,,"Kijk, dit is plastic.",Groep 1 Uitbreiding,toddler,🎨,audio/dutch_bak/groep1_uitbreiding/0319.mp3
+nl-bak-groep1_uitbreiding-0320,politieagent,,,"Kijk, dit is politieagent.",Groep 1 Uitbreiding,toddler,🧚,audio/dutch_bak/groep1_uitbreiding/0320.mp3
+nl-bak-groep1_uitbreiding-0321,politiebureau,,,"Kijk, dit is politiebureau.",Groep 1 Uitbreiding,toddler,🧚,audio/dutch_bak/groep1_uitbreiding/0321.mp3
+nl-bak-groep1_uitbreiding-0322,politiepet,,,"Kijk, dit is politiepet.",Groep 1 Uitbreiding,toddler,🧚,audio/dutch_bak/groep1_uitbreiding/0322.mp3
+nl-bak-groep1_uitbreiding-0323,politiewagen,,,"Kijk, dit is politiewagen.",Groep 1 Uitbreiding,toddler,🧚,audio/dutch_bak/groep1_uitbreiding/0323.mp3
+nl-bak-groep1_uitbreiding-0324,poppenhuis,,,"Kijk, dit is poppenhuis.",Groep 1 Uitbreiding,toddler,🧸,audio/dutch_bak/groep1_uitbreiding/0324.mp3
+nl-bak-groep1_uitbreiding-0325,poppenwagen,,,"Kijk, dit is poppenwagen.",Groep 1 Uitbreiding,toddler,🧸,audio/dutch_bak/groep1_uitbreiding/0325.mp3
+nl-bak-groep1_uitbreiding-0326,prins,,,"Kijk, dit is prins.",Groep 1 Uitbreiding,toddler,🧚,audio/dutch_bak/groep1_uitbreiding/0326.mp3
+nl-bak-groep1_uitbreiding-0327,prinses,,,"Kijk, dit is prinses.",Groep 1 Uitbreiding,toddler,🧚,audio/dutch_bak/groep1_uitbreiding/0327.mp3
+nl-bak-groep1_uitbreiding-0328,proeven,,,"Kijk, dit is proeven.",Groep 1 Uitbreiding,toddler,👀,audio/dutch_bak/groep1_uitbreiding/0328.mp3
+nl-bak-groep1_uitbreiding-0329,punt (stip),,,"Kijk, dit is punt.",Groep 1 Uitbreiding,toddler,🎨,audio/dutch_bak/groep1_uitbreiding/0329.mp3
+nl-bak-groep1_uitbreiding-0330,puntenslijper,,,"Kijk, dit is puntenslijper.",Groep 1 Uitbreiding,toddler,🎨,audio/dutch_bak/groep1_uitbreiding/0330.mp3
+nl-bak-groep1_uitbreiding-0331,raadsel,,,"Kijk, dit is raadsel.",Groep 1 Uitbreiding,toddler,💬,audio/dutch_bak/groep1_uitbreiding/0331.mp3
+nl-bak-groep1_uitbreiding-0332,raden,,,"Kijk, dit is raden.",Groep 1 Uitbreiding,toddler,💬,audio/dutch_bak/groep1_uitbreiding/0332.mp3
+nl-bak-groep1_uitbreiding-0333,ramen lappen,,,"Kijk, dit is ramen lappen.",Groep 1 Uitbreiding,toddler,,audio/dutch_bak/groep1_uitbreiding/0333.mp3
+nl-bak-groep1_uitbreiding-0334,rechtdoor,,,"Kijk, dit is rechtdoor.",Groep 1 Uitbreiding,toddler,🧭,audio/dutch_bak/groep1_uitbreiding/0334.mp3
+nl-bak-groep1_uitbreiding-0335,rechtop,,,"Kijk, dit is rechtop.",Groep 1 Uitbreiding,toddler,📖,audio/dutch_bak/groep1_uitbreiding/0335.mp3
+nl-bak-groep1_uitbreiding-0336,rechts,,,"Kijk, dit is rechts.",Groep 1 Uitbreiding,toddler,🧭,audio/dutch_bak/groep1_uitbreiding/0336.mp3
+nl-bak-groep1_uitbreiding-0337,regenjas,,,"Kijk, dit is regenjas.",Groep 1 Uitbreiding,toddler,👕,audio/dutch_bak/groep1_uitbreiding/0337.mp3
+nl-bak-groep1_uitbreiding-0338,reis,,,"Kijk, dit is reis.",Groep 1 Uitbreiding,toddler,✈️,audio/dutch_bak/groep1_uitbreiding/0338.mp3
+nl-bak-groep1_uitbreiding-0339,reizen,,,"Kijk, dit is reizen.",Groep 1 Uitbreiding,toddler,✈️,audio/dutch_bak/groep1_uitbreiding/0339.mp3
+nl-bak-groep1_uitbreiding-0340,rek,,,"Kijk, dit is rek.",Groep 1 Uitbreiding,toddler,👕,audio/dutch_bak/groep1_uitbreiding/0340.mp3
+nl-bak-groep1_uitbreiding-0341,reusachtig,,,"Kijk, dit is reusachtig.",Groep 1 Uitbreiding,toddler,🧚,audio/dutch_bak/groep1_uitbreiding/0341.mp3
+nl-bak-groep1_uitbreiding-0342,ridder,,,"Kijk, dit is ridder.",Groep 1 Uitbreiding,toddler,🧚,audio/dutch_bak/groep1_uitbreiding/0342.mp3
+nl-bak-groep1_uitbreiding-0343,rijbewijs,,,"Kijk, dit is rijbewijs.",Groep 1 Uitbreiding,toddler,🚦,audio/dutch_bak/groep1_uitbreiding/0343.mp3
+nl-bak-groep1_uitbreiding-0344,rijp,,,"Kijk, dit is rijp.",Groep 1 Uitbreiding,toddler,🍎,audio/dutch_bak/groep1_uitbreiding/0344.mp3
+nl-bak-groep1_uitbreiding-0345,ritssluiting,,,"Kijk, dit is ritssluiting.",Groep 1 Uitbreiding,toddler,👕,audio/dutch_bak/groep1_uitbreiding/0345.mp3
+nl-bak-groep1_uitbreiding-0346,rook,,,"Kijk, dit is rook.",Groep 1 Uitbreiding,toddler,🔥,audio/dutch_bak/groep1_uitbreiding/0346.mp3
+nl-bak-groep1_uitbreiding-0347,roos,,,"Kijk, dit is roos.",Groep 1 Uitbreiding,toddler,🌷,audio/dutch_bak/groep1_uitbreiding/0347.mp3
+nl-bak-groep1_uitbreiding-0348,rotten,,,"Kijk, dit is rotten.",Groep 1 Uitbreiding,toddler,🍎,audio/dutch_bak/groep1_uitbreiding/0348.mp3
+nl-bak-groep1_uitbreiding-0349,ruw,,,"Kijk, dit is ruw.",Groep 1 Uitbreiding,toddler,👀,audio/dutch_bak/groep1_uitbreiding/0349.mp3
+nl-bak-groep1_uitbreiding-0350,sandaal,,,"Kijk, dit is sandaal.",Groep 1 Uitbreiding,toddler,👕,audio/dutch_bak/groep1_uitbreiding/0350.mp3
+nl-bak-groep1_uitbreiding-0351,schaats,,,"Kijk, dit is schaats.",Groep 1 Uitbreiding,toddler,🌦️,audio/dutch_bak/groep1_uitbreiding/0351.mp3
+nl-bak-groep1_uitbreiding-0352,schaatsen,,,"Kijk, dit is schaatsen.",Groep 1 Uitbreiding,toddler,🌦️,audio/dutch_bak/groep1_uitbreiding/0352.mp3
+nl-bak-groep1_uitbreiding-0353,schap (supermarkt),,,"Kijk, dit is schap.",Groep 1 Uitbreiding,toddler,🛒,audio/dutch_bak/groep1_uitbreiding/0353.mp3
+nl-bak-groep1_uitbreiding-0354,schat (lief iemand),,,"Kijk, dit is schat.",Groep 1 Uitbreiding,toddler,🤝,audio/dutch_bak/groep1_uitbreiding/0354.mp3
+nl-bak-groep1_uitbreiding-0355,scheetje (windje),,,"Kijk, dit is scheetje.",Groep 1 Uitbreiding,toddler,,audio/dutch_bak/groep1_uitbreiding/0355.mp3
+nl-bak-groep1_uitbreiding-0356,schil,,,"Kijk, dit is schil.",Groep 1 Uitbreiding,toddler,🍎,audio/dutch_bak/groep1_uitbreiding/0356.mp3
+nl-bak-groep1_uitbreiding-0357,schildpad,,,"Kijk, dit is schildpad.",Groep 1 Uitbreiding,toddler,🦁,audio/dutch_bak/groep1_uitbreiding/0357.mp3
+nl-bak-groep1_uitbreiding-0358,schip,,,"Kijk, dit is schip.",Groep 1 Uitbreiding,toddler,✈️,audio/dutch_bak/groep1_uitbreiding/0358.mp3
+nl-bak-groep1_uitbreiding-0359,schoorsteen,,,"Kijk, dit is schoorsteen.",Groep 1 Uitbreiding,toddler,🏠,audio/dutch_bak/groep1_uitbreiding/0359.mp3
+nl-bak-groep1_uitbreiding-0360,schort,,,"Kijk, dit is schort.",Groep 1 Uitbreiding,toddler,🍳,audio/dutch_bak/groep1_uitbreiding/0360.mp3
+nl-bak-groep1_uitbreiding-0361,schouder,,,"Kijk, dit is schouder.",Groep 1 Uitbreiding,toddler,🧍,audio/dutch_bak/groep1_uitbreiding/0361.mp3
+nl-bak-groep1_uitbreiding-0362,schuim,,,"Kijk, dit is schuim.",Groep 1 Uitbreiding,toddler,🧼,audio/dutch_bak/groep1_uitbreiding/0362.mp3
+nl-bak-groep1_uitbreiding-0363,schuiven,,,"Kijk, dit is schuiven.",Groep 1 Uitbreiding,toddler,,audio/dutch_bak/groep1_uitbreiding/0363.mp3
+nl-bak-groep1_uitbreiding-0364,schuur,,,"Kijk, dit is schuur.",Groep 1 Uitbreiding,toddler,🏠,audio/dutch_bak/groep1_uitbreiding/0364.mp3
+nl-bak-groep1_uitbreiding-0365,scooter,,,"Kijk, dit is scooter.",Groep 1 Uitbreiding,toddler,🚦,audio/dutch_bak/groep1_uitbreiding/0365.mp3
+nl-bak-groep1_uitbreiding-0366,shampoo,,,"Kijk, dit is shampoo.",Groep 1 Uitbreiding,toddler,🧼,audio/dutch_bak/groep1_uitbreiding/0366.mp3
+nl-bak-groep1_uitbreiding-0367,sinas,,,"Kijk, dit is sinas.",Groep 1 Uitbreiding,toddler,🥤,audio/dutch_bak/groep1_uitbreiding/0367.mp3
+nl-bak-groep1_uitbreiding-0368,Sint / Sinterklaas,,,"Kijk, dit is Sint / Sinterklaas.",Groep 1 Uitbreiding,toddler,🎁,audio/dutch_bak/groep1_uitbreiding/0368.mp3
+nl-bak-groep1_uitbreiding-0369,sinterklaasfeest,,,"Kijk, dit is sinterklaasfeest.",Groep 1 Uitbreiding,toddler,🎁,audio/dutch_bak/groep1_uitbreiding/0369.mp3
+nl-bak-groep1_uitbreiding-0370,sinterklaasliedje,,,"Kijk, dit is sinterklaasliedje.",Groep 1 Uitbreiding,toddler,🎁,audio/dutch_bak/groep1_uitbreiding/0370.mp3
+nl-bak-groep1_uitbreiding-0371,slaapkamer,,,"Kijk, dit is slaapkamer.",Groep 1 Uitbreiding,toddler,🏠,audio/dutch_bak/groep1_uitbreiding/0371.mp3
+nl-bak-groep1_uitbreiding-0372,slager,,,"Kijk, dit is slager.",Groep 1 Uitbreiding,toddler,🛒,audio/dutch_bak/groep1_uitbreiding/0372.mp3
+nl-bak-groep1_uitbreiding-0373,slipper,,,"Kijk, dit is slipper.",Groep 1 Uitbreiding,toddler,👕,audio/dutch_bak/groep1_uitbreiding/0373.mp3
+nl-bak-groep1_uitbreiding-0374,slof,,,"Kijk, dit is slof.",Groep 1 Uitbreiding,toddler,👕,audio/dutch_bak/groep1_uitbreiding/0374.mp3
+nl-bak-groep1_uitbreiding-0375,sloffen,,,"Kijk, dit is sloffen.",Groep 1 Uitbreiding,toddler,⚽,audio/dutch_bak/groep1_uitbreiding/0375.mp3
+nl-bak-groep1_uitbreiding-0376,slordig,,,"Kijk, dit is slordig.",Groep 1 Uitbreiding,toddler,🧸,audio/dutch_bak/groep1_uitbreiding/0376.mp3
+nl-bak-groep1_uitbreiding-0377,slot,,,"Kijk, dit is slot.",Groep 1 Uitbreiding,toddler,🏠,audio/dutch_bak/groep1_uitbreiding/0377.mp3
+nl-bak-groep1_uitbreiding-0378,op slot,,,"Kijk, dit is op slot.",Groep 1 Uitbreiding,toddler,🏠,audio/dutch_bak/groep1_uitbreiding/0378.mp3
+nl-bak-groep1_uitbreiding-0379,sluipen,,,"Kijk, dit is sluipen.",Groep 1 Uitbreiding,toddler,⚽,audio/dutch_bak/groep1_uitbreiding/0379.mp3
+nl-bak-groep1_uitbreiding-0380,sluiting,,,"Kijk, dit is sluiting.",Groep 1 Uitbreiding,toddler,,audio/dutch_bak/groep1_uitbreiding/0380.mp3
+nl-bak-groep1_uitbreiding-0381,smelten,,,"Kijk, dit is smelten.",Groep 1 Uitbreiding,toddler,🌦️,audio/dutch_bak/groep1_uitbreiding/0381.mp3
+nl-bak-groep1_uitbreiding-0382,snavel,,,"Kijk, dit is snavel.",Groep 1 Uitbreiding,toddler,🐾,audio/dutch_bak/groep1_uitbreiding/0382.mp3
+nl-bak-groep1_uitbreiding-0383,sneeuwpop,,,"Kijk, dit is sneeuwpop.",Groep 1 Uitbreiding,toddler,🌦️,audio/dutch_bak/groep1_uitbreiding/0383.mp3
+nl-bak-groep1_uitbreiding-0384,snuit,,,"Kijk, dit is snuit.",Groep 1 Uitbreiding,toddler,🐾,audio/dutch_bak/groep1_uitbreiding/0384.mp3
+nl-bak-groep1_uitbreiding-0385,sop,,,"Kijk, dit is sop.",Groep 1 Uitbreiding,toddler,🧹,audio/dutch_bak/groep1_uitbreiding/0385.mp3
+nl-bak-groep1_uitbreiding-0386,spaghetti,,,"Kijk, dit is spaghetti.",Groep 1 Uitbreiding,toddler,🍽️,audio/dutch_bak/groep1_uitbreiding/0386.mp3
+nl-bak-groep1_uitbreiding-0387,spannend,,,"Kijk, dit is spannend.",Groep 1 Uitbreiding,toddler,⚽,audio/dutch_bak/groep1_uitbreiding/0387.mp3
+nl-bak-groep1_uitbreiding-0388,speeltuin,,,"Kijk, dit is speeltuin.",Groep 1 Uitbreiding,toddler,⚽,audio/dutch_bak/groep1_uitbreiding/0388.mp3
+nl-bak-groep1_uitbreiding-0389,spelletje,,,"Kijk, dit is spelletje.",Groep 1 Uitbreiding,toddler,⚽,audio/dutch_bak/groep1_uitbreiding/0389.mp3
+nl-bak-groep1_uitbreiding-0390,spetteren,,,"Kijk, dit is spetteren.",Groep 1 Uitbreiding,toddler,,audio/dutch_bak/groep1_uitbreiding/0390.mp3
+nl-bak-groep1_uitbreiding-0391,spijkerbroek,,,"Kijk, dit is spijkerbroek.",Groep 1 Uitbreiding,toddler,👕,audio/dutch_bak/groep1_uitbreiding/0391.mp3
+nl-bak-groep1_uitbreiding-0392,spinazie,,,"Kijk, dit is spinazie.",Groep 1 Uitbreiding,toddler,🍽️,audio/dutch_bak/groep1_uitbreiding/0392.mp3
+nl-bak-groep1_uitbreiding-0393,spons,,,"Kijk, dit is spons.",Groep 1 Uitbreiding,toddler,🧼,audio/dutch_bak/groep1_uitbreiding/0393.mp3
+nl-bak-groep1_uitbreiding-0394,spook,,,"Kijk, dit is spook.",Groep 1 Uitbreiding,toddler,🧚,audio/dutch_bak/groep1_uitbreiding/0394.mp3
+nl-bak-groep1_uitbreiding-0395,springtouw,,,"Kijk, dit is springtouw.",Groep 1 Uitbreiding,toddler,⚽,audio/dutch_bak/groep1_uitbreiding/0395.mp3
+nl-bak-groep1_uitbreiding-0396,sproeien,,,"Kijk, dit is sproeien.",Groep 1 Uitbreiding,toddler,💧,audio/dutch_bak/groep1_uitbreiding/0396.mp3
+nl-bak-groep1_uitbreiding-0397,spuiten,,,"Kijk, dit is spuiten.",Groep 1 Uitbreiding,toddler,🚒,audio/dutch_bak/groep1_uitbreiding/0397.mp3
+nl-bak-groep1_uitbreiding-0398,staart,,,"Kijk, dit is staart.",Groep 1 Uitbreiding,toddler,🐾,audio/dutch_bak/groep1_uitbreiding/0398.mp3
+nl-bak-groep1_uitbreiding-0399,staf,,,"Kijk, dit is staf.",Groep 1 Uitbreiding,toddler,🎁,audio/dutch_bak/groep1_uitbreiding/0399.mp3
+nl-bak-groep1_uitbreiding-0400,stal,,,"Kijk, dit is stal.",Groep 1 Uitbreiding,toddler,🐾,audio/dutch_bak/groep1_uitbreiding/0400.mp3
+nl-bak-groep1_uitbreiding-0401,stampen,,,"Kijk, dit is stampen.",Groep 1 Uitbreiding,toddler,⚽,audio/dutch_bak/groep1_uitbreiding/0401.mp3
+nl-bak-groep1_uitbreiding-0402,stapelen,,,"Kijk, dit is stapelen.",Groep 1 Uitbreiding,toddler,🧸,audio/dutch_bak/groep1_uitbreiding/0402.mp3
+nl-bak-groep1_uitbreiding-0403,station,,,"Kijk, dit is station.",Groep 1 Uitbreiding,toddler,✈️,audio/dutch_bak/groep1_uitbreiding/0403.mp3
+nl-bak-groep1_uitbreiding-0404,steel,,,"Kijk, dit is steel.",Groep 1 Uitbreiding,toddler,🌦️,audio/dutch_bak/groep1_uitbreiding/0404.mp3
+nl-bak-groep1_uitbreiding-0405,stempel,,,"Kijk, dit is stempel.",Groep 1 Uitbreiding,toddler,✂️,audio/dutch_bak/groep1_uitbreiding/0405.mp3
+nl-bak-groep1_uitbreiding-0406,stilstaan,,,"Kijk, dit is stilstaan.",Groep 1 Uitbreiding,toddler,⚽,audio/dutch_bak/groep1_uitbreiding/0406.mp3
+nl-bak-groep1_uitbreiding-0407,stilzitten,,,"Kijk, dit is stilzitten.",Groep 1 Uitbreiding,toddler,⭕,audio/dutch_bak/groep1_uitbreiding/0407.mp3
+nl-bak-groep1_uitbreiding-0408,stip,,,"Kijk, dit is stip.",Groep 1 Uitbreiding,toddler,🔺,audio/dutch_bak/groep1_uitbreiding/0408.mp3
+nl-bak-groep1_uitbreiding-0409,stoeprand,,,"Kijk, dit is stoeprand.",Groep 1 Uitbreiding,toddler,🚦,audio/dutch_bak/groep1_uitbreiding/0409.mp3
+nl-bak-groep1_uitbreiding-0410,stoer,,,"Kijk, dit is stoer.",Groep 1 Uitbreiding,toddler,⚽,audio/dutch_bak/groep1_uitbreiding/0410.mp3
+nl-bak-groep1_uitbreiding-0411,stof,,,"Kijk, dit is stof.",Groep 1 Uitbreiding,toddler,👕,audio/dutch_bak/groep1_uitbreiding/0411.mp3
+nl-bak-groep1_uitbreiding-0412,stoffer en blik,,,"Kijk, dit is stoffer en blik.",Groep 1 Uitbreiding,toddler,🧹,audio/dutch_bak/groep1_uitbreiding/0412.mp3
+nl-bak-groep1_uitbreiding-0413,stompen,,,"Kijk, dit is stompen.",Groep 1 Uitbreiding,toddler,🤝,audio/dutch_bak/groep1_uitbreiding/0413.mp3
+nl-bak-groep1_uitbreiding-0414,stoomboot,,,"Kijk, dit is stoomboot.",Groep 1 Uitbreiding,toddler,🎁,audio/dutch_bak/groep1_uitbreiding/0414.mp3
+nl-bak-groep1_uitbreiding-0415,stopcontact,,,"Kijk, dit is stopcontact.",Groep 1 Uitbreiding,toddler,🏫,audio/dutch_bak/groep1_uitbreiding/0415.mp3
+nl-bak-groep1_uitbreiding-0416,stoplicht,,,"Kijk, dit is stoplicht.",Groep 1 Uitbreiding,toddler,🚦,audio/dutch_bak/groep1_uitbreiding/0416.mp3
+nl-bak-groep1_uitbreiding-0417,strand,,,"Kijk, dit is strand.",Groep 1 Uitbreiding,toddler,🌦️,audio/dutch_bak/groep1_uitbreiding/0417.mp3
+nl-bak-groep1_uitbreiding-0418,stromen,,,"Kijk, dit is stromen.",Groep 1 Uitbreiding,toddler,💧,audio/dutch_bak/groep1_uitbreiding/0418.mp3
+nl-bak-groep1_uitbreiding-0419,strooien,,,"Kijk, dit is strooien.",Groep 1 Uitbreiding,toddler,🎁,audio/dutch_bak/groep1_uitbreiding/0419.mp3
+nl-bak-groep1_uitbreiding-0420,sturen (zenden),,,"Kijk, dit is sturen.",Groep 1 Uitbreiding,toddler,✍️,audio/dutch_bak/groep1_uitbreiding/0420.mp3
+nl-bak-groep1_uitbreiding-0421,supermarkt,,,"Kijk, dit is supermarkt.",Groep 1 Uitbreiding,toddler,🛒,audio/dutch_bak/groep1_uitbreiding/0421.mp3
+nl-bak-groep1_uitbreiding-0422,tafel dekken,,,"Kijk, dit is tafel dekken.",Groep 1 Uitbreiding,toddler,🍽️,audio/dutch_bak/groep1_uitbreiding/0422.mp3
+nl-bak-groep1_uitbreiding-0423,tafelkleed,,,"Kijk, dit is tafelkleed.",Groep 1 Uitbreiding,toddler,🍽️,audio/dutch_bak/groep1_uitbreiding/0423.mp3
+nl-bak-groep1_uitbreiding-0424,taxi,,,"Kijk, dit is taxi.",Groep 1 Uitbreiding,toddler,🚦,audio/dutch_bak/groep1_uitbreiding/0424.mp3
+nl-bak-groep1_uitbreiding-0425,te kort,,,"Kijk, dit is te kort.",Groep 1 Uitbreiding,toddler,⚖️,audio/dutch_bak/groep1_uitbreiding/0425.mp3
+nl-bak-groep1_uitbreiding-0426,te veel,,,"Kijk, dit is te veel.",Groep 1 Uitbreiding,toddler,⚖️,audio/dutch_bak/groep1_uitbreiding/0426.mp3
+nl-bak-groep1_uitbreiding-0427,telefoonboek,,,"Kijk, dit is telefoonboek.",Groep 1 Uitbreiding,toddler,🏠,audio/dutch_bak/groep1_uitbreiding/0427.mp3
+nl-bak-groep1_uitbreiding-0428,telefoonnummer,,,"Kijk, dit is telefoonnummer.",Groep 1 Uitbreiding,toddler,🏠,audio/dutch_bak/groep1_uitbreiding/0428.mp3
+nl-bak-groep1_uitbreiding-0429,tot straks,,,"Kijk, dit is tot straks.",Groep 1 Uitbreiding,toddler,👋,audio/dutch_bak/groep1_uitbreiding/0429.mp3
+nl-bak-groep1_uitbreiding-0430,tot ziens,,,"Kijk, dit is tot ziens.",Groep 1 Uitbreiding,toddler,👋,audio/dutch_bak/groep1_uitbreiding/0430.mp3
+nl-bak-groep1_uitbreiding-0431,touwtje springen,,,"Kijk, dit is touwtje springen.",Groep 1 Uitbreiding,toddler,⚽,audio/dutch_bak/groep1_uitbreiding/0431.mp3
+nl-bak-groep1_uitbreiding-0432,toveren,,,"Kijk, dit is toveren.",Groep 1 Uitbreiding,toddler,🧚,audio/dutch_bak/groep1_uitbreiding/0432.mp3
+nl-bak-groep1_uitbreiding-0433,tractor,,,"Kijk, dit is tractor.",Groep 1 Uitbreiding,toddler,🚦,audio/dutch_bak/groep1_uitbreiding/0433.mp3
+nl-bak-groep1_uitbreiding-0434,troep,,,"Kijk, dit is troep.",Groep 1 Uitbreiding,toddler,,audio/dutch_bak/groep1_uitbreiding/0434.mp3
+nl-bak-groep1_uitbreiding-0435,troon,,,"Kijk, dit is troon.",Groep 1 Uitbreiding,toddler,🧚,audio/dutch_bak/groep1_uitbreiding/0435.mp3
+nl-bak-groep1_uitbreiding-0436,troosten,,,"Kijk, dit is troosten.",Groep 1 Uitbreiding,toddler,❤️,audio/dutch_bak/groep1_uitbreiding/0436.mp3
+nl-bak-groep1_uitbreiding-0437,tussendoortje,,,"Kijk, dit is tussendoortje.",Groep 1 Uitbreiding,toddler,🍽️,audio/dutch_bak/groep1_uitbreiding/0437.mp3
+nl-bak-groep1_uitbreiding-0438,tweede,,,"Kijk, dit is tweede.",Groep 1 Uitbreiding,toddler,🔢,audio/dutch_bak/groep1_uitbreiding/0438.mp3
+nl-bak-groep1_uitbreiding-0439,uitblazen,,,"Kijk, dit is uitblazen.",Groep 1 Uitbreiding,toddler,🎂,audio/dutch_bak/groep1_uitbreiding/0439.mp3
+nl-bak-groep1_uitbreiding-0440,uitdelen,,,"Kijk, dit is uitdelen.",Groep 1 Uitbreiding,toddler,🎂,audio/dutch_bak/groep1_uitbreiding/0440.mp3
+nl-bak-groep1_uitbreiding-0441,uitkiezen,,,"Kijk, dit is uitkiezen.",Groep 1 Uitbreiding,toddler,💬,audio/dutch_bak/groep1_uitbreiding/0441.mp3
+nl-bak-groep1_uitbreiding-0442,uitkleden (zich),,,"Kijk, dit is uitkleden.",Groep 1 Uitbreiding,toddler,👕,audio/dutch_bak/groep1_uitbreiding/0442.mp3
+nl-bak-groep1_uitbreiding-0443,uitpakken,,,"Kijk, dit is uitpakken.",Groep 1 Uitbreiding,toddler,🎂,audio/dutch_bak/groep1_uitbreiding/0443.mp3
+nl-bak-groep1_uitbreiding-0444,uitspoelen,,,"Kijk, dit is uitspoelen.",Groep 1 Uitbreiding,toddler,🧼,audio/dutch_bak/groep1_uitbreiding/0444.mp3
+nl-bak-groep1_uitbreiding-0445,uitstappen,,,"Kijk, dit is uitstappen.",Groep 1 Uitbreiding,toddler,🚦,audio/dutch_bak/groep1_uitbreiding/0445.mp3
+nl-bak-groep1_uitbreiding-0446,vastmaken,,,"Kijk, dit is vastmaken.",Groep 1 Uitbreiding,toddler,✂️,audio/dutch_bak/groep1_uitbreiding/0446.mp3
+nl-bak-groep1_uitbreiding-0447,veranderen,,,"Kijk, dit is veranderen.",Groep 1 Uitbreiding,toddler,🏃,audio/dutch_bak/groep1_uitbreiding/0447.mp3
+nl-bak-groep1_uitbreiding-0448,verjaardagsfeest,,,"Kijk, dit is verjaardagsfeest.",Groep 1 Uitbreiding,toddler,🎂,audio/dutch_bak/groep1_uitbreiding/0448.mp3
+nl-bak-groep1_uitbreiding-0449,verkeer,,,"Kijk, dit is verkeer.",Groep 1 Uitbreiding,toddler,🚌,audio/dutch_bak/groep1_uitbreiding/0449.mp3
+nl-bak-groep1_uitbreiding-0450,verkeersbord,,,"Kijk, dit is verkeersbord.",Groep 1 Uitbreiding,toddler,🚌,audio/dutch_bak/groep1_uitbreiding/0450.mp3
+nl-bak-groep1_uitbreiding-0451,verkleden (zich),,,"Kijk, dit is verkleden.",Groep 1 Uitbreiding,toddler,👕,audio/dutch_bak/groep1_uitbreiding/0451.mp3
+nl-bak-groep1_uitbreiding-0452,verkleedkleren,,,"Kijk, dit is verkleedkleren.",Groep 1 Uitbreiding,toddler,👕,audio/dutch_bak/groep1_uitbreiding/0452.mp3
+nl-bak-groep1_uitbreiding-0453,verkleuren,,,"Kijk, dit is verkleuren.",Groep 1 Uitbreiding,toddler,🎨,audio/dutch_bak/groep1_uitbreiding/0453.mp3
+nl-bak-groep1_uitbreiding-0454,verrassing,,,"Kijk, dit is verrassing.",Groep 1 Uitbreiding,toddler,🎂,audio/dutch_bak/groep1_uitbreiding/0454.mp3
+nl-bak-groep1_uitbreiding-0455,versieren,,,"Kijk, dit is versieren.",Groep 1 Uitbreiding,toddler,🎂,audio/dutch_bak/groep1_uitbreiding/0455.mp3
+nl-bak-groep1_uitbreiding-0456,versiering,,,"Kijk, dit is versiering.",Groep 1 Uitbreiding,toddler,🎂,audio/dutch_bak/groep1_uitbreiding/0456.mp3
+nl-bak-groep1_uitbreiding-0457,versje,,,"Kijk, dit is versje.",Groep 1 Uitbreiding,toddler,🏃,audio/dutch_bak/groep1_uitbreiding/0457.mp3
+nl-bak-groep1_uitbreiding-0458,vervelend,,,"Kijk, dit is vervelend.",Groep 1 Uitbreiding,toddler,❤️,audio/dutch_bak/groep1_uitbreiding/0458.mp3
+nl-bak-groep1_uitbreiding-0459,verwarming,,,"Kijk, dit is verwarming.",Groep 1 Uitbreiding,toddler,🏠,audio/dutch_bak/groep1_uitbreiding/0459.mp3
+nl-bak-groep1_uitbreiding-0460,veulen,,,"Kijk, dit is veulen.",Groep 1 Uitbreiding,toddler,🚜,audio/dutch_bak/groep1_uitbreiding/0460.mp3
+nl-bak-groep1_uitbreiding-0461,vierde,,,"Kijk, dit is vierde.",Groep 1 Uitbreiding,toddler,🔢,audio/dutch_bak/groep1_uitbreiding/0461.mp3
+nl-bak-groep1_uitbreiding-0462,vierkant,,,"Kijk, dit is vierkant.",Groep 1 Uitbreiding,toddler,📐,audio/dutch_bak/groep1_uitbreiding/0462.mp3
+nl-bak-groep1_uitbreiding-0463,vijf december,,,"Kijk, dit is vijf december.",Groep 1 Uitbreiding,toddler,🎁,audio/dutch_bak/groep1_uitbreiding/0463.mp3
+nl-bak-groep1_uitbreiding-0464,visite,,,"Kijk, dit is visite.",Groep 1 Uitbreiding,toddler,👋,audio/dutch_bak/groep1_uitbreiding/0464.mp3
+nl-bak-groep1_uitbreiding-0465,vissen,,,"Kijk, dit is vissen.",Groep 1 Uitbreiding,toddler,,audio/dutch_bak/groep1_uitbreiding/0465.mp3
+nl-bak-groep1_uitbreiding-0466,vla,,,"Kijk, dit is vla.",Groep 1 Uitbreiding,toddler,🍽️,audio/dutch_bak/groep1_uitbreiding/0466.mp3
+nl-bak-groep1_uitbreiding-0467,vlak,,,"Kijk, dit is vlak.",Groep 1 Uitbreiding,toddler,🔺,audio/dutch_bak/groep1_uitbreiding/0467.mp3
+nl-bak-groep1_uitbreiding-0468,vlam,,,"Kijk, dit is vlam.",Groep 1 Uitbreiding,toddler,🔥,audio/dutch_bak/groep1_uitbreiding/0468.mp3
+nl-bak-groep1_uitbreiding-0469,vlecht,,,"Kijk, dit is vlecht.",Groep 1 Uitbreiding,toddler,👕,audio/dutch_bak/groep1_uitbreiding/0469.mp3
+nl-bak-groep1_uitbreiding-0470,vliegveld,,,"Kijk, dit is vliegveld.",Groep 1 Uitbreiding,toddler,✈️,audio/dutch_bak/groep1_uitbreiding/0470.mp3
+nl-bak-groep1_uitbreiding-0471,vloer,,,"Kijk, dit is vloer.",Groep 1 Uitbreiding,toddler,,audio/dutch_bak/groep1_uitbreiding/0471.mp3
+nl-bak-groep1_uitbreiding-0472,vloerkleed,,,"Kijk, dit is vloerkleed.",Groep 1 Uitbreiding,toddler,,audio/dutch_bak/groep1_uitbreiding/0472.mp3
+nl-bak-groep1_uitbreiding-0473,vogelnestje,,,"Kijk, dit is vogelnestje.",Groep 1 Uitbreiding,toddler,,audio/dutch_bak/groep1_uitbreiding/0473.mp3
+nl-bak-groep1_uitbreiding-0474,voor je beurt (praten,,,"Kijk, dit is voor je beurt (praten.",Groep 1 Uitbreiding,toddler,,audio/dutch_bak/groep1_uitbreiding/0474.mp3
+nl-bak-groep1_uitbreiding-0475,gaan),,,"Kijk, dit is gaan).",Groep 1 Uitbreiding,toddler,,audio/dutch_bak/groep1_uitbreiding/0475.mp3
+nl-bak-groep1_uitbreiding-0476,vooruit,,,"Kijk, dit is vooruit.",Groep 1 Uitbreiding,toddler,🌌,audio/dutch_bak/groep1_uitbreiding/0476.mp3
+nl-bak-groep1_uitbreiding-0477,vorm,,,"Kijk, dit is vorm.",Groep 1 Uitbreiding,toddler,🔺,audio/dutch_bak/groep1_uitbreiding/0477.mp3
+nl-bak-groep1_uitbreiding-0478,vriezen,,,"Kijk, dit is vriezen.",Groep 1 Uitbreiding,toddler,,audio/dutch_bak/groep1_uitbreiding/0478.mp3
+nl-bak-groep1_uitbreiding-0479,vrolijk,,,"Kijk, dit is vrolijk.",Groep 1 Uitbreiding,toddler,❤️,audio/dutch_bak/groep1_uitbreiding/0479.mp3
+nl-bak-groep1_uitbreiding-0480,vullen,,,"Kijk, dit is vullen.",Groep 1 Uitbreiding,toddler,⚽,audio/dutch_bak/groep1_uitbreiding/0480.mp3
+nl-bak-groep1_uitbreiding-0481,waarschuwen,,,"Kijk, dit is waarschuwen.",Groep 1 Uitbreiding,toddler,🧸,audio/dutch_bak/groep1_uitbreiding/0481.mp3
+nl-bak-groep1_uitbreiding-0482,waggelen,,,"Kijk, dit is waggelen.",Groep 1 Uitbreiding,toddler,🌳,audio/dutch_bak/groep1_uitbreiding/0482.mp3
+nl-bak-groep1_uitbreiding-0483,washand,,,"Kijk, dit is washand.",Groep 1 Uitbreiding,toddler,🧼,audio/dutch_bak/groep1_uitbreiding/0483.mp3
+nl-bak-groep1_uitbreiding-0484,wasmiddel,,,"Kijk, dit is wasmiddel.",Groep 1 Uitbreiding,toddler,🧹,audio/dutch_bak/groep1_uitbreiding/0484.mp3
+nl-bak-groep1_uitbreiding-0485,water geven,,,"Kijk, dit is water geven.",Groep 1 Uitbreiding,toddler,🏫,audio/dutch_bak/groep1_uitbreiding/0485.mp3
+nl-bak-groep1_uitbreiding-0486,weggooien,,,"Kijk, dit is weggooien.",Groep 1 Uitbreiding,toddler,✂️,audio/dutch_bak/groep1_uitbreiding/0486.mp3
+nl-bak-groep1_uitbreiding-0487,wekker,,,"Kijk, dit is wekker.",Groep 1 Uitbreiding,toddler,,audio/dutch_bak/groep1_uitbreiding/0487.mp3
+nl-bak-groep1_uitbreiding-0488,wenkbrauw,,,"Kijk, dit is wenkbrauw.",Groep 1 Uitbreiding,toddler,🧍,audio/dutch_bak/groep1_uitbreiding/0488.mp3
+nl-bak-groep1_uitbreiding-0489,wijd,,,"Kijk, dit is wijd.",Groep 1 Uitbreiding,toddler,📐,audio/dutch_bak/groep1_uitbreiding/0489.mp3
+nl-bak-groep1_uitbreiding-0490,wimper,,,"Kijk, dit is wimper.",Groep 1 Uitbreiding,toddler,🧍,audio/dutch_bak/groep1_uitbreiding/0490.mp3
+nl-bak-groep1_uitbreiding-0491,winterjas,,,"Kijk, dit is winterjas.",Groep 1 Uitbreiding,toddler,👕,audio/dutch_bak/groep1_uitbreiding/0491.mp3
+nl-bak-groep1_uitbreiding-0492,wond / wondje,,,"Kijk, dit is wond / wondje.",Groep 1 Uitbreiding,toddler,🤒,audio/dutch_bak/groep1_uitbreiding/0492.mp3
+nl-bak-groep1_uitbreiding-0493,woonkamer,,,"Kijk, dit is woonkamer.",Groep 1 Uitbreiding,toddler,🏠,audio/dutch_bak/groep1_uitbreiding/0493.mp3
+nl-bak-groep1_uitbreiding-0494,woonwagen,,,"Kijk, dit is woonwagen.",Groep 1 Uitbreiding,toddler,🎡,audio/dutch_bak/groep1_uitbreiding/0494.mp3
+nl-bak-groep1_uitbreiding-0495,zaadje,,,"Kijk, dit is zaadje.",Groep 1 Uitbreiding,toddler,🌦️,audio/dutch_bak/groep1_uitbreiding/0495.mp3
+nl-bak-groep1_uitbreiding-0496,zandvorm,,,"Kijk, dit is zandvorm.",Groep 1 Uitbreiding,toddler,⚽,audio/dutch_bak/groep1_uitbreiding/0496.mp3
+nl-bak-groep1_uitbreiding-0497,zebrapad,,,"Kijk, dit is zebrapad.",Groep 1 Uitbreiding,toddler,🚦,audio/dutch_bak/groep1_uitbreiding/0497.mp3
+nl-bak-groep1_uitbreiding-0498,zeef,,,"Kijk, dit is zeef.",Groep 1 Uitbreiding,toddler,🍳,audio/dutch_bak/groep1_uitbreiding/0498.mp3
+nl-bak-groep1_uitbreiding-0499,zeem,,,"Kijk, dit is zeem.",Groep 1 Uitbreiding,toddler,🧹,audio/dutch_bak/groep1_uitbreiding/0499.mp3
+nl-bak-groep1_uitbreiding-0500,zelfstandig,,,"Kijk, dit is zelfstandig.",Groep 1 Uitbreiding,toddler,🏃,audio/dutch_bak/groep1_uitbreiding/0500.mp3
+nl-bak-groep1_uitbreiding-0501,ziekenwagen,,,"Kijk, dit is ziekenwagen.",Groep 1 Uitbreiding,toddler,🤒,audio/dutch_bak/groep1_uitbreiding/0501.mp3
+nl-bak-groep1_uitbreiding-0502,zilver,,,"Kijk, dit is zilver.",Groep 1 Uitbreiding,toddler,🎨,audio/dutch_bak/groep1_uitbreiding/0502.mp3
+nl-bak-groep1_uitbreiding-0503,zin hebben in,,,"Kijk, dit is zin hebben in.",Groep 1 Uitbreiding,toddler,😋,audio/dutch_bak/groep1_uitbreiding/0503.mp3
+nl-bak-groep1_uitbreiding-0504,zinken,,,"Kijk, dit is zinken.",Groep 1 Uitbreiding,toddler,💧,audio/dutch_bak/groep1_uitbreiding/0504.mp3
+nl-bak-groep1_uitbreiding-0505,zolder,,,"Kijk, dit is zolder.",Groep 1 Uitbreiding,toddler,🏠,audio/dutch_bak/groep1_uitbreiding/0505.mp3
