@@ -18,8 +18,14 @@ from typing import Dict, List, Optional, Tuple
 import requests
 from dotenv import load_dotenv
 
-DEFAULT_MODEL_ID = "eleven_multilingual_v2"
+DEFAULT_MODEL_ID = "eleven_v4"
 DEFAULT_OUTPUT_FORMAT = "mp3_44100_128"
+LANG_CODES = {
+    "zh": "zh",
+    "yue": "yue",
+    "nl": "nl",
+    "en": "en",
+}
 
 # Voice ID environment variable mapping per language
 VOICE_ENV_VARS = {
@@ -50,11 +56,13 @@ def get_voice_id_for_lang(lang: str, root: Path) -> Tuple[str, str]:
     if not api_key:
         raise ValueError("Missing ELEVENLABS_API_KEY in .env")
 
-    env_var_name = VOICE_ENV_VARS.get(lang.lower(), f"ELEVENLABS_VOICE_ID_{lang.upper()}")
-    voice_id = (os.getenv(env_var_name) or os.getenv("ELEVENLABS_VOICE_ID") or "").strip()
+    env_var_name = VOICE_ENV_VARS.get(lang.lower())
+    if not env_var_name:
+        raise ValueError(f"Unsupported language '{lang}'")
+    voice_id = (os.getenv(env_var_name) or "").strip()
     if not voice_id:
         raise ValueError(
-            f"Missing voice ID for language '{lang}'. Set {env_var_name} (or fallback ELEVENLABS_VOICE_ID) in .env"
+            f"Missing voice ID for language '{lang}'. Set {env_var_name} in .env"
         )
     return api_key, voice_id
 
@@ -62,10 +70,14 @@ def request_tts_audio(
     api_key: str,
     voice_id: str,
     text: str,
+    lang: str,
     model_id: str = DEFAULT_MODEL_ID,
     output_format: str = DEFAULT_OUTPUT_FORMAT,
     timeout: int = 45,
 ) -> bytes:
+    language_code = LANG_CODES.get(lang.lower())
+    if language_code is None:
+        raise ValueError(f"Unsupported language '{lang}'")
     url = f"https://api.elevenlabs.io/v1/text-to-speech/{voice_id}?output_format={output_format}"
     headers = {
         "xi-api-key": api_key,
@@ -75,10 +87,11 @@ def request_tts_audio(
     payload = {
         "text": text,
         "model_id": model_id,
+        "language_code": language_code,
         "voice_settings": {
             "stability": 0.5,
             "similarity_boost": 0.75,
-            "style": 0.3,
+            "style": 0.0,
             "use_speaker_boost": True,
         },
     }
@@ -121,7 +134,7 @@ def process_track_csv(csv_path: Path, lang: str, dry_run: bool = False, force: b
 
         dest_file.parent.mkdir(parents=True, exist_ok=True)
         try:
-            audio_bytes = request_tts_audio(api_key, voice_id, word)
+            audio_bytes = request_tts_audio(api_key, voice_id, word, lang)
             with open(dest_file, "wb") as af:
                 af.write(audio_bytes)
             generated_count += 1

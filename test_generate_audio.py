@@ -4,7 +4,12 @@ from pathlib import Path
 from unittest.mock import patch
 
 from generate_audio import append_standalone_sentences, build_arg_parser, build_audio_variants, generate_audio, load_csv_rows, parse_markdown_vocabulary, save_csv_rows
-from generate_audio_multilang import process_track_csv
+from generate_audio_multilang import (
+    DEFAULT_MODEL_ID,
+    get_voice_id_for_lang,
+    process_track_csv,
+    request_tts_audio,
+)
 
 
 class AudioVariantsTests(unittest.TestCase):
@@ -92,6 +97,69 @@ class AudioVariantsTests(unittest.TestCase):
                 process_track_csv(Path("public/tracks/hsk1_starter.csv"), "zh", dry_run=True)
 
             self.assertFalse((project / "audio" / "zh" / "001_水.mp3").exists())
+
+    def test_multilang_request_forces_dutch_language_and_uses_neutral_style(self):
+        response = type("Response", (), {"ok": True, "content": b"audio"})()
+        with patch("generate_audio_multilang.requests.post", return_value=response) as post:
+            audio = request_tts_audio("api-key", "voice-id", "appel", "nl")
+
+        self.assertEqual(audio, b"audio")
+        self.assertEqual(post.call_args.kwargs["json"]["model_id"], DEFAULT_MODEL_ID)
+        self.assertEqual(post.call_args.kwargs["json"]["language_code"], "nl")
+        self.assertEqual(post.call_args.kwargs["json"]["voice_settings"]["style"], 0.0)
+
+    def test_multilang_cantonese_passes_yue_language_code_to_v4(self):
+        response = type("Response", (), {"ok": True, "content": b"audio"})()
+        with patch("generate_audio_multilang.requests.post", return_value=response) as post:
+            request_tts_audio("api-key", "voice-id", "我", "yue")
+
+        self.assertEqual(post.call_args.kwargs["json"]["model_id"], "eleven_v4")
+        self.assertEqual(post.call_args.kwargs["json"]["language_code"], "yue")
+
+    def test_multilang_requires_language_specific_voice_id(self):
+        with patch("generate_audio_multilang.load_dotenv"), patch.dict(
+            "generate_audio_multilang.os.environ",
+            {
+                "ELEVENLABS_API_KEY": "test-key",
+                "ELEVENLABS_VOICE_ID": "generic-voice",
+            },
+            clear=True,
+        ):
+            with self.assertRaisesRegex(ValueError, "ELEVENLABS_VOICE_ID_DUTCH"):
+                get_voice_id_for_lang("nl", Path("."))
+
+    def test_multilang_prefers_only_language_specific_voice_id(self):
+        with patch("generate_audio_multilang.load_dotenv"), patch.dict(
+            "generate_audio_multilang.os.environ",
+            {
+                "ELEVENLABS_API_KEY": "test-key",
+                "ELEVENLABS_VOICE_ID": "generic-voice",
+                "ELEVENLABS_VOICE_ID_DUTCH": "dutch-voice",
+            },
+            clear=True,
+        ):
+            self.assertEqual(
+                get_voice_id_for_lang("nl", Path(".")),
+                ("test-key", "dutch-voice"),
+            )
+
+    def test_multilang_generation_passes_selected_language_to_request(self):
+        with tempfile.TemporaryDirectory() as directory:
+            project = Path(directory)
+            csv_path = project / "sample.csv"
+            csv_path.write_text(
+                "id,word,audio_file\n001,appel,audio/dutch/sample.mp3\n",
+                encoding="utf-8",
+            )
+            with patch("generate_audio_multilang.__file__", str(project / "generator.py")), \
+                 patch("generate_audio_multilang.setup_logging"), \
+                 patch("generate_audio_multilang.get_voice_id_for_lang", return_value=("key", "voice")), \
+                 patch("generate_audio_multilang.request_tts_audio", return_value=b"mp3") as request, \
+                 patch("generate_audio_multilang.time.sleep"):
+                process_track_csv(csv_path, "nl")
+
+            self.assertEqual(request.call_args.args, ("key", "voice", "appel", "nl"))
+            self.assertEqual((project / "audio/dutch/sample.mp3").read_bytes(), b"mp3")
 
 
 if __name__ == "__main__":
