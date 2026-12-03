@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict'
-import { readFileSync } from 'node:fs'
+import { existsSync, readFileSync } from 'node:fs'
 import test from 'node:test'
 import { parseTrackCsv } from './trackLoader.ts'
 
@@ -17,6 +17,13 @@ test('parses the unified Dutch BAK dataset with its word and example audio paths
   assert.equal(words[0]?.sourceLang, 'nl-NL')
   assert.equal(words[0]?.audioFile, 'audio/dutch_bak/groep1_basis/0001.mp3')
   assert.equal(words[0]?.audioExample, 'audio/dutch_bak/groep1_basis/0001_example.mp3')
+
+  for (const word of words) {
+    const exampleAudioPath = word.audioFile.replace(/(\.[^./]+)$/, '_example$1')
+    if (existsSync(new URL(`../../public/${exampleAudioPath}`, import.meta.url))) {
+      assert.equal(word.audioExample, exampleAudioPath, `${word.id} should link its available example audio`)
+    }
+  }
 })
 
 test('parses unified HSK and grooming datasets with localized text and row-specific source languages', () => {

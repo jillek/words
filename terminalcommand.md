@@ -50,3 +50,9 @@ python generate_audio_multilang.py --csv public/tracks/mandarin/hsk1-3_multilang
 *(Note: If you ever want to generate **only** missing example sentences and leave all existing word audio untouched, add `--mode example` to any of the commands above.)*
 
 python generate_audio_multilang.py --csv public/tracks/mandarin/hsk1-3_multilang.csv --lang zh --limit 10
+
+
+
+python generate_audio_multilang.py --csv public/tracks/dutch_bak/peuters_kleuters_multilang.csv --lang nl
+
+python generate_audio_multilang.py --csv public/tracks/dutch_bak/peuters_kleuters_multilang.csv --lang nl --limit 10 --force
