@@ -222,3 +222,150 @@
     animation: none;
   }
 }
+
+.word-card {
+  position: relative;
+  -webkit-user-select: none;
+  user-select: none;
+  -webkit-touch-callout: none;
+  touch-action: pan-y;
+  cursor: pointer;
+}
+
+.word-card-slow-indicator {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  padding: 6px 10px;
+  border: 1px solid #e8dfc7;
+  border-radius: 999px;
+  background: #fffaf0eF;
+  color: #806b43;
+  font-size: 11px;
+  font-weight: 700;
+  box-shadow: 0 3px 10px #493b2014;
+  animation: slow-indicator-appear 180ms ease-out;
+}
+
+.word-card-example-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.word-card-example-heading > span {
+  color: #8d755a;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.word-card-example-play {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  min-width: 34px;
+  min-height: 34px;
+  padding: 6px;
+  border: 1px solid #dfe8df;
+  border-radius: 999px;
+  background: #fff;
+  color: #2d654d;
+}
+
+.word-card-example-play svg {
+  width: 16px;
+  height: 16px;
+}
+
+.word-card-karaoke {
+  padding-top: 7px;
+  color: #405b48;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+.word-card-karaoke > span {
+  border-radius: 0.35em;
+  transition: background-color 100ms ease, box-shadow 100ms ease;
+}
+
+.word-card-karaoke > span.is-active {
+  background: #dff2d9;
+  box-shadow: 0 0 12px #83b98455;
+}
+
+.word-card-example .word-card-example-translation {
+  margin: 4px 2px 0;
+  color: #819087;
+  font-size: 13px;
+  line-height: 1.6;
+  padding: 0 2px 8px;
+}
+
+.word-card-example .word-card-karaoke {
+  padding: 0 2px 16px;
+  color: #506558;
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+.word-card-example .word-card-example-play {
+  margin: 0 2px 8px;
+  padding: 6px 10px;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+@keyframes slow-indicator-appear {
+  from {
+    opacity: 0;
+    transform: translateY(3px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 767px) {
+  .word-card {
+    min-height: calc(100vh - 82px);
+    min-height: calc(100dvh - 82px);
+    padding: clamp(14px, 4vh, 26px);
+    gap: clamp(12px, 3vh, 22px);
+    border-radius: 22px;
+  }
+
+  .word-card--toddler .toddler-illustration {
+    width: clamp(128px, 36vw, 190px);
+  }
+
+  .word-card--toddler .word-card-word {
+    font-size: clamp(38px, 10vw, 58px);
+  }
+
+  .word-card-example--toddler {
+    margin-top: 6px;
+    padding: 12px 14px;
+  }
+
+  .word-card-example--toddler .word-card-karaoke {
+    font-size: clamp(15px, 4.2vw, 19px);
+  }
+
+  .word-card-slow-indicator {
+    top: 8px;
+    right: 8px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .word-card-slow-indicator,
+  .word-card-karaoke > span {
+    animation: none;
+    transition: none;
+  }
+}

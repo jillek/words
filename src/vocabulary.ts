@@ -8,6 +8,7 @@ export interface VocabularyItem {
   example: string
   category: string
   audio_file: string
+  audio_example?: string
   status: string
 }
 

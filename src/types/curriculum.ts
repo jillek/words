@@ -10,6 +10,7 @@ export type TrackId =
   | 'mandarin-business'
 
 export type Language = 'zh-CN' | 'zh-HK' | 'nl-NL' | 'en-US'
+export type LearnerLanguage = 'en' | 'nl' | 'yue'
 
 export interface WordItem {
   id: string
@@ -17,6 +18,11 @@ export interface WordItem {
   phonetic: string
   translation: string
   example: string
+  sourceLang?: Language
+  translations?: Record<LearnerLanguage, string>
+  exampleTranslations?: Record<LearnerLanguage, string>
+  exampleTranslation?: string
+  audioExample?: string
   icon?: string
   audioFile: string
   trackId: TrackId

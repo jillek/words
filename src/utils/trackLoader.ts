@@ -1,21 +1,30 @@
-import type { TrackId, TrackLevel, TrackMeta, WordItem } from '../types/curriculum'
+import type { LearnerLanguage, TrackId, TrackLevel, TrackMeta, WordItem } from '../types/curriculum'
 
 export const AVAILABLE_TRACKS: TrackMeta[] = [
   {
-    id: 'amsterdamse-schoollijst',
-    title: 'Amsterdamse Schoollijst',
-    description: 'Everyday Dutch vocabulary for young learners.',
+    id: 'dutch-bak',
+    title: 'Basiswoordenlijst Amsterdamse Kleuters (BAK)',
+    description: 'Dutch vocabulary for toddlers and kindergarten learners.',
     language: 'nl-NL',
     category: 'toddler',
-    csvPath: 'tracks/amsterdamse_schoollijst_starter.csv',
+    levels: [
+      { id: 'groep1_basis', title: 'Groep 1 Basis', file: 'dutch_bak/peuters_kleuters_multilang.csv', code: 'Groep 1 Basis' },
+      { id: 'groep1_uitbreiding', title: 'Groep 1 Uitbreiding', file: 'dutch_bak/peuters_kleuters_multilang.csv', code: 'Groep 1 Uitbreiding' },
+      { id: 'groep2_basis', title: 'Groep 2 Basis', file: 'dutch_bak/peuters_kleuters_multilang.csv', code: 'Groep 2 Basis' },
+      { id: 'groep2_uitbreiding', title: 'Groep 2 Uitbreiding', file: 'dutch_bak/peuters_kleuters_multilang.csv', code: 'Groep 2 Uitbreiding' },
+    ],
   },
   {
-    id: 'hsk1',
-    title: 'HSK 1',
-    description: 'A beginner Mandarin vocabulary track.',
+    id: 'mandarin-hsk',
+    title: 'Mandarin HSK 1-3',
+    description: 'Mandarin vocabulary organized by HSK level.',
     language: 'zh-CN',
     category: 'adult',
-    csvPath: 'tracks/hsk1_starter.csv',
+    levels: [
+      { id: 'hsk1', title: 'HSK 1 (Beginner)', file: 'mandarin/hsk1-3_multilang.csv', code: 'HSK1' },
+      { id: 'hsk2', title: 'HSK 2 (Elementary)', file: 'mandarin/hsk1-3_multilang.csv', code: 'HSK2' },
+      { id: 'hsk3', title: 'HSK 3 (Intermediate)', file: 'mandarin/hsk1-3_multilang.csv', code: 'HSK3' },
+    ],
   },
   {
     id: 'cantonese-starter',
@@ -32,6 +41,21 @@ export const AVAILABLE_TRACKS: TrackMeta[] = [
     language: 'en-US',
     category: 'toddler',
     csvPath: 'tracks/english-phonics.csv',
+  },
+  {
+    id: 'mandarin-business',
+    title: 'Mandarin Project, Engineering & Grooming Vocabulary',
+    description: 'Project, engineering, and grooming vocabulary.',
+    language: 'zh-CN',
+    category: 'adult',
+    levels: [
+      {
+        id: 'all',
+        title: 'Full Vocabulary',
+        file: 'mandarin/grooming_beauty_multilang_v2.csv',
+        code: 'All',
+      },
+    ],
   },
 ]
 
@@ -66,7 +90,7 @@ function parseCsvLine(line: string, lineNumber: number): string[] {
   return fields
 }
 
-function parseCsv(csv: string, trackId: TrackId): WordItem[] {
+export function parseTrackCsv(csv: string, trackId: TrackId): WordItem[] {
   const lines = csv.replace(/^\uFEFF/, '').split(/\r?\n/).filter((line) => line.trim())
   if (lines.length < 2) {
     throw new Error('Track CSV must contain a header and at least one word')
@@ -81,32 +105,99 @@ function parseCsv(csv: string, trackId: TrackId): WordItem[] {
     id: columnIndex(['id']),
     word: columnIndex(['word']),
     phonetic: columnIndex(['phonetic', 'romanization']),
-    translation: columnIndex(['translation', 'meaning']),
-    audioFile: columnIndex(['audiofile', 'audio']),
+    translation: columnIndex(['translation', 'meaning', 'transen']),
+    audioFile: columnIndex(['audiofile', 'audio', 'audioword']),
     level: columnIndex(['level']),
   }
+  const iconIndex = columnIndex(['icon'])
+  const categoryIndex = columnIndex(['category'])
+  const multilingualColumns = {
+    sourceLang: columnIndex(['sourcelang']),
+    example: columnIndex(['example', 'examplesentence']),
+    translationEn: columnIndex(['transen']),
+    translationNl: columnIndex(['transnl']),
+    translationYue: columnIndex(['transyue']),
+    exampleTranslationEn: columnIndex(['exampleen']),
+    exampleTranslationNl: columnIndex(['examplenl']),
+    exampleTranslationYue: columnIndex(['exampleyue']),
+    icon: iconIndex,
+    category: categoryIndex,
+    audioExample: columnIndex(['audioexample']),
+  }
+  const isMultilingual = multilingualColumns.sourceLang >= 0 ||
+    multilingualColumns.translationEn >= 0 ||
+    multilingualColumns.translationNl >= 0 ||
+    multilingualColumns.translationYue >= 0 ||
+    multilingualColumns.exampleTranslationEn >= 0 ||
+    multilingualColumns.exampleTranslationNl >= 0 ||
+    multilingualColumns.exampleTranslationYue >= 0 ||
+    multilingualColumns.audioExample >= 0
 
   const missingColumns = Object.entries(requiredColumns)
     .filter(([, index]) => index === -1)
     .map(([name]) => name)
+  if (isMultilingual) {
+    const multilingualColumnNames: Record<keyof typeof multilingualColumns, string> = {
+      sourceLang: 'source_lang',
+      example: 'example',
+      translationEn: 'trans_en',
+      translationNl: 'trans_nl',
+      translationYue: 'trans_yue',
+      exampleTranslationEn: 'example_en',
+      exampleTranslationNl: 'example_nl',
+      exampleTranslationYue: 'example_yue',
+      icon: 'icon',
+      category: 'category',
+      audioExample: 'audio_example',
+    }
+    missingColumns.push(
+      ...Object.entries(multilingualColumns)
+        .filter(([, index]) => index === -1)
+        .map(([name]) => multilingualColumnNames[name as keyof typeof multilingualColumns]),
+    )
+  }
   if (missingColumns.length) {
     throw new Error(`Track CSV is missing required columns: ${missingColumns.join(', ')}`)
   }
 
-  const iconIndex = columnIndex(['icon'])
-  const categoryIndex = columnIndex(['category'])
   const rows = lines.slice(1).map((line, index) => {
     const values = parseCsvLine(line, index + 2)
     const value = (column: number) => values[column] ?? ''
+    const sourceLangValue = multilingualColumns.sourceLang >= 0
+      ? value(multilingualColumns.sourceLang)
+      : undefined
+    if (sourceLangValue !== undefined && !isLanguage(sourceLangValue)) {
+      throw new Error(`Track CSV line ${index + 2} has an unsupported source_lang`)
+    }
+    const translations: Record<LearnerLanguage, string> | undefined = isMultilingual
+      ? {
+          en: value(multilingualColumns.translationEn),
+          nl: value(multilingualColumns.translationNl),
+          yue: value(multilingualColumns.translationYue),
+        }
+      : undefined
+    const exampleTranslations: Record<LearnerLanguage, string> | undefined = isMultilingual
+      ? {
+          en: value(multilingualColumns.exampleTranslationEn),
+          nl: value(multilingualColumns.exampleTranslationNl),
+          yue: value(multilingualColumns.exampleTranslationYue),
+        }
+      : undefined
     const item: WordItem = {
       id: value(requiredColumns.id),
       word: value(requiredColumns.word),
       phonetic: value(requiredColumns.phonetic),
       translation: value(requiredColumns.translation),
-      example: value(columnIndex(['example', 'examplesentence'])),
+      example: value(multilingualColumns.example >= 0
+        ? multilingualColumns.example
+        : columnIndex(['example', 'examplesentence'])),
       audioFile: value(requiredColumns.audioFile),
       trackId,
       level: value(requiredColumns.level),
+      ...(sourceLangValue !== undefined ? { sourceLang: sourceLangValue } : {}),
+      ...(translations ? { translations } : {}),
+      ...(exampleTranslations ? { exampleTranslations } : {}),
+      ...(isMultilingual ? { audioExample: value(multilingualColumns.audioExample) } : {}),
       ...(iconIndex >= 0 && value(iconIndex) ? { icon: value(iconIndex) } : {}),
       ...(categoryIndex >= 0 &&
       (value(categoryIndex) === 'toddler' || value(categoryIndex) === 'adult')
@@ -233,7 +324,7 @@ export async function loadTrackWords(trackMeta: TrackMeta): Promise<WordItem[]> 
     return csvFiles.flatMap(({ level, csv }) => {
       let words = parsedFiles.get(level.file)
       if (!words) {
-        words = parseCsv(csv, trackMeta.id)
+        words = parseTrackCsv(csv, trackMeta.id)
         parsedFiles.set(level.file, words)
       }
       if (level.code === undefined) return words
@@ -251,5 +342,5 @@ export async function loadTrackWords(trackMeta: TrackMeta): Promise<WordItem[]> 
   if (!trackMeta.csvPath) {
     throw new Error(`Track "${trackMeta.title}" has no CSV file`)
   }
-  return parseCsv(await loadTrackCsv(trackMeta.csvPath, trackMeta.title), trackMeta.id)
+  return parseTrackCsv(await loadTrackCsv(trackMeta.csvPath, trackMeta.title), trackMeta.id)
 }

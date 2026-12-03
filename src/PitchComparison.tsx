@@ -117,14 +117,16 @@ export default function PitchComparison({ referenceUrl, recording, speechScore, 
 
       let teacher: PitchContour | null = null
       let referenceState: AnalysisState = 'reference-unavailable'
-      try {
-        const response = await fetch(referenceUrl, { signal: controller.signal })
-        if (response.ok && (response.headers.get('content-type') || '').toLowerCase().startsWith('audio/')) {
-          teacher = await response.arrayBuffer().then(decodePitch)
+      if (referenceUrl) {
+        try {
+          const response = await fetch(referenceUrl, { signal: controller.signal })
+          if (response.ok && (response.headers.get('content-type') || '').toLowerCase().startsWith('audio/')) {
+            teacher = await response.arrayBuffer().then(decodePitch)
+          }
+        } catch {
+          if (controller.signal.aborted) return
+          referenceState = 'reference-error'
         }
-      } catch {
-        if (controller.signal.aborted) return
-        referenceState = 'reference-error'
       }
       if (!active) return
 
@@ -146,7 +148,7 @@ export default function PitchComparison({ referenceUrl, recording, speechScore, 
       } else if (!teacher) {
         setStatus(referenceState === 'reference-error'
           ? 'The reference audio could not be loaded.'
-          : 'Reference audio is not available yet. Generate the matching practice clip first.')
+          : 'Reference audio is not available for this practice mode.')
         setAnalysisState(referenceState)
       } else if (!teacher.reliable) {
         setStatus('The reference audio does not contain enough clear pitch to compare.')

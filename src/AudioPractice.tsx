@@ -20,7 +20,7 @@ export default function AudioPractice({ item, lang = 'zh-CN', category = 'adult'
   const [recordedBlob, setRecordedBlob] = useState<Blob | null>(null)
   const [speechScore, setSpeechScore] = useState<SpeechScoreResult | null>(null)
   const [speechReady, setSpeechReady] = useState(false)
-  const [mode, setMode] = useState<'word' | 'sentence'>(item.example ? 'word' : 'sentence')
+  const [mode, setMode] = useState<'word' | 'sentence'>('word')
   const [referenceAvailable, setReferenceAvailable] = useState<boolean | null>(null)
   const [referencePlaying, setReferencePlaying] = useState(false)
   const [message, setMessage] = useState('')
@@ -33,8 +33,15 @@ export default function AudioPractice({ item, lang = 'zh-CN', category = 'adult'
   const recordingUrlRef = useRef('')
   const mountedRef = useRef(true)
   const audioUrl = `/${item.audio_file.split('/').map(encodeURIComponent).join('/')}`
-  const referencePath = item.example ? item.audio_file.replace(/(\.[^./]+)$/, `_${mode}$1`) : item.audio_file
-  const referenceUrl = `/${referencePath.split('/').map(encodeURIComponent).join('/')}`
+  const legacyReferencePath = item.example
+    ? item.audio_file.replace(/(\.[^./]+)$/, `_${mode}$1`)
+    : item.audio_file
+  const referencePath = item.audio_example !== undefined
+    ? mode === 'word' ? item.audio_file : item.audio_example.trim()
+    : legacyReferencePath
+  const referenceUrl = referencePath
+    ? `/${referencePath.split('/').map(encodeURIComponent).join('/')}`
+    : ''
 
   useEffect(() => {
     mountedRef.current = true
@@ -48,6 +55,11 @@ export default function AudioPractice({ item, lang = 'zh-CN', category = 'adult'
   }, [])
 
   useEffect(() => {
+    if (!referenceUrl) {
+      setReferenceAvailable(false)
+      setReferencePlaying(false)
+      return
+    }
     const controller = new AbortController()
     setAvailable(null)
     fetch(audioUrl, { method: 'HEAD', signal: controller.signal })
@@ -153,19 +165,19 @@ export default function AudioPractice({ item, lang = 'zh-CN', category = 'adult'
 
   return (
     <div className="audio-practice">
-      {item.example && <audio ref={audioRef} src={audioUrl} onPlay={() => setPlaying(true)} onPause={() => setPlaying(false)} onEnded={() => setPlaying(false)} onError={() => setAvailable(false)} />}
-      {item.example && <div className="audio-actions">
+      {item.audio_file && <audio ref={audioRef} src={audioUrl} onPlay={() => setPlaying(true)} onPause={() => setPlaying(false)} onEnded={() => setPlaying(false)} onError={() => setAvailable(false)} />}
+      {item.audio_file && <div className="audio-actions">
         <button className="primary-button" onClick={toggleAudio} disabled={available !== true}>
-          {playing ? <Pause size={17} /> : <Play size={17} fill="currentColor" />} Listen to word + example
+          {playing ? <Pause size={17} /> : <Play size={17} fill="currentColor" />} {item.audio_example !== undefined ? 'Listen to word' : 'Listen to word + example'}
         </button>
       </div>}
-      {item.example && available === false && <p className="audio-note">Full listening track not available yet.</p>}
+      {item.audio_file && available === false && <p className="audio-note">Word audio is not available yet.</p>}
       <div className="practice-modes" role="group" aria-label="Pronunciation practice type">
-        {item.example && <button className={mode === 'word' ? 'active' : ''} aria-pressed={mode === 'word'} disabled={recording} onClick={() => changeMode('word')}>Word</button>}
-        <button className={mode === 'sentence' ? 'active' : ''} aria-pressed={mode === 'sentence'} disabled={recording} onClick={() => changeMode('sentence')}>Sentence</button>
+        <button className={mode === 'word' ? 'active' : ''} aria-pressed={mode === 'word'} disabled={recording} onClick={() => changeMode('word')}>Word</button>
+        {item.example && <button className={mode === 'sentence' ? 'active' : ''} aria-pressed={mode === 'sentence'} disabled={recording} onClick={() => changeMode('sentence')}>Sentence</button>}
       </div>
       <p className="practice-prompt" lang={lang}>{mode === 'word' ? item.word : (item.example || item.word)}</p>
-      <audio ref={referenceRef} src={referenceUrl} onPlay={() => setReferencePlaying(true)} onPause={() => setReferencePlaying(false)} onEnded={() => setReferencePlaying(false)} onError={() => setReferenceAvailable(false)} />
+      {referenceUrl && <audio ref={referenceRef} src={referenceUrl} onPlay={() => setReferencePlaying(true)} onPause={() => setReferencePlaying(false)} onEnded={() => setReferencePlaying(false)} onError={() => setReferenceAvailable(false)} />}
       <div className="audio-actions">
         <button className="reference-button" onClick={toggleReference} disabled={referenceAvailable !== true}>
           {referencePlaying ? <Pause size={16} /> : <Play size={16} />} Listen to {mode}

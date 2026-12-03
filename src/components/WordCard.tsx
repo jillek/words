@@ -1,6 +1,7 @@
-import { useEffect, useRef, useState } from 'react'
+import { useEffect, useMemo, useRef, useState } from 'react'
+import type { PointerEvent as ReactPointerEvent, SyntheticEvent } from 'react'
 import { Pause, Play, Volume2 } from 'lucide-react'
-import type { Language, TrackId, WordItem } from '../types/curriculum'
+import type { Language, LearnerLanguage, TrackId, WordItem } from '../types/curriculum'
 import { stripDisplayQualifier } from '../utils/wordDisplay'
 import ToddlerIllustration from './ToddlerIllustration'
 import './WordCard.css'
@@ -20,35 +21,90 @@ const trackLanguages: Record<TrackId, Language> = {
 interface WordCardProps {
   word: WordItem
   category: 'toddler' | 'adult'
+  learnerLanguage: LearnerLanguage
 }
 
-export default function WordCard({ word, category }: WordCardProps) {
+const learnerLanguageTags: Record<LearnerLanguage, string> = {
+  en: 'en',
+  nl: 'nl-NL',
+  yue: 'zh-HK',
+}
+
+function tokenizeSentence(sentence: string, language: Language): string[] {
+  if (language.startsWith('zh')) {
+    return Array.from(sentence).filter((character) => !/\s/u.test(character))
+  }
+  return sentence.match(/\S+/gu) ?? []
+}
+
+function activeTokenAtProgress(tokens: string[], progress: number): number | null {
+  const totalLength = tokens.reduce((total, token) => total + Array.from(token).length, 0)
+  if (totalLength === 0) return null
+
+  let position = Math.min(totalLength - 1, Math.max(0, progress) * totalLength)
+  for (let index = 0; index < tokens.length; index += 1) {
+    position -= Array.from(tokens[index]!).length
+    if (position < 0) return index
+  }
+  return tokens.length - 1
+}
+
+export default function WordCard({ word, category, learnerLanguage }: WordCardProps) {
   const audioRef = useRef<HTMLAudioElement>(null)
+  const sentenceAudioRef = useRef<HTMLAudioElement>(null)
+  const pressTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null)
+  const pressStateRef = useRef<{
+    pointerId: number
+    x: number
+    y: number
+    interactive: boolean
+    moved: boolean
+    longPressed: boolean
+  } | null>(null)
   const [isPlaying, setIsPlaying] = useState(false)
+  const [isSentencePlaying, setIsSentencePlaying] = useState(false)
   const [playbackRate, setPlaybackRate] = useState(1)
+  const [activeSentenceToken, setActiveSentenceToken] = useState<number | null>(null)
   const [audioError, setAudioError] = useState('')
   const isToddler = category === 'toddler'
   const displayWord = stripDisplayQualifier(word.word)
-  const audioSrc = `/${word.audioFile.replace(/^\/+/, '').split('/').map(encodeURIComponent).join('/')}`
-  const language = trackLanguages[word.trackId]
+  const audioFile = word.audioFile.replace(/^\/+/, '')
+  const audioSrc = `/${audioFile.split('/').map(encodeURIComponent).join('/')}`
+  const sentenceAudioFile = word.audioExample !== undefined
+    ? word.audioExample.trim()
+    : audioFile.replace(/(\.[^./]+)$/, '_sentence$1')
+  const sentenceAudioSrc = sentenceAudioFile
+    ? `/${sentenceAudioFile.split('/').map(encodeURIComponent).join('/')}`
+    : ''
+  const hasSentenceAudio = sentenceAudioFile.length > 0
+  const language = word.sourceLang ?? trackLanguages[word.trackId]
+  const translationLanguage = learnerLanguageTags[learnerLanguage]
+  const sentenceTokens = useMemo(() => tokenizeSentence(word.example, language), [language, word.example])
 
   useEffect(() => {
     const audio = audioRef.current
+    const sentenceAudio = sentenceAudioRef.current
     audio?.pause()
+    sentenceAudio?.pause()
     if (audio) {
       audio.currentTime = 0
       audio.playbackRate = 1
     }
+    if (sentenceAudio) sentenceAudio.currentTime = 0
     setIsPlaying(false)
+    setIsSentencePlaying(false)
+    setActiveSentenceToken(null)
     setPlaybackRate(1)
     setAudioError('')
-  }, [audioSrc])
+  }, [audioSrc, sentenceAudioSrc])
 
   async function playAtRate(rate: number) {
     const audio = audioRef.current
     if (!audio) return
 
     setAudioError('')
+    sentenceAudioRef.current?.pause()
+    setIsSentencePlaying(false)
     if (!audio.paused && audio.playbackRate === rate) {
       audio.pause()
       return
@@ -67,9 +123,102 @@ export default function WordCard({ word, category }: WordCardProps) {
     }
   }
 
+  async function playSentence() {
+    const audio = sentenceAudioRef.current
+    if (!audio) return
+
+    setAudioError('')
+    audioRef.current?.pause()
+    setIsPlaying(false)
+    if (!audio.paused) {
+      audio.pause()
+      return
+    }
+
+    audio.currentTime = 0
+    audio.playbackRate = 1
+    setActiveSentenceToken(0)
+    try {
+      await audio.play()
+    } catch {
+      setIsSentencePlaying(false)
+      setAudioError('Example sentence audio could not be played.')
+    }
+  }
+
+  function clearPressTimer() {
+    if (pressTimerRef.current !== null) {
+      clearTimeout(pressTimerRef.current)
+      pressTimerRef.current = null
+    }
+  }
+
+  function handlePointerDown(event: ReactPointerEvent<HTMLElement>) {
+    if (event.button !== 0) return
+    const target = event.target
+    const interactive = target instanceof Element &&
+      Boolean(target.closest('button, a, summary, input, select, audio'))
+    const press = {
+      pointerId: event.pointerId,
+      x: event.clientX,
+      y: event.clientY,
+      interactive,
+      moved: false,
+      longPressed: false,
+    }
+    pressStateRef.current = press
+    if (interactive) return
+
+    pressTimerRef.current = setTimeout(() => {
+      if (pressStateRef.current !== press || press.moved) return
+      press.longPressed = true
+      void playAtRate(0.75)
+      try {
+        if ('vibrate' in navigator) navigator.vibrate(15)
+      } catch {
+        // Haptics are optional and may be blocked by the browser.
+      }
+    }, 500)
+  }
+
+  function handlePointerMove(event: ReactPointerEvent<HTMLElement>) {
+    const press = pressStateRef.current
+    if (!press || press.pointerId !== event.pointerId || press.interactive || press.moved) return
+    if (Math.hypot(event.clientX - press.x, event.clientY - press.y) > 12) {
+      press.moved = true
+      clearPressTimer()
+    }
+  }
+
+  function handlePointerUp(event: ReactPointerEvent<HTMLElement>) {
+    const press = pressStateRef.current
+    if (!press || press.pointerId !== event.pointerId) return
+    clearPressTimer()
+    pressStateRef.current = null
+    if (press.interactive || press.moved || press.longPressed) return
+    void playAtRate(1)
+  }
+
+  function cancelPointerPress() {
+    clearPressTimer()
+    pressStateRef.current = null
+  }
+
+  function updateSentenceHighlight(event: SyntheticEvent<HTMLAudioElement>) {
+    const { currentTime, duration } = event.currentTarget
+    if (!Number.isFinite(duration) || duration <= 0) return
+    setActiveSentenceToken(activeTokenAtProgress(sentenceTokens, currentTime / duration))
+  }
+
   return (
     <article
       className={`word-card ${isToddler ? 'word-card--toddler' : 'word-card--adult'}`}
+      onPointerDown={handlePointerDown}
+      onPointerMove={handlePointerMove}
+      onPointerUp={handlePointerUp}
+      onPointerCancel={cancelPointerPress}
+      onPointerLeave={cancelPointerPress}
+      onContextMenu={(event) => event.preventDefault()}
     >
       {isToddler && (
         <ToddlerIllustration
@@ -85,7 +234,7 @@ export default function WordCard({ word, category }: WordCardProps) {
           {displayWord}
         </h2>
         {word.phonetic && <p className="word-card-phonetic" lang={language}>{word.phonetic}</p>}
-        {word.translation && <p className="word-card-translation">{word.translation}</p>}
+        {word.translation && <p className="word-card-translation" lang={translationLanguage}>{word.translation}</p>}
 
         <div className={`word-card-controls ${isToddler ? 'word-card-controls--toddler' : ''}`}>
           <button
@@ -114,15 +263,56 @@ export default function WordCard({ word, category }: WordCardProps) {
 
         {word.example && isToddler && (
           <div className="word-card-example word-card-example--toddler">
-            <span>Example</span>
-            <p lang={language}>{word.example}</p>
+            <div className="word-card-example-heading">
+              <span>Example</span>
+              {hasSentenceAudio && (
+                <button
+                  type="button"
+                  className="word-card-example-play"
+                  onClick={() => void playSentence()}
+                  aria-label={isSentencePlaying ? 'Pause example sentence' : 'Play example sentence'}
+                >
+                  {isSentencePlaying ? <Pause aria-hidden="true" /> : <Play aria-hidden="true" />}
+                </button>
+              )}
+            </div>
+            <p className="word-card-karaoke" lang={language}>
+              {sentenceTokens.map((token, index) => (
+                <span key={`${index}:${token}`} className={index === activeSentenceToken ? 'is-active' : ''}>
+                  {token}{language.startsWith('zh') ? '' : ' '}
+                </span>
+              ))}
+            </p>
+            {word.exampleTranslation && (
+              <p className="word-card-example-translation" lang={translationLanguage}>{word.exampleTranslation}</p>
+            )}
           </div>
         )}
 
         {word.example && !isToddler && (
           <details className="word-card-example" aria-label="Example sentence">
             <summary>Example sentence</summary>
-            <p lang={language}>{word.example}</p>
+            {hasSentenceAudio && (
+              <button
+                type="button"
+                className="word-card-example-play"
+                onClick={() => void playSentence()}
+                aria-label={isSentencePlaying ? 'Pause example sentence' : 'Play example sentence'}
+              >
+                {isSentencePlaying ? <Pause aria-hidden="true" /> : <Play aria-hidden="true" />}
+                <span>Listen to sentence</span>
+              </button>
+            )}
+            <p className="word-card-karaoke" lang={language}>
+              {sentenceTokens.map((token, index) => (
+                <span key={`${index}:${token}`} className={index === activeSentenceToken ? 'is-active' : ''}>
+                  {token}{language.startsWith('zh') ? '' : ' '}
+                </span>
+              ))}
+            </p>
+            {word.exampleTranslation && (
+              <p className="word-card-example-translation" lang={translationLanguage}>{word.exampleTranslation}</p>
+            )}
           </details>
         )}
 
@@ -145,6 +335,23 @@ export default function WordCard({ word, category }: WordCardProps) {
           setAudioError('Reference audio could not be loaded.')
         }}
       />
+      {word.example && hasSentenceAudio && <audio
+        ref={sentenceAudioRef}
+        src={sentenceAudioSrc}
+        preload="none"
+        onPlay={() => setIsSentencePlaying(true)}
+        onPause={() => setIsSentencePlaying(false)}
+        onTimeUpdate={updateSentenceHighlight}
+        onEnded={() => {
+          setIsSentencePlaying(false)
+          setActiveSentenceToken(null)
+        }}
+        onError={() => {
+          setIsSentencePlaying(false)
+          setAudioError('Example sentence audio could not be loaded.')
+        }}
+      />}
+      {isPlaying && playbackRate === 0.75 && <span className="word-card-slow-indicator" aria-live="polite">🐌 Slow audio</span>}
     </article>
   )
 }
