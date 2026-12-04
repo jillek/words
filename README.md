@@ -18,6 +18,19 @@ computer that generated the MP3s to hear them; entries without files are shown
 as unavailable. For a production build, run `npm run build` and `npm run preview`.
 Build again after adding or changing CSV entries or MP3 files.
 
+### Local Azure pronunciation assessment
+
+Create a `.dev.vars` file with your Azure Speech key and region:
+
+```ini
+AZURE_SPEECH_KEY=your-key
+AZURE_SPEECH_REGION=your-region
+```
+
+Build the app once, then start `npm run dev:worker` and `npm run dev` in
+separate terminals. The Vite server proxies `/api/*` requests to the local
+Worker on port 8787. `.dev.vars` is git-ignored; never commit Azure credentials.
+
 ## D1 database
 
 Install dependencies with `bun install`, then generate and apply the local D1

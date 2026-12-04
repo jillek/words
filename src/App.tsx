@@ -546,7 +546,7 @@ function App() {
                     item={practiceItem}
                     mode={practiceMode}
                     lang={activeSourceLanguage ?? track.language}
-                    category={item.category ?? track.category}
+                    kidsMode={track.id === 'dutch-bak'}
                     onPronunciationScore={handlePronunciationScore}
                   />}
                 </div>
