@@ -88,9 +88,13 @@
 }
 
 .voice-note-feedback {
+  display: grid;
+  justify-items: center;
+  gap: 4px;
   color: #547c5f;
   font-size: 14px;
   line-height: 1.5;
+  text-align: center;
 }
 
 .voice-note-feedback p {

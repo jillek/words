@@ -87,8 +87,12 @@ export default function PitchComparison({
     assessmentMode === 'word' && !/\s/u.test(referenceText.trim()) && hasExample
 
   if (assessmentLoading || !assessment) return null
+  const starCount = assessment.accuracyScore >= 85 ? 3 : passed ? 2 : 1
   return (
     <section className="voice-note-feedback" aria-label="Pronunciation feedback" aria-live="polite">
+      <span className="score-stars" role="img" aria-label={`Pronunciation assessment: ${starCount} out of 3 stars`}>
+        {'★'.repeat(starCount)}{'☆'.repeat(3 - starCount)}
+      </span>
       <strong>{passed ? 'Great speaking! Keep it up!' : 'Nice try! Let’s practice again!'}</strong>
       {noMatchForSingleWord && (
         <p>Try the full example sentence for better recognition.</p>
