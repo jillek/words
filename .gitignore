@@ -9,3 +9,5 @@ dist/
 audio/pitch_contours.json
 .wrangler/
 *.tsbuildinfo
+ios/App/Pods/
+**/xcuserdata/

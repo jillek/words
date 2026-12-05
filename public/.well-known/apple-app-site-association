@@ -1,0 +1,20 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": [
+          "4935KD3BKL.com.jillekuipers.littlebylittle"
+        ],
+        "components": [
+          { "/": "/auth/*" },
+          { "/": "/tracks/*" }
+        ]
+      }
+    ]
+  },
+  "webcredentials": {
+    "apps": [
+      "4935KD3BKL.com.jillekuipers.littlebylittle"
+    ]
+  }
+}

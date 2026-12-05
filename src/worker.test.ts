@@ -70,6 +70,39 @@ test("rejects untrusted origins before rate limiting or Azure", async () => {
   assert.equal(response.status, 403)
 })
 
+test("serves the Apple association file as JSON without redirects", async () => {
+  const env = makeEnv()
+  let assetRequest: Request | undefined
+  env.ASSETS = {
+    fetch: async (request) => {
+      assetRequest = request as Request
+      return new Response('{"applinks":{}}', { headers: { "Content-Type": "text/plain" } })
+    },
+  }
+  const response = await worker.fetch(
+    new Request("https://littlebylittle.jillekuipers.com/.well-known/apple-app-site-association"),
+    env,
+  )
+  assert.equal(assetRequest?.url, "https://littlebylittle.jillekuipers.com/.well-known/apple-app-site-association")
+  assert.equal(response.status, 200)
+  assert.equal(response.headers.get("Content-Type"), "application/json")
+  assert.equal(response.headers.get("Location"), null)
+  assert.deepEqual(await response.json(), { applinks: {} })
+})
+
+test("allows HTTPS localhost as the Capacitor app origin", async () => {
+  const response = await worker.fetch(new Request("https://littlebylittle.jillekuipers.com/api/assess", {
+    method: "OPTIONS",
+    headers: {
+      Origin: "https://localhost",
+      "Access-Control-Request-Method": "POST",
+    },
+  }), makeEnv())
+  assert.equal(response.status, 204)
+  assert.equal(response.headers.get("Access-Control-Allow-Origin"), "https://localhost")
+  assert.match(response.headers.get("Access-Control-Allow-Methods") ?? "", /POST/u)
+})
+
 test("rejects undersized uploads before querying D1", async () => {
   let batchCalled = false
   const env = makeEnv({ onBatch: () => { batchCalled = true } })

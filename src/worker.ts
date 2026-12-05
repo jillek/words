@@ -20,6 +20,7 @@ function isTrustedRequest(request: Request): boolean {
     const url = new URL(source);
     if (url.username || url.password) return false;
     const trusted = (url.protocol === "https:" && url.host === "littlebylittle.jillekuipers.com")
+      || (url.protocol === "https:" && url.hostname === "localhost")
       || (url.protocol === "capacitor:" && url.host === "localhost")
       || (url.protocol === "http:" && url.hostname === "localhost");
     if (!trusted) return false;
@@ -29,6 +30,15 @@ function isTrustedRequest(request: Request): boolean {
   } catch {
     return false;
   }
+}
+
+function assessmentResponse(request: Request, body: unknown, status = 200): Response {
+  const headers = new Headers({ Vary: "Origin" });
+  const origin = request.headers.get("Origin");
+  if (origin && isTrustedRequest(request)) {
+    headers.set("Access-Control-Allow-Origin", origin);
+  }
+  return Response.json(body, { status, headers });
 }
 
 async function readLimitedBody(request: Request): Promise<Uint8Array | null> {
@@ -123,18 +133,41 @@ export default {
   async fetch(request: Request, env: Env): Promise<Response> {
     const url = new URL(request.url);
 
-    if (url.pathname === "/api/assess" && request.method === "POST") {
+    if (url.pathname === "/api/assess" && request.method === "OPTIONS") {
       if (!isTrustedRequest(request)) {
         return Response.json({ error: "Origin not allowed." }, { status: 403 });
+      }
+      const headers = new Headers({
+        "Access-Control-Allow-Methods": "POST, OPTIONS",
+        "Access-Control-Allow-Headers": "Content-Type",
+        "Access-Control-Max-Age": "86400",
+        Vary: "Origin",
+      });
+      const origin = request.headers.get("Origin");
+      if (origin) headers.set("Access-Control-Allow-Origin", origin);
+      return new Response(null, { status: 204, headers });
+    }
+
+    if (url.pathname === "/.well-known/apple-app-site-association" && request.method === "GET") {
+      const asset = await env.ASSETS.fetch(new Request(url, { method: "GET", redirect: "manual" }));
+      if (!asset.ok) return new Response("Not found", { status: 404 });
+      const headers = new Headers(asset.headers);
+      headers.set("Content-Type", "application/json");
+      return new Response(asset.body, { status: 200, headers });
+    }
+
+    if (url.pathname === "/api/assess" && request.method === "POST") {
+      if (!isTrustedRequest(request)) {
+        return assessmentResponse(request, { error: "Origin not allowed." }, 403);
       }
       try {
         const clientIp = request.headers.get("CF-Connecting-IP") || "unknown";
         const { success } = await env.ASSESS_LIMITER.limit({ key: clientIp });
         if (!success) {
-          return Response.json({ error: "Too many attempts, please wait a few seconds." }, { status: 429 });
+          return assessmentResponse(request, { error: "Too many attempts, please wait a few seconds." }, 429);
         }
         const body = await readLimitedBody(request);
-        if (!body) return Response.json({ error: "Invalid or oversized request." }, { status: 400 });
+        if (!body) return assessmentResponse(request, { error: "Invalid or oversized request." }, 400);
         const requestBody = new ArrayBuffer(body.byteLength);
         new Uint8Array(requestBody).set(body);
         let formData: FormData;
@@ -145,7 +178,7 @@ export default {
             body: requestBody,
           }).formData();
         } catch {
-          return Response.json({ error: "Invalid multipart request." }, { status: 400 });
+          return assessmentResponse(request, { error: "Invalid multipart request." }, 400);
         }
         const audioValue = formData.get("audio");
         const referenceValue = formData.get("referenceText");
@@ -154,29 +187,33 @@ export default {
 
         if (!(audioValue instanceof File) || audioValue.size < 4_000 || audioValue.size > 500_000
           || referenceText.length < 1 || referenceText.length > 200) {
-          return Response.json({ error: "Invalid audio or referenceText." }, { status: 400 });
+          return assessmentResponse(request, { error: "Invalid audio or referenceText." }, 400);
         }
         if (typeof locale !== "string" || !["zh-CN", "zh-HK", "nl-NL"].includes(locale)) {
-          return Response.json({ error: "Unsupported locale" }, { status: 400 });
+          return assessmentResponse(request, { error: "Unsupported locale" }, 400);
         }
         const audioBytes = await audioValue.arrayBuffer();
         if (!isSupportedWav(audioBytes)) {
-          return Response.json({ error: "Audio must be a 16 kHz, 16-bit mono PCM WAV." }, { status: 400 });
+          return assessmentResponse(request, { error: "Audio must be a 16 kHz, 16-bit mono PCM WAV." }, 400);
         }
         if (!env.AZURE_SPEECH_KEY || !env.AZURE_SPEECH_REGION) {
-          return Response.json({ error: "Azure Speech is not configured" }, { status: 500 });
+          return assessmentResponse(request, { error: "Azure Speech is not configured" }, 500);
         }
 
         const seconds = Math.max(1, (audioBytes.byteLength - 44) / 32_000);
         const reservation = await reserveSpeechUsage(env.DB, await hashClientIp(clientIp), seconds);
         if (reservation === "monthly") {
-          return Response.json({
+          return assessmentResponse(request, {
             error: "Monthly free speech quota reached. Practice audio playback is still available!",
             quotaExceeded: true,
-          }, { status: 503 });
+          }, 503);
         }
         if (reservation === "daily") {
-          return Response.json({ error: "Daily speaking limit reached. You can still listen and try again tomorrow." }, { status: 429 });
+          return assessmentResponse(
+            request,
+            { error: "Daily speaking limit reached. You can still listen and try again tomorrow." },
+            429,
+          );
         }
 
         const pronConfig = {
@@ -201,10 +238,10 @@ export default {
         });
 
         if (azureRes.status === 429) {
-          return Response.json({ error: "Server busy, try again in 2 seconds." }, { status: 429 });
+          return assessmentResponse(request, { error: "Server busy, try again in 2 seconds." }, 429);
         }
         if (!azureRes.ok) {
-          return Response.json({ error: "Azure Speech error" }, { status: azureRes.status });
+          return assessmentResponse(request, { error: "Azure Speech error" }, azureRes.status);
         }
         const data: unknown = await azureRes.json();
 
@@ -246,7 +283,7 @@ export default {
           }];
         });
 
-        return Response.json({
+        return assessmentResponse(request, {
           recognitionStatus: typeof result.RecognitionStatus === "string"
             ? result.RecognitionStatus
             : "Unknown",
@@ -259,7 +296,7 @@ export default {
         });
       } catch (err: unknown) {
         console.error("Pronunciation assessment failed:", err);
-        return Response.json({ error: "Pronunciation assessment is temporarily unavailable." }, { status: 500 });
+        return assessmentResponse(request, { error: "Pronunciation assessment is temporarily unavailable." }, 500);
       }
     }
 
