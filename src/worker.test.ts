@@ -132,6 +132,32 @@ test("allows authenticated GET requests in CORS preflight", async () => {
   assert.match(response.headers.get("Access-Control-Allow-Headers") ?? "", /Authorization/u)
 })
 
+test("returns public provider client IDs and allows Capacitor origin", async () => {
+  const env = makeEnv()
+  env.GOOGLE_CLIENT_ID = "  web-client-id  , other-client-id"
+  env.APPLE_WEB_CLIENT_ID = "apple-service-id"
+  const response = await worker.fetch(new Request("https://littlebylittle.jillekuipers.com/api/auth/config", {
+    headers: { Origin: "https://localhost" },
+  }), env)
+  assert.equal(response.status, 200)
+  assert.equal(response.headers.get("Access-Control-Allow-Origin"), "https://localhost")
+  assert.deepEqual(await response.json(), {
+    googleClientId: "web-client-id",
+    appleClientId: "apple-service-id",
+  })
+})
+
+test("returns default client configuration when provider IDs are missing", async () => {
+  const response = await worker.fetch(
+    new Request("https://littlebylittle.jillekuipers.com/api/auth/config"),
+    makeEnv(),
+  )
+  assert.deepEqual(await response.json(), {
+    googleClientId: null,
+    appleClientId: "com.jillekuipers.littlebylittle",
+  })
+})
+
 test("ensures speech usage exists before returning an authenticated account", async () => {
   let batchCalled = false
   const env = makeEnv({

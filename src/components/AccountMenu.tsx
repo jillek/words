@@ -4,6 +4,7 @@ import { SignInWithApple } from '@capacitor-community/apple-sign-in'
 import { GoogleSignIn } from '@capawesome/capacitor-google-sign-in'
 import { LogOut, UserRound, X } from 'lucide-react'
 import { apiFetch } from '../utils/api'
+import { fetchAuthConfig } from '../utils/authConfig'
 import { clearSessionToken, getSessionToken, setSessionToken } from '../utils/authSession'
 import './AccountMenu.css'
 
@@ -20,8 +21,8 @@ interface AccountDetails {
   dailySpeechLimitSeconds: number
 }
 
-const googleWebClientId = import.meta.env.VITE_GOOGLE_WEB_CLIENT_ID
-const appleWebClientId = import.meta.env.VITE_APPLE_WEB_CLIENT_ID
+const googleClientIdOverride = import.meta.env.VITE_GOOGLE_CLIENT_ID || import.meta.env.VITE_GOOGLE_WEB_CLIENT_ID
+const appleClientIdOverride = import.meta.env.VITE_APPLE_WEB_CLIENT_ID
 const googleNonceStorageKey = 'littlebylittle-google-nonce'
 const appleRedirectUrl = 'https://littlebylittle.jillekuipers.com/auth/apple/callback'
 
@@ -74,9 +75,13 @@ export default function AccountMenu() {
   const [open, setOpen] = useState(false)
   const [busy, setBusy] = useState(false)
   const [message, setMessage] = useState('')
+  const [configError, setConfigError] = useState('')
+  const [configLoading, setConfigLoading] = useState(true)
+  const [googleClientId, setGoogleClientId] = useState<string | null>(googleClientIdOverride || null)
+  const [appleClientId, setAppleClientId] = useState<string | null>(appleClientIdOverride || null)
   const [googleReady, setGoogleReady] = useState(false)
   const handledGoogleRedirect = useRef(false)
-  const appleAvailable = isNative || Boolean(appleWebClientId)
+  const appleAvailable = isNative || Boolean(appleClientId)
 
   const loadAccount = useCallback(async () => {
     const token = await getSessionToken()
@@ -142,11 +147,26 @@ export default function AccountMenu() {
   }, [loadAccount])
 
   useEffect(() => {
-    if (!googleWebClientId) return
+    let active = true
+    void fetchAuthConfig().then((config) => {
+      if (!active) return
+      setGoogleClientId(googleClientIdOverride || config.googleClientId)
+      setAppleClientId(appleClientIdOverride || config.appleClientId)
+    }).catch((error: unknown) => {
+      if (active) setConfigError(error instanceof Error ? error.message : 'Sign-in configuration is unavailable.')
+    }).finally(() => {
+      if (active) setConfigLoading(false)
+    })
+    return () => { active = false }
+  }, [])
+
+  useEffect(() => {
+    if (!googleClientId) return
+    const clientId = googleClientId
     let active = true
     async function initializeGoogle() {
       await GoogleSignIn.initialize({
-        clientId: googleWebClientId,
+        clientId,
         ...(!isNative ? {
           redirectUrl: `${window.location.origin}/auth/google/callback`,
         } : {}),
@@ -173,16 +193,18 @@ export default function AccountMenu() {
       if (active) setMessage(error instanceof Error ? error.message : 'Google sign-in is unavailable.')
     })
     return () => { active = false }
-  }, [completeSignIn, isNative])
+  }, [completeSignIn, googleClientId, isNative])
 
   async function signInWithApple() {
     setBusy(true)
     setMessage('')
     try {
+      const clientId = isNative ? 'com.jillekuipers.littlebylittle' : appleClientId
+      if (!clientId) throw new Error('Apple sign-in is not configured.')
       const rawNonce = randomNonce()
       const nonce = isNative ? await hashNonce(rawNonce) : rawNonce
       const result = await SignInWithApple.authorize({
-        clientId: isNative ? 'com.jillekuipers.littlebylittle' : appleWebClientId!,
+        clientId,
         redirectURI: appleRedirectUrl,
         scopes: 'email name',
         state: randomNonce(),
@@ -274,12 +296,12 @@ export default function AccountMenu() {
                     Continue with Apple
                   </button>
                 )}
-                {googleWebClientId && googleReady && (
+                {googleClientId && googleReady && (
                   <button type="button" className="account-provider-button account-provider-button--google" onClick={() => void signInWithGoogle()} disabled={busy}>
                     Continue with Google
                   </button>
                 )}
-                {!appleAvailable && !googleWebClientId && (
+                {!configLoading && !configError && !appleAvailable && !googleClientId && (
                   <p className="account-setup-note">Sign-in providers are not configured yet. Guest practice is ready.</p>
                 )}
                 <button type="button" className="account-guest-button" onClick={() => setOpen(false)} disabled={busy}>
@@ -288,6 +310,7 @@ export default function AccountMenu() {
               </>
             )}
             {busy && <p className="account-status" role="status">Connecting securely…</p>}
+            {configError && <p className="account-error" role="alert">{configError}</p>}
             {message && <p className="account-error" role="alert">{message}</p>}
           </section>
         </div>

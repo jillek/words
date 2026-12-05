@@ -11,3 +11,4 @@ audio/pitch_contours.json
 *.tsbuildinfo
 ios/App/Pods/
 **/xcuserdata/
+

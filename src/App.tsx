@@ -2,6 +2,7 @@ import { useCallback, useEffect, useRef, useState } from 'react'
 import type { TouchEvent as ReactTouchEvent } from 'react'
 import { BookOpen, Check, ChevronDown, ChevronLeft, ChevronRight, Ear, Headphones, Heart, Menu, Search, X } from 'lucide-react'
 import AccountMenu from './components/AccountMenu'
+import AITeacher from './components/AITeacher'
 import AudioPractice from './AudioPractice'
 import DailyRewardModal from './components/DailyRewardModal'
 import DailyStreakIndicator from './components/DailyStreakIndicator'
@@ -114,6 +115,7 @@ function progressKey(word: WordItem): string {
 }
 
 function App() {
+  const [view, setView] = useState<'flashcards' | 'teacher'>('flashcards')
   const [track, setTrack] = useState<TrackMeta | null>(null)
   const [trackLoadVersion, setTrackLoadVersion] = useState(0)
   const [words, setWords] = useState<WordItem[]>([])
@@ -396,6 +398,10 @@ function App() {
           <div><strong>little by little<span>.</span></strong><small>LANGUAGE PRACTICE</small></div>
         </div>
         <div className={`topbar-right ${mobileMenuOpen ? 'mobile-tools-open' : ''}`}>
+          <nav className="practice-view-tabs" aria-label="Practice views">
+            <button type="button" aria-current={view === 'flashcards' ? 'page' : undefined} onClick={() => { setView('flashcards'); setMobileMenuOpen(false) }}>Flashcards</button>
+            <button type="button" aria-current={view === 'teacher' ? 'page' : undefined} onClick={() => { setView('teacher'); setMobileMenuOpen(false) }}>AI Teacher</button>
+          </nav>
           <TrackSelector onTrackChange={handleTrackChange} />
           <label className="track-selector learner-language-selector">
             <span className="track-selector-label">LEARNER LANGUAGE</span>
@@ -432,7 +438,8 @@ function App() {
       </header>
       {mobileMenuOpen && <button className="mobile-menu-scrim" aria-label="Close practice menu" onClick={() => setMobileMenuOpen(false)} />}
 
-      <main className="workspace">
+      {view === 'teacher' && <AITeacher learnerLanguage={learnerLanguage} />}
+      <main className="workspace" hidden={view !== 'flashcards'}>
         <section className="page-heading">
           <div>
             <div className="eyebrow"><span /> YOUR WORDS, YOUR PACE</div>

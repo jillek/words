@@ -1,4 +1,5 @@
-import type { D1Database, RateLimit } from "@cloudflare/workers-types";
+import type { Ai, D1Database, RateLimit } from "@cloudflare/workers-types";
+import { handleChat } from "./chatWorker";
 
 export interface Env {
   ASSETS: { fetch: typeof fetch };
@@ -8,6 +9,7 @@ export interface Env {
   GOOGLE_CLIENT_ID?: string;
   DB: D1Database;
   ASSESS_LIMITER: RateLimit;
+  AI: Ai;
 }
 
 const maxRequestBytes = 520_000;
@@ -18,6 +20,7 @@ const proUserDailySecondsLimit = 3_600;
 const sessionLifetimeMs = 30 * 24 * 60 * 60 * 1000;
 const apiPaths = new Set([
   "/api/assess",
+  "/api/auth/config",
   "/api/auth/apple",
   "/api/auth/google",
   "/api/auth/logout",
@@ -378,7 +381,7 @@ export default {
   async fetch(request: Request, env: Env): Promise<Response> {
     const url = new URL(request.url);
 
-    if (apiPaths.has(url.pathname) && request.method === "OPTIONS") {
+    if ((apiPaths.has(url.pathname) || url.pathname.startsWith("/api/chat/")) && request.method === "OPTIONS") {
       if (!isTrustedRequest(request)) {
         return Response.json({ error: "Origin not allowed." }, { status: 403 });
       }
@@ -391,6 +394,25 @@ export default {
       const origin = request.headers.get("Origin");
       if (origin) headers.set("Access-Control-Allow-Origin", origin);
       return new Response(null, { status: 204, headers });
+    }
+
+    if (url.pathname.startsWith("/api/chat/")) {
+      return handleChat(request, env, {
+        trusted: isTrustedRequest,
+        response: assessmentResponse,
+        authenticate: (req) => authenticatedUser(req, env.DB),
+        readBody: readLimitedBody,
+        validWav: isSupportedWav,
+        hashIp: hashClientIp,
+        reserveSpeech: (clientKey, seconds, dailyLimit) => reserveSpeechUsage(env.DB, clientKey, seconds, dailyLimit),
+      });
+    }
+
+    if (url.pathname === "/api/auth/config" && request.method === "GET") {
+      return assessmentResponse(request, {
+        googleClientId: env.GOOGLE_CLIENT_ID?.split(",")[0]?.trim() || null,
+        appleClientId: env.APPLE_WEB_CLIENT_ID || "com.jillekuipers.littlebylittle",
+      });
     }
 
     if ((url.pathname === "/api/auth/apple" || url.pathname === "/api/auth/google")

@@ -78,10 +78,14 @@ APPLE_WEB_CLIENT_ID=your-apple-service-id
 ```
 
 `GOOGLE_CLIENT_ID` may be a comma-separated list when Google issues ID tokens
-for multiple configured OAuth audiences. Set `APPLE_WEB_CLIENT_ID` when using
-web Sign in with Apple; native Apple sign-in uses the app bundle ID. For the
-frontend build, set `VITE_GOOGLE_WEB_CLIENT_ID` and (for web Apple sign-in)
-`VITE_APPLE_WEB_CLIENT_ID` in `.env`. Register
+for multiple configured OAuth audiences; the first must be the Google web
+client ID. The app fetches these public client IDs from `/api/auth/config` at
+runtime; do not put a client secret in either variable. Set
+`APPLE_WEB_CLIENT_ID` to the Apple Service ID for web sign-in; without it the
+endpoint returns the native bundle ID, which is not a substitute for a web
+Service ID. `VITE_GOOGLE_CLIENT_ID` (or the existing
+`VITE_GOOGLE_WEB_CLIENT_ID`) and `VITE_APPLE_WEB_CLIENT_ID` are optional
+build-time overrides and must match the Worker's accepted audiences. Register
 `https://littlebylittle.jillekuipers.com/auth/google/callback` as an allowed
 Google web redirect URI, and configure the Apple Service ID to return to
 `https://littlebylittle.jillekuipers.com/auth/apple/callback`.
@@ -89,9 +93,42 @@ Google web redirect URI, and configure the Apple Service ID to return to
 Native Google sign-in additionally needs a real iOS OAuth client ID in
 `ios/App/App/Info.plist` (`GIDClientID` and its URL scheme); the app intentionally
 keeps placeholders there so credentials are not committed. Configure the
-matching web client ID in the frontend and Worker environments. Apple Sign In
+matching web client ID in the Worker environment. Apple Sign In
 also requires the Apple capability and associated domains configured for the
 app's Apple Developer identifier.
+
+### AI Teacher
+
+The AI Teacher is separate from flashcard practice. Open it from the practice
+menu on mobile or the header on desktop. Guests can try three turns per UTC
+day; preview text stays on the current screen unless the learner signs in,
+when it is saved to their account. Signed-in users can resume conversations
+and save teacher phrases.
+
+Apply the new D1 migration before using the teacher, and enable the Workers AI
+binding in the deployed Worker. Free accounts get five teacher turns per UTC
+day; Pro accounts get 60. Free and guest speech is transcribed with Workers AI
+Whisper. The first eligible spoken Free turn also uses Azure pronunciation
+assessment; Pro spoken turns use Azure transcription and assessment. These
+Azure calls reserve the existing speech quota. Device speech synthesis is used
+for Free/guest playback; Pro playback uses Azure TTS and is limited to 60
+playbacks per user per day.
+
+Chat recordings are sent to Cloudflare Workers AI or Azure Speech, and
+conversation text is sent to Workers AI. Signed-in conversation text, feedback
+and saved phrases are stored in D1; recordings are not stored. Guest usage
+stores a hashed IP and quota counters, not conversation content.
+
+Teacher requests are limited to 15 seconds of audio, six previous messages,
+and 220 generated tokens. The teacher uses Llama 3.3 70B because Cloudflare
+lists the requested Llama 3.2 3B model as deprecated. An atomic, app-wide limit
+of 8,500 estimated units
+per UTC day uses `ceil(audioSeconds * 15) + 40` per attempt. Attempts count
+even when a provider fails. This is an application estimate, **not
+Cloudflare's actual Neuron meter or a guaranteed billing limit**: model rates,
+token counts, and other account workloads differ. Monitor the Workers AI
+dashboard and set account-level billing controls as appropriate. Azure TTS
+usage is separate from the shared speech-to-text seconds quota.
 
 Generate normalized voiced-pitch contours for the MP3s before seeding:
 

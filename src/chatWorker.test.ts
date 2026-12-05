@@ -1,0 +1,259 @@
+import assert from 'node:assert/strict'
+import { readFileSync, readdirSync } from 'node:fs'
+import test from 'node:test'
+import { DatabaseSync, type SQLInputValue } from 'node:sqlite'
+import worker, { type Env } from './worker'
+
+function createTestEnv() {
+  const sqlite = new DatabaseSync(':memory:')
+  for (const file of readdirSync('drizzle/migrations').filter((name) => name.endsWith('.sql')).sort()) {
+    sqlite.exec(readFileSync(`drizzle/migrations/${file}`, 'utf8'))
+  }
+  const prepare = (sql: string) => {
+    let values: SQLInputValue[] = []
+    const statement = {
+      bind: (...params: SQLInputValue[]) => { values = params; return statement },
+      first: async () => sqlite.prepare(sql).get(...values) ?? null,
+      all: async () => ({ results: sqlite.prepare(sql).all(...values) }),
+      run: async () => {
+        const result = sqlite.prepare(sql).run(...values)
+        return { meta: { changes: Number(result.changes) } }
+      },
+    }
+    return statement
+  }
+  const database = {
+    prepare,
+    batch: async (statements: { run: () => Promise<unknown> }[]) => {
+      for (const statement of statements) await statement.run()
+      return []
+    },
+  }
+  const calls: { model: string; input: Record<string, unknown> }[] = []
+  const env = {
+    ASSETS: { fetch },
+    AZURE_SPEECH_KEY: 'test-key',
+    AZURE_SPEECH_REGION: 'test-region',
+    DB: database,
+    ASSESS_LIMITER: { limit: async () => ({ success: true }) },
+    AI: {
+      run: async (model: string, input: Record<string, unknown>) => {
+        calls.push({ model, input })
+        if (model.includes('whisper')) return { text: 'Hallo daar' }
+        return { response: JSON.stringify({
+          nativeSuggestion: 'Hallo daar', phonetic: 'hɑlo', translation: 'Hello',
+          coachingTip: 'Nicely said.', teacherReply: 'Hoe gaat het?', teacherPhonetic: 'hu ɣat ət',
+          teacherTranslation: 'How are you?',
+        }) }
+      },
+    },
+  } as unknown as Env
+  return { env, sqlite, calls }
+}
+
+function chatRequest(path: string, method = 'GET', body?: FormData | string, token?: string) {
+  const headers = new Headers({ Origin: 'https://localhost', 'CF-Connecting-IP': '192.0.2.1' })
+  if (token) headers.set('Authorization', `Bearer ${token}`)
+  if (typeof body === 'string') headers.set('Content-Type', 'application/json')
+  return new Request(`https://littlebylittle.jillekuipers.com/api/chat/${path}`, {
+    method, headers, ...(body ? { body } : {}),
+  })
+}
+
+function form(message: string, conversationId?: string): FormData {
+  const data = new FormData()
+  data.set('locale', 'nl-NL')
+  data.set('scenarioId', 'bakery')
+  data.set('text', message)
+  if (conversationId) data.set('conversationId', conversationId)
+  return data
+}
+
+function audioForm(): FormData {
+  const buffer = new ArrayBuffer(32_044)
+  const view = new DataView(buffer)
+  for (const [offset, label] of [[0, 'RIFF'], [8, 'WAVE'], [12, 'fmt '], [36, 'data']] as const) {
+    for (let i = 0; i < label.length; i++) view.setUint8(offset + i, label.charCodeAt(i))
+  }
+  view.setUint32(4, buffer.byteLength - 8, true)
+  view.setUint32(16, 16, true)
+  view.setUint16(20, 1, true)
+  view.setUint16(22, 1, true)
+  view.setUint32(24, 16_000, true)
+  view.setUint32(28, 32_000, true)
+  view.setUint16(32, 2, true)
+  view.setUint16(34, 16, true)
+  view.setUint32(40, buffer.byteLength - 44, true)
+  const data = new FormData()
+  data.set('locale', 'nl-NL')
+  data.set('scenarioId', 'bakery')
+  data.set('audio', new Blob([buffer], { type: 'audio/wav' }), 'voice.wav')
+  return data
+}
+
+async function addUser(sqlite: DatabaseSync, id: string, token: string, plan: 'free' | 'pro' = 'free') {
+  const hash = Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256', new TextEncoder().encode(token))),
+    (byte) => byte.toString(16).padStart(2, '0')).join('')
+  sqlite.prepare("INSERT INTO users (id, provider, provider_sub, plan) VALUES (?, 'google', ?, ?)").run(id, id, plan)
+  sqlite.prepare("INSERT INTO sessions (token_hash, user_id, expires_at) VALUES (?, ?, '2099-01-01T00:00:00.000Z')").run(hash, id)
+}
+
+test('guest preview keeps messages out of D1 and enforces the three-turn quota', async () => {
+  const { env, sqlite, calls } = createTestEnv()
+  try {
+    for (let i = 0; i < 3; i++) {
+      const response = await worker.fetch(chatRequest('turn', 'POST', form('Hallo')), env)
+      assert.equal(response.status, 200)
+      const data = await response.json() as { conversation: unknown; turns: unknown[] }
+      assert.equal(data.conversation, null)
+      assert.equal(data.turns.length, 2)
+    }
+    const limited = await worker.fetch(chatRequest('turn', 'POST', form('Hallo')), env)
+    assert.equal(limited.status, 429)
+    assert.equal((sqlite.prepare('SELECT COUNT(*) AS n FROM conversations').get() as { n: number }).n, 0)
+    assert.equal((sqlite.prepare('SELECT COUNT(*) AS n FROM conversation_turns').get() as { n: number }).n, 0)
+    assert.equal(calls.length, 3)
+    assert.equal(calls[0]?.input.max_tokens, 220)
+  } finally { sqlite.close() }
+})
+
+test('a guest preview can be saved only after sign-in', async () => {
+  const { env, sqlite } = createTestEnv()
+  const token = 'E'.repeat(43)
+  try {
+    const response = await worker.fetch(chatRequest('turn', 'POST', form('Hallo')), env)
+    const data = await response.json() as { turns: unknown[] }
+    const body = JSON.stringify({ previewId: 'preview-1', scenarioId: 'bakery', locale: 'nl-NL', turns: data.turns })
+    assert.equal((await worker.fetch(chatRequest('import', 'POST', body), env)).status, 401)
+    await addUser(sqlite, 'new-user', token)
+    const saved = await worker.fetch(chatRequest('import', 'POST', body, token), env)
+    assert.equal(saved.status, 200)
+    const savedData = await saved.json() as { conversation: { id: string }; turns: unknown[] }
+    assert.equal(savedData.turns.length, 2)
+    assert.equal((await worker.fetch(chatRequest(`threads/${savedData.conversation.id}`, 'GET', undefined, token), env)).status, 200)
+    const retried = await worker.fetch(chatRequest('import', 'POST', body, token), env)
+    assert.equal((await retried.json() as { conversation: { id: string } }).conversation.id, savedData.conversation.id)
+  } finally { sqlite.close() }
+})
+
+test('signed-in conversations persist, resume, save phrases and reject other users', async () => {
+  const { env, sqlite, calls } = createTestEnv()
+  const token = 'A'.repeat(43)
+  const otherToken = 'B'.repeat(43)
+  try {
+    await addUser(sqlite, 'user-1', token)
+    await addUser(sqlite, 'user-2', otherToken)
+    const response = await worker.fetch(chatRequest('turn', 'POST', form('Hallo'), token), env)
+    assert.equal(response.status, 200)
+    const data = await response.json() as { conversation: { id: string }; turns: { id: number; role: string }[] }
+    assert.equal(data.turns.length, 2)
+    assert.equal(data.turns[1]?.role, 'teacher')
+    const saved = await worker.fetch(chatRequest('phrases', 'POST', JSON.stringify({ turnId: data.turns[1]?.id }), token), env)
+    assert.equal(saved.status, 200)
+    const resumed = await worker.fetch(chatRequest(`threads/${data.conversation.id}`, 'GET', undefined, token), env)
+    const resumedData = await resumed.json() as { turns: { saved: number }[] }
+    assert.equal(resumedData.turns[1]?.saved, 1)
+    const denied = await worker.fetch(chatRequest(`threads/${data.conversation.id}`, 'GET', undefined, otherToken), env)
+    assert.equal(denied.status, 404)
+    for (let i = 0; i < 4; i++) {
+      assert.equal((await worker.fetch(chatRequest('turn', 'POST', form(`Turn ${i}`, data.conversation.id), token), env)).status, 200)
+    }
+    assert.equal((await worker.fetch(chatRequest('turn', 'POST', form('Sixth', data.conversation.id), token), env)).status, 429)
+    const messages = calls[4]?.input.messages as { role: string; content: string }[]
+    assert.equal(messages.length, 8)
+  } finally { sqlite.close() }
+})
+
+test('global estimated budget rejects further turns before invoking AI', async () => {
+  const { env, sqlite, calls } = createTestEnv()
+  try {
+    sqlite.prepare("INSERT INTO ai_teacher_usage (day_key, client_key, kind, neuron_units) VALUES (?, 'other', 'turn', 8490)")
+      .run(new Date().toISOString().slice(0, 10))
+    const response = await worker.fetch(chatRequest('turn', 'POST', form('Hallo')), env)
+    assert.equal(response.status, 429)
+    assert.equal(calls.length, 0)
+  } finally { sqlite.close() }
+})
+
+test('free audio uses Whisper on every turn but reserves Azure only for the first assessment', async () => {
+  const { env, sqlite, calls } = createTestEnv()
+  const token = 'C'.repeat(43)
+  const originalFetch = globalThis.fetch
+  let azureCalls = 0
+  globalThis.fetch = async () => {
+    azureCalls++
+    return Response.json({
+      RecognitionStatus: 'Success',
+      NBest: [{
+        Display: 'Hallo daar',
+        PronunciationAssessment: { AccuracyScore: 82 },
+        Words: [{ Syllables: [{ Syllable: 'hal', PronunciationAssessment: { AccuracyScore: 77 } }] }],
+      }],
+    })
+  }
+  try {
+    await addUser(sqlite, 'free-audio', token)
+    const first = await worker.fetch(chatRequest('turn', 'POST', audioForm(), token), env)
+    assert.equal(first.status, 200)
+    const data = await first.json() as { turns: { pronunciationScore: number | null; pronunciationDetails: string | null }[] }
+    assert.equal(data.turns[0]?.pronunciationScore, 82)
+    assert.match(data.turns[0]?.pronunciationDetails ?? '', /hal/u)
+    assert.equal((await worker.fetch(chatRequest('turn', 'POST', audioForm(), token), env)).status, 200)
+    assert.equal(azureCalls, 1)
+    assert.equal(calls.filter((call) => call.model.includes('whisper')).length, 2)
+    const usage = sqlite.prepare('SELECT COUNT(*) AS n, SUM(seconds_used) AS seconds FROM speech_usage').get() as { n: number; seconds: number }
+    assert.equal(usage.n, 1)
+    assert.equal(usage.seconds, 1)
+  } finally {
+    globalThis.fetch = originalFetch
+    sqlite.close()
+  }
+})
+
+test('pro audio is assessed and transcribed by Azure, not Whisper', async () => {
+  const { env, sqlite, calls } = createTestEnv()
+  const token = 'D'.repeat(43)
+  const originalFetch = globalThis.fetch
+  globalThis.fetch = async () => Response.json({
+    RecognitionStatus: 'Success',
+    NBest: [{ Display: 'Hallo daar', PronunciationAssessment: { AccuracyScore: 88 }, Words: [] }],
+  })
+  try {
+    await addUser(sqlite, 'pro-audio', token, 'pro')
+    const response = await worker.fetch(chatRequest('turn', 'POST', audioForm(), token), env)
+    assert.equal(response.status, 200)
+    const data = await response.json() as { turns: { pronunciationScore: number | null }[] }
+    assert.equal(data.turns[0]?.pronunciationScore, 88)
+    assert.equal(calls.some((call) => call.model.includes('whisper')), false)
+    assert.equal((sqlite.prepare('SELECT COUNT(*) AS n FROM speech_usage').get() as { n: number }).n, 1)
+  } finally {
+    globalThis.fetch = originalFetch
+    sqlite.close()
+  }
+})
+
+test('pro users are limited to 60 turns per day', async () => {
+  const { env, sqlite } = createTestEnv()
+  const token = 'F'.repeat(43)
+  try {
+    await addUser(sqlite, 'pro-limit', token, 'pro')
+    const insert = sqlite.prepare("INSERT INTO ai_teacher_usage (day_key, client_key, kind, neuron_units) VALUES (?, 'user:pro-limit', 'turn', 40)")
+    for (let i = 0; i < 59; i++) insert.run(new Date().toISOString().slice(0, 10))
+    assert.equal((await worker.fetch(chatRequest('turn', 'POST', form('Hallo'), token), env)).status, 200)
+    assert.equal((await worker.fetch(chatRequest('turn', 'POST', form('Hallo'), token), env)).status, 429)
+  } finally { sqlite.close() }
+})
+
+test('rejects audio over 15 seconds and returns a friendly AI quota error', async () => {
+  const { env, sqlite, calls } = createTestEnv()
+  try {
+    const data = audioForm()
+    data.set('audio', new Blob([new Uint8Array(480_046)]), 'too-long.wav')
+    assert.equal((await worker.fetch(chatRequest('turn', 'POST', data), env)).status, 400)
+    assert.equal(calls.length, 0)
+    env.AI = { run: async () => { throw Object.assign(new Error('quota'), { status: 429 }) } } as unknown as Env['AI']
+    const response = await worker.fetch(chatRequest('turn', 'POST', form('Hallo')), env)
+    assert.equal(response.status, 429)
+    assert.match((await response.json() as { error: string }).error, /quota/u)
+  } finally { sqlite.close() }
+})

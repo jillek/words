@@ -17,15 +17,17 @@ export async function getSessionToken(): Promise<string | null> {
 export async function setSessionToken(token: string): Promise<void> {
   if (Capacitor.isNativePlatform()) {
     await Preferences.set({ key: sessionTokenKey, value: token })
-    return
+  } else {
+    localStorage.setItem(sessionTokenKey, token)
   }
-  localStorage.setItem(sessionTokenKey, token)
+  window.dispatchEvent(new Event('littlebylittle:session-change'))
 }
 
 export async function clearSessionToken(): Promise<void> {
   if (Capacitor.isNativePlatform()) {
     await Preferences.remove({ key: sessionTokenKey })
-    return
+  } else {
+    localStorage.removeItem(sessionTokenKey)
   }
-  localStorage.removeItem(sessionTokenKey)
+  window.dispatchEvent(new Event('littlebylittle:session-change'))
 }

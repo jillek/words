@@ -79,6 +79,70 @@ export const userCardProgress = sqliteTable(
   ],
 )
 
+export const conversations = sqliteTable(
+  'conversations',
+  {
+    id: text('id').primaryKey(),
+    userId: text('user_id').notNull().references(() => users.id, { onDelete: 'cascade' }),
+    locale: text('locale', { enum: ['zh-CN', 'zh-HK', 'nl-NL'] }).notNull(),
+    scenarioId: text('scenario_id').notNull(),
+    title: text('title').notNull(),
+    updatedAt: text('updated_at').default(sql`CURRENT_TIMESTAMP`),
+  },
+  (table) => [index('conversations_user_id_idx').on(table.userId)],
+)
+
+export const conversationTurns = sqliteTable(
+  'conversation_turns',
+  {
+    id: integer('id').primaryKey({ autoIncrement: true }),
+    conversationId: text('conversation_id').notNull().references(() => conversations.id, { onDelete: 'cascade' }),
+    role: text('role', { enum: ['teacher', 'user'] }).notNull(),
+    spokenText: text('spoken_text').notNull(),
+    phonetic: text('phonetic'),
+    translation: text('translation'),
+    coachingTip: text('coaching_tip'),
+    nativeSuggestion: text('native_suggestion'),
+    pronunciationScore: real('pronunciation_score'),
+    pronunciationDetails: text('pronunciation_details'),
+    createdAt: text('created_at').default(sql`CURRENT_TIMESTAMP`),
+  },
+  (table) => [
+    index('conversation_turns_conversation_id_idx').on(table.conversationId),
+    check('conversation_turns_role_check', sql`${table.role} IN ('teacher', 'user')`),
+  ],
+)
+
+export const aiTeacherUsage = sqliteTable(
+  'ai_teacher_usage',
+  {
+    id: integer('id').primaryKey({ autoIncrement: true }),
+    dayKey: text('day_key').notNull(),
+    clientKey: text('client_key').notNull(),
+    kind: text('kind', { enum: ['turn', 'tts'] }).notNull(),
+    neuronUnits: integer('neuron_units').notNull().default(0),
+    azureCheck: integer('azure_check', { mode: 'boolean' }).notNull().default(false),
+    createdAt: text('created_at').default(sql`CURRENT_TIMESTAMP`),
+  },
+  (table) => [
+    index('ai_teacher_usage_day_client_idx').on(table.dayKey, table.clientKey, table.kind),
+    index('ai_teacher_usage_day_idx').on(table.dayKey),
+  ],
+)
+
+export const teacherSavedPhrases = sqliteTable(
+  'teacher_saved_phrases',
+  {
+    userId: text('user_id').notNull().references(() => users.id, { onDelete: 'cascade' }),
+    turnId: integer('turn_id').notNull().references(() => conversationTurns.id, { onDelete: 'cascade' }),
+    createdAt: text('created_at').default(sql`CURRENT_TIMESTAMP`),
+  },
+  (table) => [
+    primaryKey({ columns: [table.userId, table.turnId] }),
+    index('teacher_saved_phrases_turn_id_idx').on(table.turnId),
+  ],
+)
+
 const createdAt = () =>
   integer('created_at', { mode: 'timestamp_ms' })
     .notNull()
