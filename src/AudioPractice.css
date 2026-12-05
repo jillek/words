@@ -1,0 +1,121 @@
+.voice-note {
+  display: grid;
+  justify-items: center;
+  gap: 10px;
+}
+
+.voice-note-activity {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  height: 36px;
+  visibility: hidden;
+  color: #b56b4a;
+}
+
+.voice-note-activity.is-visible {
+  visibility: visible;
+}
+
+.voice-note-waveform {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  height: 36px;
+}
+
+.voice-note-waveform span {
+  width: 5px;
+  border-radius: 999px;
+  background: #d18462;
+}
+
+.voice-note-timer,
+.voice-note-hint,
+.voice-note-message {
+  color: #718376;
+  font-size: 12px;
+}
+
+.voice-note-button {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 120px;
+  height: 120px;
+  padding: 0;
+  border: 0;
+  border-radius: 27px;
+  background: #285e4a;
+  color: #fff;
+  box-shadow: 0 7px 0 #1e4939, 0 12px 24px #285e4a28;
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
+  transition: transform 160ms ease, background 160ms ease;
+}
+
+.voice-note-button svg {
+  width: 48px;
+  height: 48px;
+  pointer-events: none;
+}
+
+.voice-note-button.is-recording {
+  background: #c97756;
+  box-shadow: 0 7px 0 #a85d43, 0 0 0 12px #e6a48345, 0 0 0 24px #e6a48320;
+  transform: scale(1.08);
+  animation: voice-note-pulse 1.5s ease-in-out infinite;
+}
+
+.voice-note-button.is-wiggling {
+  animation: voice-note-wiggle 320ms ease-in-out;
+}
+
+.voice-note-feedback {
+  color: #547c5f;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.voice-note-feedback p {
+  margin-top: 6px;
+  color: #718376;
+  font-size: 12px;
+}
+
+.voice-note-spinner {
+  width: 24px;
+  height: 24px;
+  animation: voice-note-spin 1s linear infinite;
+}
+
+@keyframes voice-note-pulse {
+  50% { box-shadow: 0 7px 0 #a85d43, 0 0 0 16px #e6a48330, 0 0 0 29px #e6a48310; }
+}
+
+@keyframes voice-note-wiggle {
+  25% { transform: rotate(-6deg); }
+  75% { transform: rotate(6deg); }
+}
+
+@keyframes voice-note-spin {
+  to { transform: rotate(360deg); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .voice-note-button,
+  .voice-note-button.is-recording,
+  .voice-note-button.is-wiggling,
+  .voice-note-spinner {
+    animation: none;
+    transition: none;
+  }
+  .voice-note-button.is-recording {
+    transform: none;
+    box-shadow: 0 7px 0 #a85d43;
+  }
+}

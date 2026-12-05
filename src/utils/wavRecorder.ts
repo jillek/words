@@ -2,6 +2,7 @@ export class WavRecorder {
   private audioContext: AudioContext | null = null;
   private stream: MediaStream | null = null;
   private processor: ScriptProcessorNode | null = null;
+  private analyser: AnalyserNode | null = null;
   private chunks: Float32Array[] = [];
 
   async start(): Promise<void> {
@@ -23,6 +24,8 @@ export class WavRecorder {
       await this.audioContext.resume();
       const source = this.audioContext.createMediaStreamSource(this.stream);
       this.processor = this.audioContext.createScriptProcessor(4096, 1, 1);
+      this.analyser = this.audioContext.createAnalyser();
+      this.analyser.fftSize = 256;
       const output = this.audioContext.createGain();
       output.gain.value = 0;
 
@@ -31,6 +34,7 @@ export class WavRecorder {
       };
 
       source.connect(this.processor);
+      source.connect(this.analyser);
       this.processor.connect(output);
       output.connect(this.audioContext.destination);
     } catch (error) {
@@ -42,10 +46,20 @@ export class WavRecorder {
     }
   }
 
+  getLevel(): number {
+    if (!this.analyser) return 0;
+    const samples = new Uint8Array(this.analyser.fftSize);
+    this.analyser.getByteTimeDomainData(samples);
+    const sum = samples.reduce((total, sample) => total + ((sample - 128) / 128) ** 2, 0);
+    return Math.min(1, Math.sqrt(sum / samples.length) * 5);
+  }
+
   async stop(maxDurationMs?: number): Promise<Blob> {
     const inputSampleRate = this.audioContext?.sampleRate ?? 48000;
     this.processor?.disconnect();
     this.processor = null;
+    this.analyser?.disconnect();
+    this.analyser = null;
     this.stream?.getTracks().forEach((track) => track.stop());
     this.stream = null;
     await this.audioContext?.close();

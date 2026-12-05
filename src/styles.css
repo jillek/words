@@ -53,8 +53,7 @@ html{min-height:100%;overscroll-behavior-y:none}
   .track-study-card>.track-card-toolbar,.track-study-card>.card-footer{display:none}
   .track-study-card .mobile-word-transition{min-height:calc(100dvh - 76px)}
   .track-study-card .word-card{width:100%;margin:0}
-  .track-study-card .mobile-audio-tools{display:none}
-  .track-study-card.mobile-audio-tools-open .mobile-audio-tools.is-open{display:block;margin-top:12px;padding:17px 12px;border:1px solid #e3ebe2;border-radius:14px;background:#fff;box-shadow:0 8px 24px #2635260d}
+  .track-study-card .mobile-audio-tools{display:block;margin-top:12px;padding:17px 12px;border:1px solid #e3ebe2;border-radius:14px;background:#fff;box-shadow:0 8px 24px #2635260d}
   .track-study-card .mobile-audio-tools .audio-practice{margin:0;padding:0;border:0}
   .mobile-word-transition.slide-left{animation:mobile-card-enter-left 220ms ease-out}
   .mobile-word-transition.slide-right{animation:mobile-card-enter-right 220ms ease-out}

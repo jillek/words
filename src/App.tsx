@@ -127,7 +127,6 @@ function App() {
   const [unpracticedOnly, setUnpracticedOnly] = useState(false)
   const [listOpen, setListOpen] = useState(false)
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false)
-  const [mobileAudioToolsOpen, setMobileAudioToolsOpen] = useState(false)
   const [swipeDirection, setSwipeDirection] = useState<'left' | 'right' | null>(null)
   const [progress, setProgress] = useState<ProgressState>(readProgress)
   const [streakStats, setStreakStats] = useState<StreakStats>(getStreakStats)
@@ -328,11 +327,6 @@ function App() {
     setListOpen(true)
   }
 
-  function toggleMobileAudioTools() {
-    setMobileMenuOpen(false)
-    setMobileAudioToolsOpen((open) => !open)
-  }
-
   function changeLearnerLanguage(value: string) {
     if (!isLearnerLanguage(value)) return
     setLearnerLanguage(value)
@@ -405,9 +399,6 @@ function App() {
           <span className="personal-label">YOUR PRACTICE SPACE</span>
           <div className="mobile-tools-actions">
             <button type="button" onClick={openVocabularyDrawer}><BookOpen size={17} /> Vocabulary</button>
-            <button type="button" onClick={toggleMobileAudioTools}>
-              <Headphones size={17} /> {mobileAudioToolsOpen ? 'Hide audio and pitch tools' : 'Audio and pitch tools'}
-            </button>
           </div>
         </div>
         <button
@@ -520,7 +511,7 @@ function App() {
             )}
             {!loading && !loadError && item && track && (
               <div
-                className={`track-study-card ${mobileAudioToolsOpen ? 'mobile-audio-tools-open' : ''}`}
+                className="track-study-card"
                 onTouchStart={handleTouchStart}
                 onTouchMove={handleTouchMove}
                 onTouchEnd={handleTouchEnd}
@@ -540,13 +531,14 @@ function App() {
                     onPracticeTargetChange={setPracticeMode}
                   />}
                 </div>
-                <div className={`mobile-audio-tools ${mobileAudioToolsOpen ? 'is-open' : ''}`}>
+                <div className="mobile-audio-tools">
                   {practiceItem && <AudioPractice
                     key={`audio:${track.id}:${item.id}`}
                     item={practiceItem}
                     mode={practiceMode}
                     lang={activeSourceLanguage ?? track.language}
                     kidsMode={track.id === 'dutch-bak'}
+                    toddler={activeCategory === 'toddler'}
                     onPronunciationScore={handlePronunciationScore}
                   />}
                 </div>
@@ -583,7 +575,7 @@ function App() {
               <div className="tip-icon"><Ear size={18} /></div>
               <div><strong>Listen, then repeat</strong><p>Use the reference audio, record yourself, and compare your pitch when available.</p></div>
             </div>
-            <div className="privacy-note"><Headphones size={15} /><span>Your recordings stay on this device.</span></div>
+            <div className="privacy-note"><Headphones size={15} /><span>Recordings are sent for pronunciation assessment.</span></div>
           </aside>
         </div>
 
