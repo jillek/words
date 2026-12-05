@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict'
 import test from 'node:test'
-import { assessPronunciation, azureLocaleForLanguage } from './azureSpeech.ts'
+import { assessPronunciation, AssessmentRequestError, azureLocaleForLanguage } from './azureSpeech.ts'
 
 test('maps track languages to Azure Speech locales', () => {
   assert.equal(azureLocaleForLanguage('nl-NL'), 'nl-NL')
@@ -45,6 +45,50 @@ test('posts the WAV and active reference text to the assessment endpoint', async
     )
     assert.equal(result.accuracyScore, 91)
     assert.equal(result.words[0]?.syllables[0]?.accuracyScore, 88)
+  } finally {
+    globalThis.fetch = originalFetch
+  }
+})
+
+test('turns quota responses into a friendly message that preserves listen controls', async () => {
+  const originalFetch = globalThis.fetch
+  globalThis.fetch = async () => Response.json({
+    error: 'Monthly free speech quota reached.',
+    quotaExceeded: true,
+  }, { status: 503 })
+
+  try {
+    await assert.rejects(
+      assessPronunciation(new Blob(['wav']), '你好', 'zh-CN'),
+      (error: unknown) => {
+        assert.ok(error instanceof AssessmentRequestError)
+        assert.equal(error.status, 503)
+        assert.equal(error.quotaExceeded, true)
+        assert.match(error.message, /still listen to words and sentences/u)
+        return true
+      },
+    )
+  } finally {
+    globalThis.fetch = originalFetch
+  }
+})
+
+test('preserves rate-limit messages for non-blocking UI feedback', async () => {
+  const originalFetch = globalThis.fetch
+  globalThis.fetch = async () => Response.json({
+    error: 'Too many attempts, please wait a few seconds.',
+  }, { status: 429 })
+
+  try {
+    await assert.rejects(
+      assessPronunciation(new Blob(['wav']), '你好', 'zh-CN'),
+      (error: unknown) => {
+        assert.ok(error instanceof AssessmentRequestError)
+        assert.equal(error.status, 429)
+        assert.match(error.message, /please wait a few seconds/u)
+        return true
+      },
+    )
   } finally {
     globalThis.fetch = originalFetch
   }

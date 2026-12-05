@@ -13,6 +13,22 @@ export const CLIP_TYPES = ['word', 'sentence', 'combined'] as const
 export const AUDIENCES = ['adult', 'kids'] as const
 export const VISUAL_MODES = ['standard', 'kids'] as const
 
+export const speechUsage = sqliteTable(
+  'speech_usage',
+  {
+    id: integer('id').primaryKey({ autoIncrement: true }),
+    monthKey: text('month_key').notNull(),
+    dayKey: text('day_key').notNull(),
+    clientKey: text('client_key').notNull(),
+    secondsUsed: real('seconds_used').notNull(),
+    createdAt: text('created_at').default(sql`CURRENT_TIMESTAMP`),
+  },
+  (table) => [
+    index('speech_usage_month_key_idx').on(table.monthKey),
+    index('speech_usage_day_client_idx').on(table.dayKey, table.clientKey),
+  ],
+)
+
 const createdAt = () =>
   integer('created_at', { mode: 'timestamp_ms' })
     .notNull()
@@ -233,6 +249,7 @@ export const pronunciationAttemptsRelations = relations(
 )
 
 export const schema = {
+  speechUsage,
   concepts,
   lexemes,
   audioAssets,

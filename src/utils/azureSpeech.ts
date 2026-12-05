@@ -87,6 +87,21 @@ function errorMessage(value: unknown): string | undefined {
   return typeof value.error === 'string' ? value.error : undefined
 }
 
+function quotaExceeded(value: unknown): boolean {
+  return isRecord(value) && value.quotaExceeded === true
+}
+
+export class AssessmentRequestError extends Error {
+  constructor(
+    message: string,
+    readonly status: number,
+    readonly quotaExceeded: boolean,
+  ) {
+    super(message)
+    this.name = 'AssessmentRequestError'
+  }
+}
+
 export function azureLocaleForLanguage(language: Language): string {
   switch (language) {
     case 'nl-NL': return 'nl-NL'
@@ -109,7 +124,10 @@ export async function assessPronunciation(
   const response = await fetch('/api/assess', { method: 'POST', body: formData })
   const responseBody: unknown = await response.json().catch(() => null)
   if (!response.ok) {
-    throw new Error(errorMessage(responseBody) ?? `Pronunciation assessment failed (${response.status}).`)
+    const message = response.status === 503 && quotaExceeded(responseBody)
+      ? 'Monthly pronunciation-check limit reached. You can still listen to words and sentences.'
+      : errorMessage(responseBody) ?? `Pronunciation assessment failed (${response.status}).`
+    throw new AssessmentRequestError(message, response.status, quotaExceeded(responseBody))
   }
   return parseAssessmentResult(responseBody)
 }

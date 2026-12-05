@@ -46,8 +46,20 @@ The seed is safe to rerun and creates one Mandarin lexeme per CSV row, plus the
 `gnb-mandarin` track. It registers every matching MP3: combined clips for
 vocabulary entries, sentence clips for standalone rows, and any separate word
 or sentence practice clips. SQL inserts are chunked below D1's 100-parameter
-statement limit. Before applying remote migrations, replace the placeholder D1
-database ID in `wrangler.jsonc` with the ID for your Cloudflare database.
+statement limit. Confirm the D1 database ID in `wrangler.jsonc` matches your Cloudflare
+database before applying remote migrations.
+
+The Worker uses `speech_usage` to reserve Azure pronunciation audio seconds
+against monthly and per-IP daily limits. The table is ensured at request time;
+apply the tracked migration before deploying with:
+
+```sh
+npx wrangler d1 migrations apply DB --remote
+```
+
+This app does not currently have authenticated user sessions, so the daily
+limit is enforced per hashed client IP. Do not send a client-provided user ID
+as an authentication substitute.
 
 Generate normalized voiced-pitch contours for the MP3s before seeding:
 
