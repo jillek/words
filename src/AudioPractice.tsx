@@ -110,7 +110,10 @@ export default function AudioPractice({
     setRecording(false)
     setLevel(0)
     hapticPulse()
-    if (tooShort && !discard) setWiggle(true)
+    if (tooShort && !discard) {
+      setWiggle(true)
+      setMessage('Hold the microphone to speak.')
+    }
     if (!discard && !tooShort) setAssessing(true)
     try {
       const audio = await session.recorder.stop(maximumRecordingDurationMs)
@@ -148,7 +151,10 @@ export default function AudioPractice({
       if (!mountedRef.current || sessionRef.current !== session || !session.held) {
         if (sessionRef.current === session) sessionRef.current = null
         await session.recorder.stop()
-        if (mountedRef.current && !session.cancelled) setWiggle(true)
+        if (mountedRef.current && !session.cancelled) {
+          setWiggle(true)
+          setMessage('Hold the microphone to speak.')
+        }
         return
       }
       session.startedAt = performance.now()
@@ -225,6 +231,21 @@ export default function AudioPractice({
         )}
         {!toddler && recording && <span className="voice-note-timer">{(elapsed / 1000).toFixed(1)}s</span>}
       </div>
+      {starting && <p className="voice-note-hint" role="status">Opening microphone…</p>}
+      {assessing && <p className="voice-note-hint" role="status">Checking your pronunciation…</p>}
+      {message && <p id="voice-note-message" className="voice-note-message" role="status">{message}</p>}
+      <PitchComparison
+        referenceUrl={assessmentReferenceUrl}
+        recording={recordedBlob}
+        assessment={assessment}
+        assessmentLoading={assessing}
+        assessmentMode={assessmentMode}
+        referenceText={assessmentReferenceText}
+        hasExample={Boolean(item.example)}
+        kidsMode={kidsMode}
+        toddler={toddler}
+        onScore={onPronunciationScore}
+      />
       <button
         type="button"
         className={`voice-note-button ${recording ? 'is-recording' : ''} ${wiggle ? 'is-wiggling' : ''}`}
@@ -251,20 +272,7 @@ export default function AudioPractice({
       >
         {micUnavailable ? <MicOff aria-hidden="true" /> : <Mic aria-hidden="true" />}
       </button>
-      {!toddler && <p className="voice-note-hint">{starting ? 'Preparing microphone…' : 'Hold to speak'}</p>}
-      {message && <p id="voice-note-message" className="voice-note-message" role="alert">{message}</p>}
-      <PitchComparison
-        referenceUrl={assessmentReferenceUrl}
-        recording={recordedBlob}
-        assessment={assessment}
-        assessmentLoading={assessing}
-        assessmentMode={assessmentMode}
-        referenceText={assessmentReferenceText}
-        hasExample={Boolean(item.example)}
-        kidsMode={kidsMode}
-        toddler={toddler}
-        onScore={onPronunciationScore}
-      />
+      {!toddler && !starting && !assessing && <p className="voice-note-hint">Hold to speak</p>}
     </div>
   )
 }
