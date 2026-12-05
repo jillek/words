@@ -59,5 +59,6 @@ python generate_audio_multilang.py --csv public/tracks/dutch_bak/peuters_kleuter
 
 temrinal 1
 cd /Users/jillekuipers/Documents/GitHub/mandarin_audio && npm run dev
+
 terminal 2
 cd /Users/jillekuipers/Documents/GitHub/mandarin_audio && npm run dev:worker
