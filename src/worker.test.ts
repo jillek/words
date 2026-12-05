@@ -41,16 +41,31 @@ function makeEnv(options: {
   insertChanges?: number
   monthTotal?: number
   onBatch?: () => void
+  authenticatedUser?: boolean
 } = {}): Env {
   const database = {
     batch: async () => {
       options.onBatch?.()
       return []
     },
-    prepare: () => ({
-      bind: () => ({
+    prepare: (query: string) => ({
+      bind: (..._values: unknown[]) => ({
         run: async () => ({ meta: { changes: options.insertChanges ?? 1 } }),
-        first: async () => ({ total: options.monthTotal ?? 0 }),
+        first: async () => query.includes("INSERT INTO users")
+          ? {
+            id: "user-1",
+            email: "learner@example.com",
+            displayName: "Learner",
+            plan: "free",
+          }
+          : query.includes("FROM sessions JOIN users") && options.authenticatedUser
+            ? {
+                id: "user-1",
+                email: "learner@example.com",
+                displayName: "Learner",
+                plan: "free",
+              }
+            : { total: options.monthTotal ?? 0 },
       }),
     }),
   }
@@ -101,6 +116,77 @@ test("allows HTTPS localhost as the Capacitor app origin", async () => {
   assert.equal(response.status, 204)
   assert.equal(response.headers.get("Access-Control-Allow-Origin"), "https://localhost")
   assert.match(response.headers.get("Access-Control-Allow-Methods") ?? "", /POST/u)
+})
+
+test("allows authenticated GET requests in CORS preflight", async () => {
+  const response = await worker.fetch(new Request("https://littlebylittle.jillekuipers.com/api/me", {
+    method: "OPTIONS",
+    headers: {
+      Origin: "https://littlebylittle.jillekuipers.com",
+      "Access-Control-Request-Method": "GET",
+      "Access-Control-Request-Headers": "authorization",
+    },
+  }), makeEnv())
+  assert.equal(response.status, 204)
+  assert.match(response.headers.get("Access-Control-Allow-Methods") ?? "", /GET/u)
+  assert.match(response.headers.get("Access-Control-Allow-Headers") ?? "", /Authorization/u)
+})
+
+test("ensures speech usage exists before returning an authenticated account", async () => {
+  let batchCalled = false
+  const env = makeEnv({
+    authenticatedUser: true,
+    onBatch: () => { batchCalled = true },
+  })
+  const response = await worker.fetch(new Request("https://littlebylittle.jillekuipers.com/api/me", {
+    headers: {
+      Origin: "https://littlebylittle.jillekuipers.com",
+      Authorization: `Bearer ${"A".repeat(43)}`,
+    },
+  }), env)
+  assert.equal(response.status, 200)
+  assert.equal(batchCalled, true)
+  const body = await response.json() as { user: { id: string }; dailySpeechLimitSeconds: number }
+  assert.equal(body.user.id, "user-1")
+  assert.equal(body.dailySpeechLimitSeconds, 900)
+})
+
+test("verifies Google identity claims before creating a session", async () => {
+  const originalFetch = globalThis.fetch
+  const now = Math.floor(Date.now() / 1000)
+  globalThis.fetch = async (input) => {
+    const url = new URL(String(input))
+    assert.equal(url.hostname, "oauth2.googleapis.com")
+    return Response.json({
+      aud: "google-web-client-id",
+      email: "learner@example.com",
+      email_verified: "true",
+      exp: String(now + 3_600),
+      iat: String(now),
+      iss: "https://accounts.google.com",
+      name: "Learner",
+      sub: "google-subject-1",
+    })
+  }
+  try {
+    const env = makeEnv()
+    env.GOOGLE_CLIENT_ID = "google-web-client-id"
+    const response = await worker.fetch(new Request("https://littlebylittle.jillekuipers.com/api/auth/google", {
+      method: "POST",
+      headers: {
+        Origin: "https://littlebylittle.jillekuipers.com",
+        "Content-Type": "application/json",
+      },
+      body: JSON.stringify({ id_token: "mock-google-id-token-long-enough" }),
+    }), env)
+    assert.equal(response.status, 200)
+    const body = await response.json() as { token: string; user: { id: string; email: string } }
+    assert.match(body.token, /^[A-Za-z0-9_-]{43}$/u)
+    assert.equal(body.user.id, "user-1")
+    assert.equal(body.user.email, "learner@example.com")
+  } finally {
+    globalThis.fetch = originalFetch
+  }
 })
 
 test("rejects undersized uploads before querying D1", async () => {

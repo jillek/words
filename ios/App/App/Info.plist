@@ -6,6 +6,17 @@
   <string>Little by Little uses the microphone to assess your pronunciation and tones.</string>
   <key>NSSpeechRecognitionUsageDescription</key>
   <string>Little by Little uses speech recognition to help evaluate your spoken practice.</string>
+  <key>GIDClientID</key>
+  <string>YOUR_GOOGLE_IOS_CLIENT_ID.apps.googleusercontent.com</string>
+  <key>CFBundleURLTypes</key>
+  <array>
+    <dict>
+      <key>CFBundleURLSchemes</key>
+      <array>
+        <string>com.googleusercontent.apps.YOUR_GOOGLE_IOS_CLIENT_ID</string>
+      </array>
+    </dict>
+  </array>
   <key>CAPACITOR_DEBUG</key>
 	<string>$(CAPACITOR_DEBUG)</string>
 	<key>CFBundleDevelopmentRegion</key>

@@ -16,7 +16,10 @@
     "db:seed:local": "bun scripts/seed-from-csv.ts --local"
   },
   "dependencies": {
+    "@capacitor-community/apple-sign-in": "^7.1.0",
     "@capacitor/core": "^8.6.3",
+    "@capacitor/preferences": "^8.0.1",
+    "@capawesome/capacitor-google-sign-in": "^0.1.4",
     "@tanstack/react-query": "^5.90.0",
     "@tanstack/react-router": "^1.0.0",
     "canvas-confetti": "^1.9.4",

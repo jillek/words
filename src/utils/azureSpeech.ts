@@ -1,5 +1,5 @@
 import type { Language } from '../types/curriculum'
-import { apiUrl } from './api'
+import { apiFetch } from './api'
 
 export interface AzureAssessmentWord {
   word: string
@@ -122,7 +122,7 @@ export async function assessPronunciation(
   formData.append('referenceText', referenceText)
   formData.append('locale', locale)
 
-  const response = await fetch(apiUrl('/api/assess'), { method: 'POST', body: formData })
+  const response = await apiFetch('/api/assess', { method: 'POST', body: formData })
   const responseBody: unknown = await response.json().catch(() => null)
   if (!response.ok) {
     const message = response.status === 503 && quotaExceeded(responseBody)

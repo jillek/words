@@ -57,9 +57,41 @@ apply the tracked migration before deploying with:
 npx wrangler d1 migrations apply DB --remote
 ```
 
-This app does not currently have authenticated user sessions, so the daily
-limit is enforced per hashed client IP. Do not send a client-provided user ID
-as an authentication substitute.
+Signed-in users also have server-managed sessions and cloud-saved practice
+scores. Guest practice remains available. The Worker verifies Apple and Google
+identity tokens before creating a user or session; client-provided user IDs are
+never trusted. Run the migrations locally or remotely before using auth:
+
+```sh
+bun run db:migrate:local
+# For deployment, after checking the D1 database configured in wrangler.jsonc:
+bun run db:migrate:remote
+```
+
+For local development, put the server-only values in the ignored `.dev.vars`:
+
+```ini
+AZURE_SPEECH_KEY=your-key
+AZURE_SPEECH_REGION=your-region
+GOOGLE_CLIENT_ID=your-google-web-client-id.apps.googleusercontent.com
+APPLE_WEB_CLIENT_ID=your-apple-service-id
+```
+
+`GOOGLE_CLIENT_ID` may be a comma-separated list when Google issues ID tokens
+for multiple configured OAuth audiences. Set `APPLE_WEB_CLIENT_ID` when using
+web Sign in with Apple; native Apple sign-in uses the app bundle ID. For the
+frontend build, set `VITE_GOOGLE_WEB_CLIENT_ID` and (for web Apple sign-in)
+`VITE_APPLE_WEB_CLIENT_ID` in `.env`. Register
+`https://littlebylittle.jillekuipers.com/auth/google/callback` as an allowed
+Google web redirect URI, and configure the Apple Service ID to return to
+`https://littlebylittle.jillekuipers.com/auth/apple/callback`.
+
+Native Google sign-in additionally needs a real iOS OAuth client ID in
+`ios/App/App/Info.plist` (`GIDClientID` and its URL scheme); the app intentionally
+keeps placeholders there so credentials are not committed. Configure the
+matching web client ID in the frontend and Worker environments. Apple Sign In
+also requires the Apple capability and associated domains configured for the
+app's Apple Developer identifier.
 
 Generate normalized voiced-pitch contours for the MP3s before seeding:
 

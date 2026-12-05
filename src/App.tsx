@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useRef, useState } from 'react'
 import type { TouchEvent as ReactTouchEvent } from 'react'
 import { BookOpen, Check, ChevronDown, ChevronLeft, ChevronRight, Ear, Headphones, Heart, Menu, Search, X } from 'lucide-react'
+import AccountMenu from './components/AccountMenu'
 import AudioPractice from './AudioPractice'
 import DailyRewardModal from './components/DailyRewardModal'
 import DailyStreakIndicator from './components/DailyStreakIndicator'
@@ -14,6 +15,8 @@ import {
   recordWordPracticed,
   type StreakStats,
 } from './utils/streak'
+import { apiFetch } from './utils/api'
+import { getSessionToken } from './utils/authSession'
 import { stripDisplayQualifier } from './utils/wordDisplay'
 import type { VocabularyItem } from './vocabulary'
 
@@ -368,7 +371,22 @@ function App() {
 
   const handlePronunciationScore = useCallback((score: number) => {
     setStreakStats(recordPronunciationScore(score))
-  }, [])
+    void (async () => {
+      if (!track || !item || !(await getSessionToken())) return
+      const response = await apiFetch('/api/progress', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ trackId: track.id, cardId: item.id, score }),
+      })
+      if (!response.ok) {
+        const body: unknown = await response.json().catch(() => null)
+        const message = typeof body === 'object' && body !== null && 'error' in body && typeof body.error === 'string'
+          ? body.error
+          : `Progress could not be saved (${response.status}).`
+        throw new Error(message)
+      }
+    })().catch((error: unknown) => console.error('Could not persist pronunciation progress:', error))
+  }, [item, track])
 
   return (
     <div className="app-shell">
@@ -401,6 +419,7 @@ function App() {
             <button type="button" onClick={openVocabularyDrawer}><BookOpen size={17} /> Vocabulary</button>
           </div>
         </div>
+        <AccountMenu />
         <button
           type="button"
           className="mobile-tools-toggle"

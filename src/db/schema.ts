@@ -1,7 +1,9 @@
 import { relations, sql } from 'drizzle-orm'
 import {
+  check,
   index,
   integer,
+  primaryKey,
   real,
   sqliteTable,
   text,
@@ -26,6 +28,54 @@ export const speechUsage = sqliteTable(
   (table) => [
     index('speech_usage_month_key_idx').on(table.monthKey),
     index('speech_usage_day_client_idx').on(table.dayKey, table.clientKey),
+  ],
+)
+
+export const users = sqliteTable(
+  'users',
+  {
+    id: text('id').primaryKey(),
+    email: text('email'),
+    displayName: text('display_name'),
+    provider: text('provider', { enum: ['apple', 'google'] }).notNull(),
+    providerSub: text('provider_sub').notNull(),
+    plan: text('plan', { enum: ['free', 'pro'] }).notNull().default('free'),
+    createdAt: text('created_at').default(sql`CURRENT_TIMESTAMP`),
+  },
+  (table) => [
+    uniqueIndex('users_provider_sub_unique').on(table.provider, table.providerSub),
+    check('users_provider_check', sql`${table.provider} IN ('apple', 'google')`),
+    check('users_plan_check', sql`${table.plan} IN ('free', 'pro')`),
+  ],
+)
+
+export const sessions = sqliteTable(
+  'sessions',
+  {
+    tokenHash: text('token_hash').primaryKey(),
+    userId: text('user_id').notNull().references(() => users.id, { onDelete: 'cascade' }),
+    expiresAt: text('expires_at').notNull(),
+    createdAt: text('created_at').default(sql`CURRENT_TIMESTAMP`),
+  },
+  (table) => [
+    index('sessions_user_id_idx').on(table.userId),
+    index('sessions_expires_at_idx').on(table.expiresAt),
+  ],
+)
+
+export const userCardProgress = sqliteTable(
+  'user_card_progress',
+  {
+    userId: text('user_id').notNull().references(() => users.id, { onDelete: 'cascade' }),
+    trackId: text('track_id').notNull(),
+    cardId: text('card_id').notNull(),
+    bestScore: real('best_score').default(0),
+    attempts: integer('attempts').default(0),
+    updatedAt: text('updated_at').default(sql`CURRENT_TIMESTAMP`),
+  },
+  (table) => [
+    primaryKey({ columns: [table.userId, table.trackId, table.cardId] }),
+    index('user_card_progress_track_id_idx').on(table.trackId),
   ],
 )
 
@@ -250,6 +300,9 @@ export const pronunciationAttemptsRelations = relations(
 
 export const schema = {
   speechUsage,
+  users,
+  sessions,
+  userCardProgress,
   concepts,
   lexemes,
   audioAssets,
