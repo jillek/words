@@ -9,12 +9,15 @@
   align-items: center;
   justify-content: center;
   gap: 12px;
-  height: 36px;
+  height: 0;
+  overflow: hidden;
   visibility: hidden;
   color: #b56b4a;
 }
 
 .voice-note-activity.is-visible {
+  height: 30px;
+  overflow: visible;
   visibility: visible;
 }
 
@@ -62,6 +65,15 @@
   width: 48px;
   height: 48px;
   pointer-events: none;
+}
+
+.voice-note-hint {
+  margin: 0;
+}
+
+.voice-note-message {
+  margin: 0;
+  text-align: center;
 }
 
 .voice-note-button.is-recording {

@@ -139,11 +139,11 @@
 }
 
 .word-card.word-card--toddler .word-card-listen--large {
-  width: auto;
-  min-width: 154px;
+  width: 58px;
+  min-width: 58px;
   height: 58px;
   min-height: 58px;
-  padding: 0 25px;
+  padding: 0;
   border: 0;
   border-radius: 999px;
   background: #285e4a;
@@ -158,16 +158,6 @@
   height: 22px;
 }
 
-.word-card.word-card--toddler .word-card-listen--large span {
-  position: static;
-  width: auto;
-  height: auto;
-  margin: 0;
-  overflow: visible;
-  clip: auto;
-  white-space: normal;
-}
-
 .word-card--toddler .word-card-listen--large:hover {
   background: #214f3e;
   transform: translateY(-2px);
@@ -179,20 +169,19 @@
 }
 
 .word-card-example--toddler {
+  display: block;
   margin-top: 12px;
   padding: 15px 18px;
   border: 1px solid #e7e9d8;
   border-radius: 14px;
   background: #ffffffa8;
   text-align: center;
+  cursor: pointer;
 }
 
-.word-card-example--toddler > span {
-  color: #8d755a;
-  font-size: 10px;
-  font-weight: 700;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
+.word-card-example--toddler:focus-visible {
+  outline: 3px solid #e6a079;
+  outline-offset: 3px;
 }
 
 .word-card-example--toddler > p {
@@ -339,8 +328,14 @@
     border-radius: 22px;
   }
 
+  .word-card--toddler {
+    min-height: 0;
+    padding: clamp(10px, 2vh, 18px);
+    gap: clamp(7px, 1.2vh, 12px);
+  }
+
   .word-card--toddler .toddler-illustration {
-    width: clamp(128px, 36vw, 190px);
+    width: clamp(96px, 22vh, 140px);
   }
 
   .word-card--toddler .word-card-word {
@@ -348,12 +343,19 @@
   }
 
   .word-card-example--toddler {
-    margin-top: 6px;
-    padding: 12px 14px;
+    margin-top: 4px;
+    padding: 8px 10px;
   }
 
   .word-card-example--toddler .word-card-karaoke {
-    font-size: clamp(15px, 4.2vw, 19px);
+    font-size: clamp(14px, 3.8vw, 17px);
+    line-height: 1.5;
+    padding-top: 0;
+  }
+
+  .word-card-example--toddler .word-card-example-translation {
+    font-size: 11px;
+    line-height: 1.35;
   }
 
   .word-card-slow-indicator {

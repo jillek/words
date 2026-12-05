@@ -523,15 +523,16 @@ function App() {
                     <Heart size={20} fill={isFavorite ? 'currentColor' : 'none'} />
                   </button>
                 </div>
-                <div key={`${track.id}:${item.id}`} className={`mobile-word-transition ${swipeDirection ? `slide-${swipeDirection}` : ''}`}>
+                <div
+                  key={`${track.id}:${item.id}`}
+                  className={`mobile-word-transition ${activeCategory === 'toddler' ? 'mobile-word-transition--toddler' : ''} ${swipeDirection ? `slide-${swipeDirection}` : ''}`}
+                >
                   {localizedItem && <WordCard
                     word={localizedItem}
                     category={item.category ?? track.category}
                     learnerLanguage={learnerLanguage}
                     onPracticeTargetChange={setPracticeMode}
                   />}
-                </div>
-                <div className="mobile-audio-tools">
                   {practiceItem && <AudioPractice
                     key={`audio:${track.id}:${item.id}`}
                     item={practiceItem}

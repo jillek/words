@@ -43,18 +43,22 @@ html{min-height:100%;overscroll-behavior-y:none}
   .mobile-menu-scrim{position:fixed;inset:60px 0 0;display:block;width:100%;height:calc(100dvh - 60px);padding:0;border:0;background:#17291c24;z-index:8}
   .mobile-tools-actions{display:grid;gap:8px}
   .mobile-tools-actions button{display:flex;align-items:center;gap:10px;min-height:42px;padding:0 12px;border:1px solid #e8eee8;border-radius:8px;background:#fbfcfa;color:#456a52;text-align:left;font-size:12px;font-weight:700}
-  .workspace{min-height:calc(100dvh - 60px);padding:0 10px 12px}
+  .workspace{height:calc(100dvh - 60px);min-height:0;padding:0 10px}
   .page-heading,.practice-topline,.insight-column,.navigation-row,.app-footer{display:none}
   .study-layout{display:block}
   .word-panel{display:none}
   .word-panel.mobile-open{display:block;position:fixed;inset:0 auto 0 0;width:min(88vw,360px);height:100dvh;z-index:13;border-radius:0;box-shadow:0 0 0 100vmax #20382aaa}
   .word-panel.mobile-open .mobile-close{display:grid}
-  .track-study-card{display:block;min-height:calc(100dvh - 60px);margin:0 auto;padding:7px 0;border:0;background:transparent}
+  .track-study-card{display:block;height:100%;min-height:0;margin:0 auto;padding:4px 0;border:0;background:transparent}
   .track-study-card>.track-card-toolbar,.track-study-card>.card-footer{display:none}
   .track-study-card .mobile-word-transition{min-height:calc(100dvh - 76px)}
+  .track-study-card .mobile-word-transition--toddler{height:100%;min-height:0;display:flex;flex-direction:column;gap:7px;justify-content:space-between;padding-bottom:12px}
   .track-study-card .word-card{width:100%;margin:0}
-  .track-study-card .mobile-audio-tools{display:block;margin-top:12px;padding:17px 12px;border:1px solid #e3ebe2;border-radius:14px;background:#fff;box-shadow:0 8px 24px #2635260d}
-  .track-study-card .mobile-audio-tools .audio-practice{margin:0;padding:0;border:0}
+  .track-study-card .mobile-word-transition--toddler .word-card{flex:1;align-content:space-evenly;gap:5px;padding:8px 12px;border-radius:18px}
+  .track-study-card .mobile-word-transition--toddler .audio-practice{flex:none;padding:0 0 5px}
+  .track-study-card .mobile-word-transition--toddler .voice-note-button{width:96px;height:96px;border-radius:25px;box-shadow:0 5px 0 #1e4939,0 8px 18px #285e4a28}
+  .track-study-card .mobile-word-transition--toddler .voice-note-button svg{width:38px;height:38px}
+  .track-study-card .mobile-word-transition--toddler .voice-note-button.is-recording{box-shadow:0 5px 0 #a85d43,0 0 0 9px #e6a48345,0 0 0 18px #e6a48320}
   .mobile-word-transition.slide-left{animation:mobile-card-enter-left 220ms ease-out}
   .mobile-word-transition.slide-right{animation:mobile-card-enter-right 220ms ease-out}
 }

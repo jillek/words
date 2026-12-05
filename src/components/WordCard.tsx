@@ -178,8 +178,7 @@ export default function WordCard({ word, category, learnerLanguage, onPracticeTa
     pressTimerRef.current = setTimeout(() => {
       if (pressStateRef.current !== press || press.moved) return
       press.longPressed = true
-      if (press.target === 'sentence') void playSentence()
-      else void playAtRate(0.75)
+      if (press.target === 'word') void playAtRate(0.75)
       try {
         if ('vibrate' in navigator) navigator.vibrate(15)
       } catch {
@@ -202,9 +201,8 @@ export default function WordCard({ word, category, learnerLanguage, onPracticeTa
     if (!press || press.pointerId !== event.pointerId) return
     clearPressTimer()
     pressStateRef.current = null
-    if (press.interactive || press.moved || press.longPressed) return
-    if (press.target === 'sentence') void playSentence()
-    else void playAtRate(1)
+    if (press.interactive || press.moved || press.longPressed || press.target === 'sentence') return
+    void playAtRate(1)
   }
 
   function cancelPointerPress() {
@@ -254,7 +252,7 @@ export default function WordCard({ word, category, learnerLanguage, onPracticeTa
             aria-pressed={isPlaying && playbackRate === 1}
           >
             {isPlaying && playbackRate === 1 ? <Pause aria-hidden="true" /> : <Volume2 aria-hidden="true" />}
-            <span>{isToddler ? 'Listen' : 'Play audio'}</span>
+            {!isToddler && <span>Play audio</span>}
           </button>
           {category === 'adult' && (
             <button
@@ -271,20 +269,19 @@ export default function WordCard({ word, category, learnerLanguage, onPracticeTa
         </div>
 
         {word.example && isToddler && (
-          <div className="word-card-example word-card-example--toddler">
-            <div className="word-card-example-heading">
-              <span>Example</span>
-              {hasSentenceAudio && (
-                <button
-                  type="button"
-                  className="word-card-example-play"
-                  onClick={() => void playSentence()}
-                  aria-label={isSentencePlaying ? 'Pause example sentence' : 'Play example sentence'}
-                >
-                  {isSentencePlaying ? <Pause aria-hidden="true" /> : <Play aria-hidden="true" />}
-                </button>
-              )}
-            </div>
+          <div
+            className="word-card-example word-card-example--toddler"
+            role="button"
+            tabIndex={0}
+            aria-label="Play example sentence"
+            onClick={() => void playSentence()}
+            onKeyDown={(event) => {
+              if (event.key === 'Enter' || event.key === ' ') {
+                event.preventDefault()
+                void playSentence()
+              }
+            }}
+          >
             <p className="word-card-karaoke" lang={language}>
               {sentenceTokens.map((token, index) => (
                 <span key={`${index}:${token}`} className={index === activeSentenceToken ? 'is-active' : ''}>
