@@ -2,6 +2,7 @@ import { useCallback, useEffect, useRef, useState } from 'react'
 import { Capacitor } from '@capacitor/core'
 import { SignInWithApple } from '@capacitor-community/apple-sign-in'
 import { GoogleSignIn } from '@capawesome/capacitor-google-sign-in'
+import { useNavigate } from '@tanstack/react-router'
 import { LogOut, UserRound, X } from 'lucide-react'
 import { apiFetch } from '../utils/api'
 import { fetchAuthConfig } from '../utils/authConfig'
@@ -71,6 +72,7 @@ function parseAccountDetails(value: unknown): AccountDetails {
 
 export default function AccountMenu() {
   const isNative = Capacitor.isNativePlatform()
+  const navigate = useNavigate()
   const [account, setAccount] = useState<AccountDetails | null>(null)
   const [open, setOpen] = useState(false)
   const [busy, setBusy] = useState(false)
@@ -173,27 +175,32 @@ export default function AccountMenu() {
       })
       if (!active) return
       setGoogleReady(true)
-      if (!isNative && window.location.pathname === '/auth/google/callback'
-        && !handledGoogleRedirect.current) {
-        handledGoogleRedirect.current = true
-        try {
-          const nonce = sessionStorage.getItem(googleNonceStorageKey)
-          if (!nonce) throw new Error('Google sign-in expired. Please try again.')
-          const result = await GoogleSignIn.handleRedirectCallback()
-          await completeSignIn('google', result.idToken, nonce, result.displayName)
-          sessionStorage.removeItem(googleNonceStorageKey)
-          window.history.replaceState({}, '', `/${window.location.hash}`)
-        } catch (error) {
-          setOpen(true)
-          setMessage(error instanceof Error ? error.message : 'Google sign-in could not be completed.')
-        }
-      }
     }
     void initializeGoogle().catch((error: unknown) => {
       if (active) setMessage(error instanceof Error ? error.message : 'Google sign-in is unavailable.')
     })
     return () => { active = false }
-  }, [completeSignIn, googleClientId, isNative])
+  }, [googleClientId, isNative])
+
+  useEffect(() => {
+    if (isNative || window.location.pathname !== '/auth/google/callback' || handledGoogleRedirect.current) return
+    handledGoogleRedirect.current = true
+    async function completeGoogleRedirect() {
+      try {
+        const nonce = sessionStorage.getItem(googleNonceStorageKey)
+        if (!nonce) throw new Error('Google sign-in expired. Please try again.')
+        const result = await GoogleSignIn.handleRedirectCallback()
+        await completeSignIn('google', result.idToken, nonce, result.displayName)
+        sessionStorage.removeItem(googleNonceStorageKey)
+        await navigate({ to: '/', replace: true })
+      } catch (error) {
+        window.history.replaceState(window.history.state, '', window.location.pathname + window.location.search)
+        setOpen(true)
+        setMessage(error instanceof Error ? error.message : 'Google sign-in could not be completed.')
+      }
+    }
+    void completeGoogleRedirect()
+  }, [completeSignIn, isNative, navigate])
 
   async function signInWithApple() {
     setBusy(true)
