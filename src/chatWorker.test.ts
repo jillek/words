@@ -113,7 +113,7 @@ test('guest preview keeps messages out of D1 and enforces the three-turn quota',
     assert.equal((sqlite.prepare('SELECT COUNT(*) AS n FROM conversations').get() as { n: number }).n, 0)
     assert.equal((sqlite.prepare('SELECT COUNT(*) AS n FROM conversation_turns').get() as { n: number }).n, 0)
     assert.equal(calls.length, 3)
-    assert.equal(calls[0]?.input.max_tokens, 220)
+    assert.equal(calls[0]?.input.max_tokens, 600)
   } finally { sqlite.close() }
 })
 
@@ -256,4 +256,62 @@ test('rejects audio over 15 seconds and returns a friendly AI quota error', asyn
     assert.equal(response.status, 429)
     assert.match((await response.json() as { error: string }).error, /quota/u)
   } finally { sqlite.close() }
+})
+
+const fullReply = {
+  nativeSuggestion: 'Hallo daar', phonetic: 'hɑlo', translation: 'Hello', coachingTip: 'Nicely said.',
+  teacherReply: 'Hoe gaat het?', teacherPhonetic: 'hu ɣat ət', teacherTranslation: 'How are you?',
+}
+
+async function turnWithAi(responses: unknown[]) {
+  const { env, sqlite } = createTestEnv()
+  let count = 0
+  env.AI = { run: async () => ({ response: responses[Math.min(count++, responses.length - 1)] }) } as unknown as Env['AI']
+  try {
+    const response = await worker.fetch(chatRequest('turn', 'POST', form('Hallo')), env)
+    return { response, body: await response.json() as { turns?: { spokenText: string; translation: string | null; coachingTip: string | null }[]; code?: string; error?: string }, count }
+  } finally { sqlite.close() }
+}
+
+test('accepts an already-parsed object response', async () => {
+  const { response, body } = await turnWithAi([fullReply])
+  assert.equal(response.status, 200)
+  assert.equal(body.turns?.[1]?.spokenText, 'Hoe gaat het?')
+})
+
+test('accepts a string response', async () => {
+  const { response, body } = await turnWithAi([JSON.stringify(fullReply)])
+  assert.equal(response.status, 200)
+  assert.equal(body.turns?.[1]?.spokenText, 'Hoe gaat het?')
+})
+
+test('accepts a string wrapped in json fences', async () => {
+  const { response, body } = await turnWithAi(['```json\n' + JSON.stringify(fullReply) + '\n```'])
+  assert.equal(response.status, 200)
+  assert.equal(body.turns?.[1]?.spokenText, 'Hoe gaat het?')
+})
+
+test('retries once on truncated JSON then succeeds', async () => {
+  const { response, body, count } = await turnWithAi(['{"teacherReply": "Hoe ga', JSON.stringify(fullReply)])
+  assert.equal(response.status, 200)
+  assert.equal(body.turns?.[1]?.spokenText, 'Hoe gaat het?')
+  assert.ok(count >= 2)
+})
+
+test('returns a clean coded 503 when JSON stays invalid', async () => {
+  const originalError = console.error
+  console.error = () => {}
+  try {
+    const { response, body } = await turnWithAi(['{"teacherReply": "Hoe ga'])
+    assert.equal(response.status, 503)
+    assert.equal(body.code, 'ai_invalid_response')
+    assert.doesNotMatch(JSON.stringify(body), /Hoe ga/u)
+  } finally { console.error = originalError }
+})
+
+test('fills missing optional fields with empty strings', async () => {
+  const { response, body } = await turnWithAi([{ teacherReply: 'Hoe gaat het?' }])
+  assert.equal(response.status, 200)
+  assert.equal(body.turns?.[0]?.translation, '')
+  assert.equal(body.turns?.[1]?.spokenText, 'Hoe gaat het?')
 })
