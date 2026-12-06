@@ -4,6 +4,7 @@
   "main": "./src/worker.ts",
   "compatibility_date": "2026-12-01",
   "ai": { "binding": "AI" },
+  "r2_buckets": [{ "binding": "TTS_CACHE", "bucket_name": "littlebylittle-tts" }],
   "observability": { "enabled": true },
   "assets": {
     "directory": "./dist",

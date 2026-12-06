@@ -10,6 +10,7 @@ export interface Env {
   DB: D1Database;
   ASSESS_LIMITER: RateLimit;
   AI: Ai;
+  TTS_CACHE: R2Bucket;
 }
 
 const maxRequestBytes = 520_000;
@@ -378,7 +379,7 @@ function isValidCardReference(value: unknown): value is string {
 }
 
 export default {
-  async fetch(request: Request, env: Env): Promise<Response> {
+  async fetch(request: Request, env: Env, ctx?: { waitUntil(promise: Promise<unknown>): void }): Promise<Response> {
     const url = new URL(request.url);
 
     if ((apiPaths.has(url.pathname) || url.pathname.startsWith("/api/chat/")) && request.method === "OPTIONS") {
@@ -397,7 +398,7 @@ export default {
     }
 
     if (url.pathname.startsWith("/api/chat/")) {
-      return handleChat(request, env, {
+      return handleChat(request, env, ctx, {
         trusted: isTrustedRequest,
         response: assessmentResponse,
         authenticate: (req) => authenticatedUser(req, env.DB),

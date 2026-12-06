@@ -3,6 +3,8 @@ import { readFileSync, readdirSync } from 'node:fs'
 import test from 'node:test'
 import { DatabaseSync, type SQLInputValue } from 'node:sqlite'
 import worker, { type Env } from './worker'
+import { ttsCacheKey } from './chatWorker'
+import { pickVoice } from './lib/browserSpeech'
 
 function createTestEnv() {
   const sqlite = new DatabaseSync(':memory:')
@@ -314,4 +316,55 @@ test('fills missing optional fields with empty strings', async () => {
   assert.equal(response.status, 200)
   assert.equal(body.turns?.[0]?.translation, '')
   assert.equal(body.turns?.[1]?.spokenText, 'Hoe gaat het?')
+})
+
+test('tts cache key ignores whitespace differences and depends on the voice', async () => {
+  const a = await ttsCacheKey('nl-NL', 'nl-NL-ColetteNeural', '  Hoe  gaat\n het? ')
+  assert.equal(a, await ttsCacheKey('nl-NL', 'nl-NL-ColetteNeural', 'Hoe gaat het?'))
+  assert.match(a, /^tts\/v1\/nl-NL\/nl-NL-ColetteNeural\/[0-9a-f]{64}\.mp3$/u)
+  assert.notEqual(a, await ttsCacheKey('nl-NL', 'nl-NL-FennaNeural', 'Hoe gaat het?'))
+})
+
+test('pickVoice prefers exact, then prefix, with zh-HK preferring HK/TW', () => {
+  const v = (lang: string, name = lang, localService = true) => ({ lang, name, localService }) as SpeechSynthesisVoice
+  assert.equal(pickVoice([v('nl_BE'), v('nl_NL'), v('en-US')], 'nl-NL')?.lang, 'nl_NL')
+  assert.equal(pickVoice([v('en-US'), v('nl-BE')], 'nl-NL')?.lang, 'nl-BE')
+  assert.equal(pickVoice([v('zh-CN'), v('zh-TW')], 'zh-HK')?.lang, 'zh-TW')
+  assert.equal(pickVoice([v('zh-CN'), v('zh-TW'), v('zh-HK')], 'zh-HK')?.lang, 'zh-HK')
+  assert.equal(pickVoice([v('nl-NL', 'Plain'), v('nl-NL', 'Ellen (Premium)')], 'nl-NL')?.name, 'Ellen (Premium)')
+  assert.equal(pickVoice([v('en-US')], 'zh-CN'), null)
+})
+
+test('pro tts: miss calls Azure once and stores, second request is a free cache hit', async () => {
+  const { env, sqlite } = createTestEnv()
+  const token = 'G'.repeat(43)
+  const store = new Map<string, { body: ArrayBuffer; options: unknown }>()
+  env.TTS_CACHE = {
+    get: async (key: string) => store.has(key) ? { body: store.get(key)!.body } : null,
+    put: async (key: string, body: ArrayBuffer, options: unknown) => { store.set(key, { body, options }) },
+  } as unknown as Env['TTS_CACHE']
+  const originalFetch = globalThis.fetch
+  let azureCalls = 0
+  globalThis.fetch = (async () => { azureCalls++; return new Response(new Uint8Array([1, 2, 3])) }) as typeof fetch
+  try {
+    await addUser(sqlite, 'pro-tts', token, 'pro')
+    const turn = await worker.fetch(chatRequest('turn', 'POST', form('Hallo'), token), env)
+    const data = await turn.json() as { turns: { id: number }[] }
+    const request = () => chatRequest('tts', 'POST', JSON.stringify({ turnId: data.turns[1]!.id }), token)
+    const miss = await worker.fetch(request(), env)
+    assert.equal(miss.headers.get('X-TTS-Cache'), 'MISS')
+    assert.deepEqual([...new Uint8Array(await miss.arrayBuffer())], [1, 2, 3])
+    assert.equal(azureCalls, 1)
+    assert.equal(store.size, 1)
+    const usage = () => (sqlite.prepare("SELECT COUNT(*) AS n FROM ai_teacher_usage WHERE kind = 'tts'").get() as { n: number }).n
+    assert.equal(usage(), 1)
+    const hit = await worker.fetch(request(), env)
+    assert.equal(hit.headers.get('X-TTS-Cache'), 'HIT')
+    assert.match(hit.headers.get('Cache-Control') ?? '', /immutable/u)
+    assert.equal(azureCalls, 1)
+    assert.equal(usage(), 1)
+  } finally {
+    globalThis.fetch = originalFetch
+    sqlite.close()
+  }
 })

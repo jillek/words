@@ -246,7 +246,19 @@ async function makeReply(env: Env, scenario: Scenario, history: Turn[], input: s
   throw lastError
 }
 
-export async function handleChat(request: Request, env: Env, helpers: ChatHelpers): Promise<Response> {
+export const ttsVoices: Record<Locale, string> = { 'zh-CN': 'zh-CN-XiaoxiaoNeural', 'zh-HK': 'zh-HK-HiuMaanNeural', 'nl-NL': 'nl-NL-ColetteNeural' }
+
+export function normaliseSpeechText(value: string): string {
+  return value.trim().replace(/\s+/gu, ' ').normalize('NFC')
+}
+
+export async function ttsCacheKey(locale: Locale, voice: string, spokenText: string): Promise<string> {
+  const digest = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(normaliseSpeechText(spokenText)))
+  const hex = [...new Uint8Array(digest)].map((byte) => byte.toString(16).padStart(2, '0')).join('')
+  return `tts/v1/${locale}/${voice}/${hex}.mp3`
+}
+
+export async function handleChat(request: Request, env: Env, ctx: { waitUntil(promise: Promise<unknown>): void } | undefined, helpers: ChatHelpers): Promise<Response> {
   const url = new URL(request.url)
   const respond = (body: unknown, status = 200) => {
     const response = helpers.response(request, body, status)
@@ -365,6 +377,23 @@ export async function handleChat(request: Request, env: Env, helpers: ChatHelper
         JOIN conversations c ON c.id = t.conversation_id WHERE t.id = ? AND c.user_id = ?
       `).bind(payload.turnId, user.id).first<{ spokenText: string; locale: Locale }>()
       if (!entry || !text(entry.spokenText, 700)) throw new ChatError('Message not found.', 404)
+      const voice = ttsVoices[entry.locale]
+      const audioHeaders = (cache: 'HIT' | 'MISS' | 'BYPASS') => {
+        const headers = new Headers({ 'Content-Type': 'audio/mpeg', 'X-TTS-Cache': cache, Vary: 'Origin',
+          'Cache-Control': cache === 'BYPASS' ? 'no-store' : 'private, max-age=31536000, immutable' })
+        const origin = request.headers.get('Origin')
+        if (origin) headers.set('Access-Control-Allow-Origin', origin)
+        return headers
+      }
+      let cacheKey: string | null = null
+      try {
+        cacheKey = await ttsCacheKey(entry.locale, voice, entry.spokenText)
+        const hit = await env.TTS_CACHE.get(cacheKey)
+        if (hit) return new Response(hit.body, { headers: audioHeaders('HIT') })
+      } catch (error) {
+        console.error(`TTS cache read failed: ${error instanceof Error ? error.message : String(error)}`)
+        cacheKey = null
+      }
       const day = new Date().toISOString().slice(0, 10)
       const reserved = await env.DB.prepare(`
         INSERT INTO ai_teacher_usage (day_key, client_key, kind, neuron_units)
@@ -372,18 +401,22 @@ export async function handleChat(request: Request, env: Env, helpers: ChatHelper
         RETURNING id
       `).bind(day, `user:${user.id}`, day, `user:${user.id}`).first()
       if (!reserved) throw new ChatError('Daily audio playback limit reached.', 429)
-      const voices: Record<Locale, string> = { 'zh-CN': 'zh-CN-XiaoxiaoNeural', 'zh-HK': 'zh-HK-HiuMaanNeural', 'nl-NL': 'nl-NL-ColetteNeural' }
       const escaped = entry.spokenText.replace(/[<>&"']/gu, (char) => ({ '<': '&lt;', '>': '&gt;', '&': '&amp;', '"': '&quot;', "'": '&apos;' })[char]!)
       const speech = await fetch(`https://${env.AZURE_SPEECH_REGION}.tts.speech.microsoft.com/cognitiveservices/v1`, {
         method: 'POST',
         headers: { 'Ocp-Apim-Subscription-Key': env.AZURE_SPEECH_KEY, 'Content-Type': 'application/ssml+xml', 'X-Microsoft-OutputFormat': 'audio-24khz-48kbitrate-mono-mp3' },
-        body: `<speak version="1.0" xml:lang="${entry.locale}"><voice name="${voices[entry.locale]}">${escaped}</voice></speak>`,
+        body: `<speak version="1.0" xml:lang="${entry.locale}"><voice name="${voice}">${escaped}</voice></speak>`,
       })
       if (!speech.ok) throw new ChatError('Speech playback is temporarily unavailable.', speech.status === 429 ? 429 : 503)
-      const headers = new Headers({ 'Content-Type': 'audio/mpeg', 'Cache-Control': 'no-store', Vary: 'Origin' })
-      const origin = request.headers.get('Origin')
-      if (origin) headers.set('Access-Control-Allow-Origin', origin)
-      return new Response(speech.body, { headers })
+      const audio = await speech.arrayBuffer()
+      if (!cacheKey) return new Response(audio, { headers: audioHeaders('BYPASS') })
+      const store = Promise.resolve().then(() => env.TTS_CACHE.put(cacheKey, audio, {
+        httpMetadata: { contentType: 'audio/mpeg' },
+        customMetadata: { locale: entry.locale, voice, chars: String(normaliseSpeechText(entry.spokenText).length) },
+      })).catch((error: unknown) => console.error(`TTS cache write failed: ${error instanceof Error ? error.message : String(error)}`))
+      if (ctx) ctx.waitUntil(store)
+      else await store
+      return new Response(audio, { headers: audioHeaders('MISS') })
     }
 
     if (url.pathname !== '/api/chat/turn' || request.method !== 'POST') return respond({ error: 'Not found.' }, 404)
