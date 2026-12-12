@@ -247,6 +247,7 @@ async function makeReply(env: Env, scenario: Scenario, history: Turn[], input: s
 }
 
 export const ttsVoices: Record<Locale, string> = { 'zh-CN': 'zh-CN-XiaoxiaoNeural', 'zh-HK': 'zh-HK-HiuMaanNeural', 'nl-NL': 'nl-NL-ColetteNeural' }
+const TTS_DAILY_LIMIT = { free: 15, pro: 60 } as const
 
 export function normaliseSpeechText(value: string): string {
   return value.trim().replace(/\s+/gu, ' ').normalize('NFC')
@@ -365,7 +366,7 @@ export async function handleChat(request: Request, env: Env, ctx: { waitUntil(pr
     }
 
     if (url.pathname === '/api/chat/tts' && request.method === 'POST') {
-      if (!user || user.plan !== 'pro') return respond({ error: 'Pro sign-in is required for Azure audio.' }, 403)
+      if (!user) return respond({ error: "Sign in to hear the teacher's voice.", code: 'tts_sign_in' }, 401)
       if (!env.AZURE_SPEECH_KEY || !env.AZURE_SPEECH_REGION) throw new ChatError('Speech playback is not configured.', 503)
       const bytes = await helpers.readBody(request, 1024)
       if (!bytes) throw new ChatError('Invalid audio request.', 400)
@@ -397,10 +398,10 @@ export async function handleChat(request: Request, env: Env, ctx: { waitUntil(pr
       const day = new Date().toISOString().slice(0, 10)
       const reserved = await env.DB.prepare(`
         INSERT INTO ai_teacher_usage (day_key, client_key, kind, neuron_units)
-        SELECT ?, ?, 'tts', 0 WHERE (SELECT COUNT(*) FROM ai_teacher_usage WHERE day_key = ? AND client_key = ? AND kind = 'tts') < 60
+        SELECT ?, ?, 'tts', 0 WHERE (SELECT COUNT(*) FROM ai_teacher_usage WHERE day_key = ? AND client_key = ? AND kind = 'tts') < ?
         RETURNING id
-      `).bind(day, `user:${user.id}`, day, `user:${user.id}`).first()
-      if (!reserved) throw new ChatError('Daily audio playback limit reached.', 429)
+      `).bind(day, `user:${user.id}`, day, `user:${user.id}`, TTS_DAILY_LIMIT[user.plan]).first()
+      if (!reserved) throw new ChatError("You've used today's teacher voice plays. Upgrade to Pro for more, or come back tomorrow.", 429, 'tts_daily_limit')
       const escaped = entry.spokenText.replace(/[<>&"']/gu, (char) => ({ '<': '&lt;', '>': '&gt;', '&': '&amp;', '"': '&quot;', "'": '&apos;' })[char]!)
       const speech = await fetch(`https://${env.AZURE_SPEECH_REGION}.tts.speech.microsoft.com/cognitiveservices/v1`, {
         method: 'POST',

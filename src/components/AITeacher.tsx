@@ -3,7 +3,7 @@ import { ArrowLeft, Bookmark, MessageCircle, Mic, Send, Square, Volume2 } from '
 import { apiFetch } from '../utils/api'
 import { getSessionToken } from '../utils/authSession'
 import { WavRecorder } from '../utils/wavRecorder'
-import { BrowserSpeechError, loadVoices, speak } from '../lib/browserSpeech'
+import { BrowserSpeechError, loadVoices, pickVoice, speak } from '../lib/browserSpeech'
 import './AITeacher.css'
 
 type Locale = 'zh-CN' | 'zh-HK' | 'nl-NL'
@@ -23,6 +23,14 @@ type Turn = {
 }
 type SavedPhrase = Turn & { locale: Locale; title: string }
 type Plan = 'guest' | 'free' | 'pro'
+
+const teacherVoices: Record<Locale, string> = {
+  'nl-NL': 'Colette',
+  'zh-CN': 'Xiaoxiao',
+  'zh-HK': 'HiuMaan',
+}
+
+class TeacherVoiceLimitError extends Error {}
 
 async function jsonRequest(path: string, init?: RequestInit): Promise<unknown> {
   const response = await apiFetch(path, init)
@@ -185,7 +193,7 @@ export default function AITeacher({ learnerLanguage }: { learnerLanguage: 'en' |
   const [notice, setNotice] = useState('')
   const audioRef = useRef<HTMLAudioElement | null>(null)
   const audioUrls = useRef(new Map<number, string>())
-  const [voiceName, setVoiceName] = useState('')
+  const [voices, setVoices] = useState<SpeechSynthesisVoice[]>([])
   const sessionVersion = useRef(0)
   const previewId = useRef<string | null>(null)
   const previewRef = useRef({ plan, scenario, history })
@@ -239,6 +247,9 @@ export default function AITeacher({ learnerLanguage }: { learnerLanguage: 'en' |
     const updateAccount = () => {
       const version = ++sessionVersion.current
       const preview = previewRef.current
+      audioRef.current?.pause()
+      audioUrls.current.forEach((url) => URL.revokeObjectURL(url))
+      audioUrls.current.clear()
       setShowPhrases(false)
       setRecording(false)
       setBusy(true)
@@ -280,7 +291,18 @@ export default function AITeacher({ learnerLanguage }: { learnerLanguage: 'en' |
     }
   }, [refresh, savePreview])
 
-  useEffect(() => { void loadVoices() }, [])
+  useEffect(() => {
+    let active = true
+    const update = () => {
+      void loadVoices().then((available) => { if (active) setVoices(available) })
+    }
+    update()
+    window.speechSynthesis?.addEventListener('voiceschanged', update)
+    return () => {
+      active = false
+      window.speechSynthesis?.removeEventListener('voiceschanged', update)
+    }
+  }, [])
 
   function start(next: Scenario) {
     previewId.current = crypto.randomUUID()
@@ -383,12 +405,13 @@ export default function AITeacher({ learnerLanguage }: { learnerLanguage: 'en' |
     if (code === 'unsupported') return "Your browser can't read text aloud."
     if (code === 'language-unavailable' || code === 'voice-unavailable') {
       const language = locale === 'nl-NL' ? 'Dutch' : locale === 'zh-HK' ? 'Cantonese' : 'Mandarin'
-      return `No ${language} voice found. On iPhone: Settings → Accessibility → Spoken Content → Voices → add one.`
+      return `No ${language} voice on this device. Sign in for the natural teacher voice, or add one: Mac: System Settings → Accessibility → Spoken Content → System voice → Manage Voices… / iPhone: Settings → Accessibility → Spoken Content → Voices.`
     }
     return "Couldn't play audio. Check that your iPhone isn't on silent and try again."
   }
 
-  async function playPro(turnId: number) {
+  async function playServer(turnId: number) {
+    const version = sessionVersion.current
     audioRef.current?.pause()
     window.speechSynthesis?.cancel()
     let url = audioUrls.current.get(turnId)
@@ -398,28 +421,39 @@ export default function AITeacher({ learnerLanguage }: { learnerLanguage: 'en' |
       })
       if (!response.ok) {
         const result: unknown = await response.json()
-        throw new Error(isRecord(result) && typeof result.error === 'string' ? result.error : 'Audio is unavailable.')
+        const error = isRecord(result) && typeof result.error === 'string' ? result.error : 'Audio is unavailable.'
+        if (isRecord(result) && result.code === 'tts_daily_limit') throw new TeacherVoiceLimitError(error)
+        throw new Error(error)
       }
-      url = URL.createObjectURL(await response.blob())
+      const audio = await response.blob()
+      if (version !== sessionVersion.current) return
+      url = URL.createObjectURL(audio)
       audioUrls.current.set(turnId, url)
     }
     audioRef.current = new Audio(url)
     await audioRef.current.play()
   }
 
-  // The free path must reach speechSynthesis.speak() without any await so iOS treats it as user-initiated.
   function play(turn: Turn, locale: Locale) {
     setMessage('')
-    setVoiceName('')
-    if (plan === 'pro' && turn.id) {
+    if (plan !== 'guest' && turn.id) {
+      const version = sessionVersion.current
       audioRef.current?.pause()
-      void playPro(turn.id).catch((error: unknown) => setMessage(error instanceof Error ? error.message : 'Audio is unavailable.'))
+      void playServer(turn.id).catch((error: unknown) => {
+        if (version !== sessionVersion.current) return
+        if (error instanceof TeacherVoiceLimitError) {
+          setMessage(error.message)
+          void speak(turn.spokenText, locale).catch((speechError: unknown) => {
+            if (version === sessionVersion.current) setMessage(`${error.message} ${speechMessage(speechError, locale)}`)
+          })
+        } else {
+          setMessage(error instanceof Error ? error.message : 'Audio is unavailable.')
+        }
+      })
       return
     }
     audioRef.current?.pause()
-    speak(turn.spokenText, locale, {
-      onVoice: (voice) => { if (import.meta.env.DEV) setVoiceName(voice ? `${voice.name} (${voice.lang})` : 'default voice') },
-    }).catch((error: unknown) => setMessage(speechMessage(error, locale)))
+    void speak(turn.spokenText, locale).catch((error: unknown) => setMessage(speechMessage(error, locale)))
   }
 
   function bubble(turn: Turn, index: number, locale: Locale) {
@@ -441,13 +475,14 @@ export default function AITeacher({ learnerLanguage }: { learnerLanguage: 'en' |
     </article>
   }
 
+  const browserVoice = scenario ? pickVoice(voices, scenario.locale) : null
+
   return <main className="teacher-workspace">
     <div className="teacher-heading">
       <div><span className="teacher-kicker">CONVERSATION COACH</span><h1>AI Teacher<span>.</span></h1><p>Practice a little conversation, at your own pace.</p></div>
       <span className="teacher-plan">{plan === 'guest' ? 'Guest preview' : `${plan.toUpperCase()} plan`}</span>
     </div>
     {message && <p className="teacher-message" role="alert">{message}</p>}
-    {import.meta.env.DEV && voiceName && <p className="teacher-voice" style={{ opacity: 0.6, fontSize: '0.75rem' }}>Voice: {voiceName}</p>}
     {notice && <p className="teacher-message" role="status">{notice}</p>}
     {plan === 'guest' && <p className="teacher-guest">Try up to 3 preview turns. Sign in to save this conversation and unlock more daily turns. Guest previews stay on this screen until you sign in.</p>}
     {!scenario && !showPhrases && <>
@@ -464,6 +499,11 @@ export default function AITeacher({ learnerLanguage }: { learnerLanguage: 'en' |
     {scenario && <section className="teacher-chat">
       <div className="teacher-chat-heading"><button className="teacher-back" type="button" onClick={() => { setScenario(null); void refresh().catch((error: unknown) => setMessage(error instanceof Error ? error.message : 'Could not refresh conversations.')) }} disabled={busy || recording}><ArrowLeft size={16} /> Conversations</button><strong>{scenario.title} · {scenario.locale}</strong>
         <button className="teacher-guide-toggle" type="button" onClick={() => setGuides(!guides)} aria-pressed={guides}>{guides ? 'Hide' : 'Show'} guides</button></div>
+      <small className="teacher-voice">{plan !== 'guest'
+        ? `Teacher voice: Azure ${teacherVoices[scenario.locale]} (${scenario.locale})`
+        : browserVoice
+          ? `Teacher voice: ${browserVoice.name}`
+          : 'Sign in for the natural teacher voice.'}</small>
       <div className="teacher-messages" aria-live="polite">
         {history.length === 0 && <p className="teacher-empty">Say hello or type a message to begin.</p>}
         {history.map((turn, index) => bubble(turn, index, scenario.locale))}

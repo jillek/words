@@ -332,10 +332,13 @@ test('pickVoice prefers exact, then prefix, with zh-HK preferring HK/TW', () => 
   assert.equal(pickVoice([v('zh-CN'), v('zh-TW')], 'zh-HK')?.lang, 'zh-TW')
   assert.equal(pickVoice([v('zh-CN'), v('zh-TW'), v('zh-HK')], 'zh-HK')?.lang, 'zh-HK')
   assert.equal(pickVoice([v('nl-NL', 'Plain'), v('nl-NL', 'Ellen (Premium)')], 'nl-NL')?.name, 'Ellen (Premium)')
+  assert.equal(pickVoice([v('en-US')], 'nl-NL'), null)
   assert.equal(pickVoice([v('en-US')], 'zh-CN'), null)
+  assert.equal(pickVoice([v('zh-CN')], 'zh-HK'), null)
+  assert.equal(pickVoice([v('zh-TW')], 'zh-CN'), null)
 })
 
-test('pro tts: miss calls Azure once and stores, second request is a free cache hit', async () => {
+test('free tts: miss calls Azure once and stores, even at the limit the second request is a free cache hit', async () => {
   const { env, sqlite } = createTestEnv()
   const token = 'G'.repeat(43)
   const store = new Map<string, { body: ArrayBuffer; options: unknown }>()
@@ -345,24 +348,102 @@ test('pro tts: miss calls Azure once and stores, second request is a free cache 
   } as unknown as Env['TTS_CACHE']
   const originalFetch = globalThis.fetch
   let azureCalls = 0
-  globalThis.fetch = (async () => { azureCalls++; return new Response(new Uint8Array([1, 2, 3])) }) as typeof fetch
+  let ssml = ''
+  globalThis.fetch = (async (_input, init) => { azureCalls++; ssml = String(init?.body); return new Response(new Uint8Array([1, 2, 3])) }) as typeof fetch
   try {
-    await addUser(sqlite, 'pro-tts', token, 'pro')
+    await addUser(sqlite, 'free-tts', token)
+    const otherToken = 'H'.repeat(43)
+    await addUser(sqlite, 'other-tts', otherToken)
     const turn = await worker.fetch(chatRequest('turn', 'POST', form('Hallo'), token), env)
     const data = await turn.json() as { turns: { id: number }[] }
     const request = () => chatRequest('tts', 'POST', JSON.stringify({ turnId: data.turns[1]!.id }), token)
+    const denied = await worker.fetch(chatRequest('tts', 'POST', JSON.stringify({ turnId: data.turns[1]!.id }), otherToken), env)
+    assert.equal(denied.status, 404)
     const miss = await worker.fetch(request(), env)
+    assert.equal(miss.status, 200)
     assert.equal(miss.headers.get('X-TTS-Cache'), 'MISS')
     assert.deepEqual([...new Uint8Array(await miss.arrayBuffer())], [1, 2, 3])
     assert.equal(azureCalls, 1)
     assert.equal(store.size, 1)
+    assert.match([...store.keys()][0]!, /\/nl-NL\/nl-NL-ColetteNeural\//u)
+    assert.match(ssml, /<voice name="nl-NL-ColetteNeural">/u)
     const usage = () => (sqlite.prepare("SELECT COUNT(*) AS n FROM ai_teacher_usage WHERE kind = 'tts'").get() as { n: number }).n
     assert.equal(usage(), 1)
+    const insert = sqlite.prepare("INSERT INTO ai_teacher_usage (day_key, client_key, kind) VALUES (?, 'user:free-tts', 'tts')")
+    for (let i = 0; i < 14; i++) insert.run(new Date().toISOString().slice(0, 10))
     const hit = await worker.fetch(request(), env)
     assert.equal(hit.headers.get('X-TTS-Cache'), 'HIT')
     assert.match(hit.headers.get('Cache-Control') ?? '', /immutable/u)
     assert.equal(azureCalls, 1)
-    assert.equal(usage(), 1)
+    assert.equal(usage(), 15)
+  } finally {
+    globalThis.fetch = originalFetch
+    sqlite.close()
+  }
+})
+
+test('guests must sign in for teacher speech', async () => {
+  const { env, sqlite } = createTestEnv()
+  try {
+    const response = await worker.fetch(chatRequest('tts', 'POST', JSON.stringify({ turnId: 1 })), env)
+    assert.equal(response.status, 401)
+    assert.deepEqual(await response.json(), { error: "Sign in to hear the teacher's voice.", code: 'tts_sign_in' })
+  } finally { sqlite.close() }
+})
+
+for (const [plan, limit] of [['free', 15], ['pro', 60]] as const) {
+  test(`${plan} teacher voice allows ${limit} cache misses per day`, async () => {
+    const { env, sqlite } = createTestEnv()
+    const token = (plan === 'free' ? 'I' : 'J').repeat(43)
+    let azureCalls = 0
+    const originalFetch = globalThis.fetch
+    globalThis.fetch = async () => { azureCalls++; return new Response(new Uint8Array([1])) }
+    env.TTS_CACHE = { get: async () => null, put: async () => {} } as unknown as Env['TTS_CACHE']
+    try {
+      await addUser(sqlite, 'limit-user', token, plan)
+      const turn = await worker.fetch(chatRequest('turn', 'POST', form('Hallo'), token), env)
+      const data = await turn.json() as { turns: { id: number }[] }
+      const request = () => chatRequest('tts', 'POST', JSON.stringify({ turnId: data.turns[1]!.id }), token)
+      const insert = sqlite.prepare("INSERT INTO ai_teacher_usage (day_key, client_key, kind) VALUES (?, 'user:limit-user', 'tts')")
+      for (let i = 0; i < limit - 1; i++) insert.run(new Date().toISOString().slice(0, 10))
+      assert.equal((await worker.fetch(request(), env)).status, 200)
+      const response = await worker.fetch(request(), env)
+      assert.equal(response.status, 429)
+      assert.deepEqual(await response.json(), {
+        error: "You've used today's teacher voice plays. Upgrade to Pro for more, or come back tomorrow.",
+        code: 'tts_daily_limit',
+      })
+      assert.equal(azureCalls, 1)
+      assert.equal((sqlite.prepare("SELECT COUNT(*) AS n FROM ai_teacher_usage WHERE kind = 'tts'").get() as { n: number }).n, limit)
+    } finally {
+      globalThis.fetch = originalFetch
+      sqlite.close()
+    }
+  })
+}
+
+test('Chinese Azure voices match the voice in the cache key', async () => {
+  const { env, sqlite } = createTestEnv()
+  const token = 'K'.repeat(43)
+  const keys: string[] = []
+  const ssml: string[] = []
+  const originalFetch = globalThis.fetch
+  env.TTS_CACHE = {
+    get: async (key: string) => { keys.push(key); return null },
+    put: async () => {},
+  } as unknown as Env['TTS_CACHE']
+  globalThis.fetch = async (_input, init) => { ssml.push(String(init?.body)); return new Response(new Uint8Array([1])) }
+  try {
+    await addUser(sqlite, 'chinese-tts', token)
+    const turn = await worker.fetch(chatRequest('turn', 'POST', form('Hallo'), token), env)
+    const data = await turn.json() as { conversation: { id: string }; turns: { id: number }[] }
+    for (const [locale, voice] of [['zh-CN', 'zh-CN-XiaoxiaoNeural'], ['zh-HK', 'zh-HK-HiuMaanNeural']] as const) {
+      sqlite.prepare('UPDATE conversations SET locale = ? WHERE id = ?').run(locale, data.conversation.id)
+      const response = await worker.fetch(chatRequest('tts', 'POST', JSON.stringify({ turnId: data.turns[1]!.id }), token), env)
+      assert.equal(response.status, 200)
+      assert.ok(keys.at(-1)?.includes(`/${locale}/${voice}/`))
+      assert.ok(ssml.at(-1)?.includes(`<voice name="${voice}">`))
+    }
   } finally {
     globalThis.fetch = originalFetch
     sqlite.close()
